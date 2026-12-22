@@ -1,5 +1,5 @@
-# main.py — Mantra V2 Entry Point (CLI + Voice)
-# Wires together the full V2 pipeline:
+# main.py — ManTra Entry Point (CLI + Voice)
+# Wires together the full ManTra pipeline:
 #   input_module (Whisper) → nlp_module (spaCy) → intent_module (sentence-transformers)
 #   → execution_module → tts_module (pyttsx3) + db_manager (SQLite)
 #
@@ -160,7 +160,7 @@ def voice_listener():
 # ── Main entry point ───────────────────────────────────────────────────────────
 def main():
     print("\n" + "=" * 70)
-    print("  MANTRA AI Desktop Automation - V2")
+    print("  MANTRA — Offline Desktop Intelligence")
     print("=" * 70)
     print("\n  FEATURES: 35+ Commands | Offline Voice | Semantic NLP | Memory")
     print("\n  VOICE MODE:  Say 'Hey Mantra' then your command (fully offline)")

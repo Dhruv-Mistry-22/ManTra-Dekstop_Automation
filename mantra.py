@@ -1,4 +1,4 @@
-# launcher.py - Mantra Launch Menu (Redesigned)
+# mantra.py - ManTra Launcher
 import sys
 import os
 import torch
@@ -204,7 +204,7 @@ class HexLogo(QWidget):
 class LaunchMenu(QDialog):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("Mantra — Launcher")
+        self.setWindowTitle("ManTra — Offline Desktop Intelligence")
         self.setWindowFlags(Qt.FramelessWindowHint | Qt.Dialog)
         self.setAttribute(Qt.WA_TranslucentBackground)
         self.setFixedSize(480, 520)
@@ -292,7 +292,7 @@ class LaunchMenu(QDialog):
             font-family: 'Consolas', monospace;
         """)
 
-        tagline = QLabel("AI Desktop Automation  ·  Offline")
+        tagline = QLabel("Offline Desktop Intelligence")
         tagline.setAlignment(Qt.AlignCenter)
         tagline.setStyleSheet(f"color: {TEXT_MUTED}; font-size: 12px; letter-spacing: 2px;")
 
@@ -353,7 +353,7 @@ class LaunchMenu(QDialog):
         footer_row = QHBoxLayout()
         footer_row.setAlignment(Qt.AlignCenter)
 
-        stats = [("55+", "Commands"), ("5", "Modules"), ("BUILD 2", "Version")]
+        stats = [("55+", "Commands"), ("5", "Modules"), ("Offline", "Mode")]
         for val, lbl in stats:
             col = QVBoxLayout()
             col.setAlignment(Qt.AlignCenter)
@@ -368,7 +368,7 @@ class LaunchMenu(QDialog):
             col.addWidget(l_lbl)
             footer_row.addLayout(col)
 
-            if lbl != "Version":
+            if lbl != "Mode":
                 sep = QLabel("|")
                 sep.setStyleSheet(f"color: {TEXT_DIM}; font-size: 18px; padding: 0 14px;")
                 footer_row.addWidget(sep)

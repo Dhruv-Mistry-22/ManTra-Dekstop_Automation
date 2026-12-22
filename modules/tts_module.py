@@ -1,5 +1,5 @@
 # modules/tts_module.py
-# Mantra V2 — Text-to-Speech Module
+# ManTra — Text-to-Speech Module
 # Provides offline spoken feedback using pyttsx3 (Windows SAPI5).
 # Uses a background thread + queue so speech never blocks the main thread
 # or the voice listener thread.

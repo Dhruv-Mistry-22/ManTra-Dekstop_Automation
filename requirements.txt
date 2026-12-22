@@ -1,5 +1,5 @@
 # ============================================================
-# Mantra AI Desktop Automation — V2 Requirements
+# ManTra — Offline Desktop Intelligence Requirements
 # Python 3.12 | Windows 11
 #
 # Fresh install steps:

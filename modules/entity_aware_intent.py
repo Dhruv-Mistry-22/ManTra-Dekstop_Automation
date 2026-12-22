@@ -1,5 +1,5 @@
 """
-entity_aware_intent.py — Mantra V2 Hybrid NLP Fix
+entity_aware_intent.py — ManTra Hybrid NLP Fix
 ==================================================
 Problem diagnosed from benchmark:
   - V2 cosine similarity collapses on OOV nouns (vlc, steam, discord)

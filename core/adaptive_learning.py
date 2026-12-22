@@ -1,5 +1,5 @@
 """
-adaptive_learning.py – Mantra AI Desktop Automation V2
+adaptive_learning.py – ManTra (Offline Desktop Intelligence)
 =======================================================
 Stores and retrieves user-supplied intent corrections so the assistant
 learns from its own mistakes over time.

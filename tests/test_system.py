@@ -1,5 +1,5 @@
 """
-test_system.py -- Mantra V2 Full System Test
+test_system.py -- ManTra Full System Test
 Tests every pipeline layer: NLP -> Intent -> Execution -> DB -> TTS
 Runs without GUI, covers all 7 pages of functionality.
 """

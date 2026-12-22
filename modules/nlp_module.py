@@ -1,5 +1,5 @@
 # modules/nlp_module.py
-# Mantra V2 — NLP Processing Module (REWRITE)
+# ManTra — NLP Processing Module (REWRITE)
 # Replaces V1 NLTK keyword extractor with a spaCy pipeline.
 #
 # Key V1 bugs fixed:

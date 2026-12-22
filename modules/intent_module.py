@@ -1,5 +1,5 @@
 # modules/intent_module.py
-# Mantra V2 — Intent Detection Module (REWRITE)
+# ManTra — Intent Detection Module (REWRITE)
 # Replaces V1 keyword scanning with sentence-transformers cosine similarity.
 #
 # How it works:
@@ -13,6 +13,7 @@
 #         "don't open Chrome" is detected as negated — execution module handles it.
 
 import logging
+import re
 from functools import lru_cache
 from typing import Optional
 from modules.entity_aware_intent import (
@@ -327,17 +328,69 @@ def detect_intent(parsed: dict) -> str:
     if not command_text:
         return "unknown"
 
+    # ── Step 0: Resolve contextual pronouns only when MemoryBank has an active entity ──
+    classify_text = command_text
+    norm_cmd = " ".join(command_text.lower().split())
+    _PRONOUN_PHRASES = (
+        "the file", "that file", "the app", "that app",
+        "the folder", "that folder", "the command", "that command",
+    )
+    has_pronoun = any(p in norm_cmd for p in _PRONOUN_PHRASES) or bool(
+        re.search(r"\b(it|that)\b", norm_cmd)
+    )
+    if has_pronoun:
+        try:
+            from modules.execution_module import memory
+            resolved_val = None
+            for p in _PRONOUN_PHRASES:
+                if p in norm_cmd:
+                    resolved_val = memory.resolve_pronoun(p)
+                    if resolved_val:
+                        classify_text = norm_cmd.replace(p, resolved_val, 1)
+                    break
+            if resolved_val is None:
+                m_pr = re.search(r"\b(it|that)\b", norm_cmd)
+                if m_pr:
+                    resolved_val = memory.resolve_pronoun(m_pr.group(1))
+                    if resolved_val:
+                        classify_text = (
+                            norm_cmd[:m_pr.start()] + resolved_val + norm_cmd[m_pr.end():]
+                        )
+            # If pronoun cannot be resolved from active memory, do not guess an entity
+            if resolved_val is None and norm_cmd in (
+                "open it", "open that", "close it", "close that",
+                "delete it", "delete that", "rename it", "move it",
+            ):
+                return "negated_ambiguous" if parsed.get("negated") else "ambiguous"
+        except Exception:
+            pass
+
+    # ── Step 0b: Disambiguate creation-undo phrases from Ctrl+Z undo_action ──
+    _UNDO_LAST_PHRASES = {
+        "undo last",
+        "undo last creation",
+        "undo create",
+        "undo the last thing",
+        "delete what you just created",
+        "delete what i just created",
+        "remove what you just made",
+        "remove what i just created",
+        "delete last",
+    }
+    if norm_cmd in _UNDO_LAST_PHRASES:
+        return "negated_undo_last_action" if parsed.get("negated") else "undo_last_action"
+
     # ── Step 1: Check adaptive learning corrections ───────────────────────────
-    corrected = _check_corrections(command_text)
+    corrected = _check_corrections(classify_text)
     if corrected:
-        logger.info("[intent] Correction override: '%s' → '%s'", command_text, corrected)
+        logger.info("[intent] Correction override: '%s' → '%s'", classify_text, corrected)
         intent = corrected
     else:
         # ── Step 2: Semantic similarity matching ─────────────────────────────
         try:
             model = _load_model()
             intent, entity, confidence = hybrid_predict(
-                command_text, model, _intent_embeddings, _intent_labels
+                classify_text, model, _intent_embeddings, _intent_labels
             )
             
             if entity and "entities" in parsed:

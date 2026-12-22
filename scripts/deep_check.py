@@ -1,5 +1,5 @@
 """
-Deep dependency + feature verification for ManTra V2.
+Deep dependency + feature verification for ManTra.
 Tests every critical import, every feature category end-to-end.
 """
 import sys, os

@@ -1,5 +1,5 @@
 # modules/db_manager.py
-# Mantra V2 — SQLite Database Manager
+# ManTra — SQLite Database Manager
 # ====================================
 # Single source of truth for all database interactions in the V2 pipeline.
 # Handles: command logs, adaptive corrections, app registry,
@@ -258,7 +258,7 @@ def get_recent_commands(limit: int = 20) -> list:
         List of dicts with all ``command_log`` columns.
     """
     rows = _execute(
-        "SELECT * FROM command_log ORDER BY timestamp DESC LIMIT ?",
+        "SELECT * FROM command_log ORDER BY id DESC LIMIT ?",
         (limit,),
         fetch="all",
     )

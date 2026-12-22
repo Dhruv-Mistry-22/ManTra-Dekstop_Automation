@@ -1,5 +1,5 @@
 """
-context_memory.py – Mantra AI Desktop Automation V2
+context_memory.py – ManTra (Offline Desktop Intelligence)
 ====================================================
 Provides the MemoryBank class for tracking recent user actions in both
 short-term (in-memory deque) and long-term (SQLite) storage.
@@ -45,7 +45,7 @@ VALUES (?, ?, ?, ?)
 
 
 class MemoryBank:
-    """Context memory for Mantra AI Desktop Automation V2.
+    """Context memory for ManTra.
 
     Maintains a short-term rolling window of the last 10 user actions as a
     ``collections.deque`` and simultaneously persists every action to a

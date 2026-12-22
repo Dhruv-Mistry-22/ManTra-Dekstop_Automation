@@ -1,5 +1,5 @@
 # modules/input_module.py
-# Mantra V2 — Voice Input Module (REWRITE)
+# ManTra — Voice Input Module (REWRITE)
 # Replaces Google Speech Recognition (internet-required) with OpenAI Whisper (fully offline).
 #
 # Key changes from V1:
@@ -10,6 +10,7 @@
 #   - get_voice_command() now returns a dict with transcript + confidence info.
 
 import os
+import re
 import logging
 import threading
 import tempfile
@@ -59,33 +60,90 @@ WAKE_WORDS = [
 WAKE_WORD_FUZZY_THRESHOLD = 75   # rapidfuzz score out of 100
 
 # ── Audio recording settings ──────────────────────────────────────────────────
-RECORD_SECONDS   = 7      # max recording window in seconds
+RECORD_SECONDS   = 7      # max initial wake-word recording window in seconds
+FOLLOWUP_SECONDS = 4      # max follow-up command recording window after wake word
 SAMPLE_RATE      = 16000  # Whisper requires 16kHz
 CHANNELS         = 1      # mono
 CHUNK            = 1024   # frames per buffer
 
 
 # ── Audio recording ───────────────────────────────────────────────────────────
-def _record_audio(duration: int = RECORD_SECONDS):
+def _record_audio(duration: int = RECORD_SECONDS, stop_event: threading.Event | None = None):
     """
-    Record audio from the default microphone for `duration` seconds.
-    Returns a 1D numpy array of float32, or None on failure.
+    Record audio from the default microphone for `duration` seconds using a
+    non-blocking callback stream and stop_event so cancellation returns within
+    ~50 ms even if the audio device stalls, without leaking the microphone stream.
+    Returns a 1D float32 numpy array, or None on failure/cancel.
     """
     try:
         import sounddevice as sd
         import numpy as np
 
+        if stop_event is not None and stop_event.is_set():
+            return None
+
         print(f"[Mantra] Listening for {duration}s...")
-        audio_data = sd.rec(
-            int(duration * SAMPLE_RATE),
+        target_frames = int(duration * SAMPLE_RATE)
+        collected = []
+        frames_read = 0
+        lock = threading.Lock()
+        done_event = threading.Event()
+
+        def _callback(indata, frames, _time_info, _status):
+            nonlocal frames_read
+            if stop_event is not None and stop_event.is_set():
+                done_event.set()
+                raise sd.CallbackAbort()
+            with lock:
+                remaining = target_frames - frames_read
+                if remaining <= 0:
+                    done_event.set()
+                    raise sd.CallbackStop()
+                chunk = indata[:remaining].copy()
+                collected.append(chunk)
+                frames_read += len(chunk)
+                if frames_read >= target_frames:
+                    done_event.set()
+                    raise sd.CallbackStop()
+
+        stream = sd.InputStream(
             samplerate=SAMPLE_RATE,
             channels=CHANNELS,
-            dtype="float32"
+            dtype="float32",
+            blocksize=CHUNK,
+            callback=_callback,
         )
-        sd.wait()  # block until recording is done
+        stream.start()
+        try:
+            start_t = time.monotonic()
+            max_wait = duration + 2.0
+            while not done_event.is_set():
+                if stop_event is not None and stop_event.is_set():
+                    stream.abort(ignore_errors=True)
+                    return None
+                if time.monotonic() - start_t >= max_wait:
+                    break
+                if stop_event is not None:
+                    stop_event.wait(0.05)
+                else:
+                    time.sleep(0.05)
+        finally:
+            try:
+                stream.abort(ignore_errors=True)
+            except Exception:
+                pass
+            try:
+                stream.close(ignore_errors=True)
+            except Exception:
+                pass
 
-        # Flatten to 1D array for Whisper (bypasses ffmpeg entirely)
-        return audio_data.flatten()
+        if stop_event is not None and stop_event.is_set():
+            return None
+
+        with lock:
+            if not collected:
+                return None
+            return np.concatenate(collected, axis=0).flatten()
 
     except ImportError:
         logger.error("[input] sounddevice not installed. Run: pip install sounddevice numpy")
@@ -163,48 +221,65 @@ def is_wake_word(text: str) -> bool:
 
 def extract_command_from_wake(text: str) -> str:
     """
-    Remove the wake word from the beginning of the transcript.
-    Returns whatever the user said after the wake word.
+    Remove the wake word from the transcript at its actual boundary.
+    Returns whatever the user said after the wake word, or the normalized text
+    if no wake word was present.
 
     Example:
         extract_command_from_wake("hey mantra open chrome") → "open chrome"
     """
-    text_lower = text.lower().strip()
+    if not text or not text.strip():
+        return ""
+
+    text_lower = " ".join(text.lower().split())
+    wake_sorted = sorted(WAKE_WORDS, key=len, reverse=True)
+
+    # Pass 1: Exact word-boundary match across all wake words (longest-first)
+    for wake_word in wake_sorted:
+        pattern = re.compile(
+            r"(?:^|\s)" + re.escape(wake_word) + r"(?:[\s,.:;!?-]+|$)"
+        )
+        match = pattern.search(text_lower)
+        if match:
+            return text_lower[match.end():].lstrip(" ,.:;!?-").strip()
+
+    # Pass 2: Fuzzy alignment fallback for misheard wake words
     try:
-        from rapidfuzz import fuzz, process as fuzz_process
-        for wake_word in sorted(WAKE_WORDS, key=len, reverse=True):
-            # Find and remove the wake word from the start
-            if text_lower.startswith(wake_word):
-                return text_lower[len(wake_word):].strip()
-            # Fuzzy: find the wake word as a substring near the beginning
-            score = fuzz.partial_ratio(wake_word, text_lower[:len(wake_word) + 10])
-            if score >= WAKE_WORD_FUZZY_THRESHOLD:
-                # Remove approx the same number of chars as the wake word
-                cutoff = min(len(wake_word) + 5, len(text_lower))
-                return text_lower[cutoff:].strip()
+        from rapidfuzz import fuzz
+
+        best_score = 0.0
+        best_end = -1
+        for wake_word in wake_sorted:
+            search_window = text_lower[: len(wake_word) + 12]
+            alignment = fuzz.partial_ratio_alignment(wake_word, search_window)
+            if alignment is not None and alignment.score >= WAKE_WORD_FUZZY_THRESHOLD:
+                if alignment.score > best_score:
+                    best_score = alignment.score
+                    best_end = alignment.dest_end
+
+        if best_end >= 0:
+            while best_end < len(text_lower) and text_lower[best_end].isalnum():
+                best_end += 1
+            return text_lower[best_end:].lstrip(" ,.:;!?-").strip()
     except ImportError:
-        for wake_word in sorted(WAKE_WORDS, key=len, reverse=True):
-            if wake_word in text_lower:
-                return text_lower.replace(wake_word, "").strip()
+        pass
+
     return text_lower
 
 
 # ── Public API ────────────────────────────────────────────────────────────────
-def get_voice_command(duration: int = RECORD_SECONDS) -> str | None:
+def get_voice_command(duration: int = RECORD_SECONDS, stop_event: threading.Event | None = None) -> str | None:
     """
     Record audio and return the transcribed text (offline via Whisper).
-    Returns a lowercase string or None if nothing was heard.
+    Returns a lowercase string or None if nothing was heard or cancelled.
 
     This is a DROP-IN REPLACEMENT for the V1 get_voice_command().
     The return type is the same: a string or None.
-
-    Example:
-        command = get_voice_command()  # blocks for ~7s of listening + ~5s transcription
-        if command:
-            print(f"User said: {command}")
     """
-    audio_data = _record_audio(duration)
-    if audio_data is None:
+    if stop_event is not None and stop_event.is_set():
+        return None
+    audio_data = _record_audio(duration, stop_event=stop_event)
+    if audio_data is None or (stop_event is not None and stop_event.is_set()):
         return None
     return _transcribe(audio_data)
 
