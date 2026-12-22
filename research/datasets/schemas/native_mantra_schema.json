@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NativeManTraDatasetRecord",
+  "description": "Schema for Track B native ManTra NLU, context, safety, and execution benchmark samples.",
+  "type": "object",
+  "required": [
+    "sample_id",
+    "utterance",
+    "conversation_id",
+    "turn_id",
+    "true_intent",
+    "true_entities",
+    "entity_types",
+    "category",
+    "phrasing_style",
+    "negation",
+    "ambiguity",
+    "context_dependency",
+    "destructive_risk",
+    "paraphrase_family_id",
+    "annotation_status",
+    "annotator_id",
+    "dataset_split"
+  ],
+  "properties": {
+    "sample_id": { "type": "string", "minLength": 1 },
+    "utterance": { "type": "string", "minLength": 1 },
+    "conversation_id": { "type": "string", "minLength": 1 },
+    "turn_id": { "type": "integer", "minimum": 1 },
+    "true_intent": { "type": "string", "minLength": 1 },
+    "true_entities": {
+      "type": "object",
+      "properties": {
+        "app": { "type": ["string", "null"] },
+        "file": { "type": ["string", "null"] },
+        "folder": { "type": ["string", "null"] },
+        "text": { "type": ["string", "null"] },
+        "command": { "type": ["string", "null"] }
+      }
+    },
+    "entity_types": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["app", "file", "folder", "command", "text"]
+      }
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Application Management",
+        "File & Folder Management",
+        "System Control",
+        "Text Input Assistance",
+        "Macro Recorder",
+        "Screen Vision",
+        "Undo / Context Delete",
+        "Desktop Listing",
+        "Negation & Safety",
+        "Ambiguous & OOS",
+        "Multi-Step",
+        "Context Dependent"
+      ]
+    },
+    "phrasing_style": {
+      "type": "string",
+      "enum": [
+        "direct",
+        "paraphrase",
+        "informal",
+        "negated",
+        "pronoun_context",
+        "noisy_typo",
+        "compound"
+      ]
+    },
+    "negation": { "type": "boolean" },
+    "ambiguity": { "type": "boolean" },
+    "context_dependency": { "type": "boolean" },
+    "destructive_risk": {
+      "type": "string",
+      "enum": ["none", "low", "medium", "high", "critical"]
+    },
+    "paraphrase_family_id": { "type": "string", "minLength": 1 },
+    "annotation_status": {
+      "type": "string",
+      "enum": ["draft", "verified", "adjudicated"]
+    },
+    "annotator_id": { "type": "string", "minLength": 1 },
+    "dataset_split": {
+      "type": "string",
+      "enum": ["train", "dev", "test"]
+    }
+  },
+  "additionalProperties": false
+}

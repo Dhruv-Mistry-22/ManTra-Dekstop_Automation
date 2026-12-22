@@ -1,0 +1,613 @@
+{
+  "dataset": "clinc150",
+  "total_external_labels": 151,
+  "mapped_to_mantra_canonical": 0,
+  "mapped_to_oos_or_unmappable": 151,
+  "policy": "Preserve all 150 in-scope CLINC150 labels for independent public NLU evaluation; map only 'oos' -> 'oos' and mark remaining 150 banking/travel/utility intents 'unmappable' to ManTra desktop ontology.",
+  "mappings": {
+    "accept_reservations": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "account_blocked": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "alarm": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "application_status": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "apr": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "are_you_a_bot": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "balance": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "bill_balance": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "bill_due": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "book_flight": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "book_hotel": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "calculator": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "calendar": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "calendar_update": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "calories": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "cancel": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "cancel_reservation": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "car_rental": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "card_declined": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "carry_on": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "change_accent": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "change_ai_name": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "change_language": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "change_speed": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "change_user_name": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "change_volume": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "confirm_reservation": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "cook_time": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "credit_limit": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "credit_limit_change": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "credit_score": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "current_location": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "damaged_card": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "date": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "definition": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "direct_deposit": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "directions": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "distance": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "do_you_have_pets": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "exchange_rate": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "expiration_date": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "find_phone": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "flight_status": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "flip_coin": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "food_last": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "freeze_account": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "fun_fact": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "gas": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "gas_type": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "goodbye": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "greeting": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "how_busy": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "how_old_are_you": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "improve_credit_score": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "income": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "ingredient_substitution": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "ingredients_list": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "insurance": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "insurance_change": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "interest_rate": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "international_fees": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "international_visa": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "jump_start": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "last_maintenance": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "lost_luggage": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "make_call": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "maybe": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "meal_suggestion": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "meaning_of_life": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "measurement_conversion": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "meeting_schedule": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "min_payment": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "mpg": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "new_card": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "next_holiday": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "next_song": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "no": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "nutrition_info": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "oil_change_how": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "oil_change_when": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "oos": {
+      "mantra_intent": "oos",
+      "rationale": "Official CLINC150 out-of-scope class maps directly to oos."
+    },
+    "order": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "order_checks": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "order_status": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "pay_bill": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "payday": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "pin_change": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "play_music": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "plug_type": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "pto_balance": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "pto_request": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "pto_request_status": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "pto_used": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "recipe": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "redeem_rewards": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "reminder": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "reminder_update": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "repeat": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "replacement_card_duration": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "report_fraud": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "report_lost_card": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "reset_settings": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "restaurant_reservation": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "restaurant_reviews": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "restaurant_suggestion": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "rewards_balance": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "roll_dice": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "rollover_401k": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "routing": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "schedule_maintenance": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "schedule_meeting": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "share_location": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "shopping_list": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "shopping_list_update": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "smart_home": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "spelling": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "spending_history": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "sync_device": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "taxes": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "tell_joke": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "text": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "thank_you": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "time": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "timer": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "timezone": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "tire_change": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "tire_pressure": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "todo_list": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "todo_list_update": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "traffic": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "transactions": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "transfer": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "translate": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "travel_alert": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "travel_notification": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "travel_suggestion": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "uber": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "update_playlist": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "user_name": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "vaccines": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "w2": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "weather": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "what_are_your_hobbies": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "what_can_i_ask_you": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "what_is_your_name": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "what_song": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "where_are_you_from": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "whisper_mode": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "who_do_you_work_for": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "who_made_you": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    },
+    "yes": {
+      "mantra_intent": "unmappable",
+      "rationale": "Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only."
+    }
+  }
+}

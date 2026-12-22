@@ -1,0 +1,8 @@
+# Frozen random seeds for reproducible splits, sampling, and bootstrap CIs
+global_seed: 42
+split_seed: 202601
+bootstrap_seed: 202602
+bootstrap_iterations: 1000
+bootstrap_confidence_level: 0.95
+perturbation_seed: 202603
+baseline_classifier_seed: 42

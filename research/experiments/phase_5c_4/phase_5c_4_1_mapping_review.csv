@@ -1,0 +1,293 @@
+dataset,external_label,mapped_mantra_intent,audit_category,audit_verdict,rationale
+hwu64,alarm_query,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,alarm_remove,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,alarm_set,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,audio_volume_down,decrease_volume,Exact semantic match (supported),DEFENSIBLE,Exact semantic match: decrease audio volume.
+hwu64,audio_volume_mute,mute_volume,Exact semantic match (supported),DEFENSIBLE,Exact semantic match: mute audio.
+hwu64,audio_volume_up,increase_volume,Exact semantic match (supported),DEFENSIBLE,Exact semantic match: increase audio volume.
+hwu64,calendar_query,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,calendar_remove,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,calendar_set,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,cooking_recipe,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,datetime_convert,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,datetime_query,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,email_addcontact,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,email_query,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,email_querycontact,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,email_sendemail,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,general_affirm,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,general_commandstop,oos,Unsupported conversational stop/cancel,DEFENSIBLE,Conversational stop/cancel without specific desktop handler; treat as OOS/control.
+hwu64,general_confirm,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,general_dontcare,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,general_explain,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,general_joke,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,general_negate,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,general_praise,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,general_quirky,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,general_repeat,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,iot_cleaning,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,iot_coffee,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,iot_hue_lightchange,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,iot_hue_lightdim,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,iot_hue_lightoff,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,iot_hue_lighton,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,iot_hue_lightup,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,iot_wemo_off,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,iot_wemo_on,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,lists_createoradd,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,lists_query,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,lists_remove,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,music_likeness,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,music_query,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,music_settings,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,news_query,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,play_audiobook,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,play_game,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,play_music,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,play_podcasts,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,play_radio,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,qa_currency,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,qa_definition,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,qa_factoid,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,qa_maths,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,qa_stock,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,recommendation_events,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,recommendation_locations,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,recommendation_movies,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,social_post,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,social_query,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,takeaway_order,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,takeaway_query,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,transport_query,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,transport_taxi,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,transport_ticket,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,transport_traffic,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+hwu64,weather_query,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra.
+clinc150,accept_reservations,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,account_blocked,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,alarm,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,application_status,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,apr,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,are_you_a_bot,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,balance,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,bill_balance,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,bill_due,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,book_flight,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,book_hotel,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,calculator,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,calendar,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,calendar_update,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,calories,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,cancel,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,cancel_reservation,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,car_rental,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,card_declined,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,carry_on,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,change_accent,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,change_ai_name,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,change_language,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,change_speed,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,change_user_name,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,change_volume,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,confirm_reservation,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,cook_time,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,credit_limit,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,credit_limit_change,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,credit_score,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,current_location,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,damaged_card,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,date,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,definition,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,direct_deposit,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,directions,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,distance,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,do_you_have_pets,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,exchange_rate,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,expiration_date,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,find_phone,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,flight_status,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,flip_coin,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,food_last,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,freeze_account,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,fun_fact,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,gas,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,gas_type,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,goodbye,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,greeting,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,how_busy,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,how_old_are_you,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,improve_credit_score,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,income,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,ingredient_substitution,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,ingredients_list,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,insurance,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,insurance_change,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,interest_rate,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,international_fees,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,international_visa,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,jump_start,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,last_maintenance,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,lost_luggage,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,make_call,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,maybe,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,meal_suggestion,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,meaning_of_life,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,measurement_conversion,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,meeting_schedule,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,min_payment,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,mpg,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,new_card,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,next_holiday,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,next_song,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,no,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,nutrition_info,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,oil_change_how,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,oil_change_when,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,oos,oos,Official OOS class,DEFENSIBLE,Official CLINC150 out-of-scope class maps directly to oos.
+clinc150,order,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,order_checks,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,order_status,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,pay_bill,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,payday,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,pin_change,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,play_music,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,plug_type,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,pto_balance,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,pto_request,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,pto_request_status,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,pto_used,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,recipe,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,redeem_rewards,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,reminder,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,reminder_update,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,repeat,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,replacement_card_duration,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,report_fraud,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,report_lost_card,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,reset_settings,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,restaurant_reservation,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,restaurant_reviews,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,restaurant_suggestion,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,rewards_balance,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,roll_dice,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,rollover_401k,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,routing,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,schedule_maintenance,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,schedule_meeting,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,share_location,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,shopping_list,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,shopping_list_update,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,smart_home,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,spelling,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,spending_history,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,sync_device,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,taxes,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,tell_joke,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,text,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,thank_you,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,time,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,timer,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,timezone,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,tire_change,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,tire_pressure,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,todo_list,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,todo_list_update,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,traffic,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,transactions,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,transfer,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,translate,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,travel_alert,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,travel_notification,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,travel_suggestion,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,uber,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,update_playlist,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,user_name,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,vaccines,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,w2,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,weather,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,what_are_your_hobbies,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,what_can_i_ask_you,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,what_is_your_name,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,what_song,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,where_are_you_from,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,whisper_mode,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,who_do_you_work_for,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,who_made_you,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+clinc150,yes,unmappable,Unrelated domain / preserved for native public NLU,DEFENSIBLE,Non-desktop CLINC150 intent; evaluated under native CLINC150 labels only.
+banking77,Refund_not_showing_up,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,activate_my_card,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,age_limit,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,apple_pay_or_google_pay,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,atm_support,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,automatic_top_up,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,balance_not_updated_after_bank_transfer,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,balance_not_updated_after_cheque_or_cash_deposit,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,beneficiary_not_allowed,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,cancel_transfer,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,card_about_to_expire,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,card_acceptance,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,card_arrival,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,card_delivery_estimate,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,card_linking,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,card_not_working,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,card_payment_fee_charged,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,card_payment_not_recognised,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,card_payment_wrong_exchange_rate,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,card_swallowed,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,cash_withdrawal_charge,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,cash_withdrawal_not_recognised,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,change_pin,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,compromised_card,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,contactless_not_working,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,country_support,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,declined_card_payment,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,declined_cash_withdrawal,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,declined_transfer,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,direct_debit_payment_not_recognised,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,disposable_card_limits,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,edit_personal_details,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,exchange_charge,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,exchange_rate,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,exchange_via_app,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,extra_charge_on_statement,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,failed_transfer,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,fiat_currency_support,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,get_disposable_virtual_card,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,get_physical_card,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,getting_spare_card,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,getting_virtual_card,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,lost_or_stolen_card,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,lost_or_stolen_phone,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,order_physical_card,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,passcode_forgotten,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,pending_card_payment,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,pending_cash_withdrawal,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,pending_top_up,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,pending_transfer,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,pin_blocked,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,receiving_money,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,request_refund,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,reverted_card_payment?,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,supported_cards_and_currencies,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,terminate_account,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,top_up_by_bank_transfer_charge,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,top_up_by_card_charge,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,top_up_by_cash_or_cheque,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,top_up_failed,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,top_up_limits,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,top_up_reverted,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,topping_up_by_card,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,transaction_charged_twice,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,transfer_fee_charged,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,transfer_into_account,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,transfer_not_received_by_recipient,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,transfer_timing,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,unable_to_verify_identity,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,verify_my_identity,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,verify_source_of_funds,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,verify_top_up,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,virtual_card_not_working,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,visa_or_mastercard,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,why_verify_identity,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,wrong_amount_of_cash_received,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.
+banking77,wrong_exchange_rate_for_cash_withdrawal,oos,Unrelated external domain (OOS for desktop),DEFENSIBLE,Banking domain is out-of-scope for Windows desktop automation.

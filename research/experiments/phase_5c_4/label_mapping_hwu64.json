@@ -1,0 +1,264 @@
+{
+  "dataset": "hwu64",
+  "total_external_labels": 64,
+  "mapped_to_mantra_canonical": 3,
+  "mapped_to_oos_or_unmappable": 61,
+  "mappings": {
+    "alarm_query": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "alarm_remove": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "alarm_set": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "audio_volume_down": {
+      "mantra_intent": "decrease_volume",
+      "rationale": "Exact semantic match: decrease audio volume."
+    },
+    "audio_volume_mute": {
+      "mantra_intent": "mute_volume",
+      "rationale": "Exact semantic match: mute audio."
+    },
+    "audio_volume_up": {
+      "mantra_intent": "increase_volume",
+      "rationale": "Exact semantic match: increase audio volume."
+    },
+    "calendar_query": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "calendar_remove": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "calendar_set": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "cooking_recipe": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "datetime_convert": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "datetime_query": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "email_addcontact": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "email_query": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "email_querycontact": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "email_sendemail": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "general_affirm": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "general_commandstop": {
+      "mantra_intent": "oos",
+      "rationale": "Conversational stop/cancel without specific desktop handler; treat as OOS/control."
+    },
+    "general_confirm": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "general_dontcare": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "general_explain": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "general_joke": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "general_negate": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "general_praise": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "general_quirky": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "general_repeat": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "iot_cleaning": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "iot_coffee": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "iot_hue_lightchange": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "iot_hue_lightdim": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "iot_hue_lightoff": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "iot_hue_lighton": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "iot_hue_lightup": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "iot_wemo_off": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "iot_wemo_on": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "lists_createoradd": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "lists_query": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "lists_remove": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "music_likeness": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "music_query": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "music_settings": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "news_query": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "play_audiobook": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "play_game": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "play_music": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "play_podcasts": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "play_radio": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "qa_currency": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "qa_definition": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "qa_factoid": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "qa_maths": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "qa_stock": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "recommendation_events": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "recommendation_locations": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "recommendation_movies": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "social_post": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "social_query": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "takeaway_order": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "takeaway_query": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "transport_query": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "transport_taxi": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "transport_ticket": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "transport_traffic": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    },
+    "weather_query": {
+      "mantra_intent": "oos",
+      "rationale": "Non-desktop assistant domain (IoT/weather/alarm/calendar/email/QA); treated as OOS for ManTra."
+    }
+  }
+}

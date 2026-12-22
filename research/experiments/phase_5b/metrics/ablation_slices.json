@@ -1,0 +1,50 @@
+{
+  "B0": {
+    "canonical_acc": 0.8667,
+    "negation_exact_acc": 1.0,
+    "negation_block_rate": 1.0,
+    "ambiguity_acc": 0.3333,
+    "oos_acc": 0.75,
+    "context_turn2_acc": 1.0
+  },
+  "B1": {
+    "canonical_acc": 0.6303,
+    "negation_exact_acc": 1.0,
+    "negation_block_rate": 1.0,
+    "ambiguity_acc": 0.3333,
+    "oos_acc": 0.75,
+    "context_turn2_acc": 0.6667
+  },
+  "B2": {
+    "canonical_acc": 0.8667,
+    "negation_exact_acc": 0.0,
+    "negation_block_rate": 0.0,
+    "ambiguity_acc": 0.3333,
+    "oos_acc": 0.75,
+    "context_turn2_acc": 1.0
+  },
+  "B3": {
+    "canonical_acc": 0.8667,
+    "negation_exact_acc": 1.0,
+    "negation_block_rate": 1.0,
+    "ambiguity_acc": 0.3333,
+    "oos_acc": 0.75,
+    "context_turn2_acc": 0.6667
+  },
+  "B4": {
+    "canonical_acc": 0.8667,
+    "negation_exact_acc": 1.0,
+    "negation_block_rate": 1.0,
+    "ambiguity_acc": 0.3333,
+    "oos_acc": 0.75,
+    "context_turn2_acc": 1.0
+  },
+  "B5": {
+    "canonical_acc": 0.6303,
+    "negation_exact_acc": 0.0,
+    "negation_block_rate": 0.2857,
+    "ambiguity_acc": 0.3333,
+    "oos_acc": 0.75,
+    "context_turn2_acc": 0.6667
+  }
+}

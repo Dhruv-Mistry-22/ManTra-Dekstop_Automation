@@ -1,0 +1,38 @@
+{
+  "baseline_a_keyword": {
+    "natural_paraphrase": -0.5,
+    "informal": -0.3,
+    "typo_noise": -1.0,
+    "speech_noise": -0.1
+  },
+  "baseline_b_tfidf_svm": {
+    "natural_paraphrase": 0.0,
+    "informal": -0.1,
+    "typo_noise": -0.3,
+    "speech_noise": -0.1
+  },
+  "baseline_c_minilm_raw": {
+    "natural_paraphrase": 0.0,
+    "informal": 0.1,
+    "typo_noise": -0.1,
+    "speech_noise": 0.1
+  },
+  "system_a_original": {
+    "natural_paraphrase": -0.1,
+    "informal": 0.0,
+    "typo_noise": -0.5,
+    "speech_noise": -0.2
+  },
+  "system_b_frozen": {
+    "natural_paraphrase": 0.1,
+    "informal": 0.1,
+    "typo_noise": -0.5,
+    "speech_noise": 0.1
+  },
+  "system_b_safe_routed": {
+    "natural_paraphrase": 0.1,
+    "informal": 0.1,
+    "typo_noise": -0.4,
+    "speech_noise": -0.2
+  }
+}

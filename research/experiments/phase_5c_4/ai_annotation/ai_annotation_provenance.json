@@ -1,0 +1,14 @@
+{
+  "ai_provider": "Google DeepMind",
+  "ai_model": "gemini-3-flash-preview",
+  "prompt_version": "phase5c4_ai_ann_v1",
+  "guideline_version": "research/experiments/phase_5c_3/phase_5c_3_annotation_guide_revision.md",
+  "timestamp_utc": "2026-12-22T17:56:21.905555+00:00",
+  "input_file": "research/experiments/phase_5c_3/phase_5c_3_annotator_A.csv",
+  "input_dataset_sha256": "a9fac957529def569029ebd422b178eb17edb380ccd4c6126e009c5911360ffb",
+  "output_csv_sha256": "43953e7d1e4cc8ad8bd94996cf8a93329dc2c5e3643d33f7a64aa6fc445ec942",
+  "total_annotated": 100,
+  "annotation_status": "ai_assisted_unverified_by_human",
+  "human_agreement_computed": false,
+  "note": "AI-generated labels only; NOT human-validated ground truth."
+}

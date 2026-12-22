@@ -1,0 +1,30 @@
+{
+  "python_version": "3.12.4",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "cpu_cores_logical": 12,
+  "ram_total_gb": 15.73,
+  "torch_version": "2.12.1+cpu",
+  "sklearn_version": "1.9.0",
+  "scipy_version": "1.18.0",
+  "sentence_transformers_version": "5.6.0",
+  "spacy_version": "3.8.14",
+  "system_a_commit": "869f5f1b8282d63aab0346df16dc4af32179205d",
+  "system_b_sha256": {
+    "__init__.py": "50329b403672dc08d624f3baa7e86608d21604be0dc778b6687406fed3ada408",
+    "adaptive.py": "5b6e78bd40860f5507a3bdccba69588d64fe09ca70485ae735d1466b3db59b5d",
+    "classifier.py": "1efb773c5cadc8b2e7d3634d05eea2a7395dbf57c614261d96d6c350be93921a",
+    "entities.py": "064ab0a6b85b77f106fc4e7fb37a831bb68d401089ca96326736b901036cf1c7",
+    "memory.py": "ff684c4c516019f5ed486ba67c6110f4e320f935b1d229a14e5dadf015da3c93",
+    "negation.py": "fef1701b892648eb2b8e1dafcbc178b948a1afd05d4ee46ffb15215f3768cd32",
+    "ontology.py": "6167045b3c8bb7aeb0d20486c194f96bc1150f1cff5199abea29ebbba94ee8a4",
+    "router.py": "158600f3f1674b6e82c94696285a6e948da5fefdd12d00407bf06d44b92421ee"
+  },
+  "dataset_version": "0.2.0-candidate",
+  "dataset_checksums_sha256": {
+    "raw_candidates.jsonl": "2835845aacbba9f95ecfbed2e704d0ae00f9661a8d4a49f3697c75aa97dfd28f",
+    "train.jsonl": "610cc2218aa3791599395143b3ba46d671d732885cd20d9571fd20dc1784ee5c",
+    "dev.jsonl": "1b69af8b2158ba1bad7dd817c3cee76ab468c55d5d907894780659d634d4c00c",
+    "test.jsonl": "ff2794eec8881fdc34fb2e6b210c288b44d9566a2cb77f40f11b4eb2dce11dee"
+  }
+}

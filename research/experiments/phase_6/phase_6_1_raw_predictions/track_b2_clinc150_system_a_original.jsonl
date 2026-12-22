@@ -1,0 +1,1000 @@
+{"sample_id": "clinc150_oos_test_00000", "utterance": "how much has the dow changed today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00001", "utterance": "how many prime numbers are there between 0 and 100", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00002", "utterance": "can you tell me how to solve simple algebraic equations with one variable", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00003", "utterance": "can you dim the brightness of my screen", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00004", "utterance": "what is the account number to the internet service i have", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00005", "utterance": "can you see a hdmi cord", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00006", "utterance": "what veggies can i pair with mushrooms", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00007", "utterance": "can you put the car in fuel efficient mode", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00008", "utterance": "at what age can someone get a card", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00009", "utterance": "please find today's most read stories from the new york times todayi", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00010", "utterance": "how do i get red wine out of a couch cushion", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00011", "utterance": "can you tell me who sells dixie paper plates", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00012", "utterance": "who invented the internet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00013", "utterance": "what big news happened over the weekend", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00014", "utterance": "what is happening in politicsu", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00015", "utterance": "how is my driving", "predicted_intent": "type_text", "score": null}
+{"sample_id": "clinc150_oos_test_00016", "utterance": "is the earth flat", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00017", "utterance": "what is the best way to clean ceiling fans", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00018", "utterance": "please tell me the status of the government shutdown", "predicted_intent": "shutdown_system", "score": null}
+{"sample_id": "clinc150_oos_test_00019", "utterance": "what oil is best for chicken", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00020", "utterance": "what is today's big article in the washington post", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00021", "utterance": "has there been anything breaking this afternoon", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00022", "utterance": "what are yahoo's top stories right now", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00023", "utterance": "what's at movies", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00024", "utterance": "what is the amount of blood needed to stay alive", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00025", "utterance": "can you add a bag to my reservation", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00026", "utterance": "can you auto-pilot the car", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00027", "utterance": "wash windshield", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00028", "utterance": "can you tell me what credit cards i have open", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00029", "utterance": "did the stock market finish up for the day", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00030", "utterance": "what is the population of south africa", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00031", "utterance": "watch the fbi", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00032", "utterance": "can you find the answer to number 26 in this algebra two textbook", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00033", "utterance": "how to remove a stripped bolt", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00034", "utterance": "which stocks have lost the least today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00035", "utterance": "what are some things i can do on the way to work", "predicted_intent": "context_move", "score": null}
+{"sample_id": "clinc150_oos_test_00036", "utterance": "how many steps have i taken today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00037", "utterance": "can you fill in my credit card number on the screen", "predicted_intent": "type_text", "score": null}
+{"sample_id": "clinc150_oos_test_00038", "utterance": "who won the patriots game last nightu", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00039", "utterance": "is anything being newscasted about the threat of famine in chadu", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00040", "utterance": "what are the different types of tvs", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00041", "utterance": "do laundry", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00042", "utterance": "what did trump do todayu", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00043", "utterance": "how many miles does my car currently have", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00044", "utterance": "close all internet tabs", "predicted_intent": "close_app", "score": null}
+{"sample_id": "clinc150_oos_test_00045", "utterance": "can you sell stocks for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00046", "utterance": "how do you treat an iron skillet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00047", "utterance": "how much has microsoft's stock changed over the last year", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00048", "utterance": "what is the best product for removing soap scum", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00049", "utterance": "read text", "predicted_intent": "type_text", "score": null}
+{"sample_id": "clinc150_oos_test_00050", "utterance": "park the car", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00051", "utterance": "show me a list of top rated airlines", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00052", "utterance": "may i finish washing then i give you please", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00053", "utterance": "do i have overdraft protection", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00054", "utterance": "can you delete my saved credit card", "predicted_intent": "undo_last_action", "score": null}
+{"sample_id": "clinc150_oos_test_00055", "utterance": "can you give me the most current market news", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00056", "utterance": "did the supreme court nominee get approvedu", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00057", "utterance": "which company has gone up the most today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00058", "utterance": "who were the superbowl 23 champions", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00059", "utterance": "can you tell me how to clean a fish tank", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00060", "utterance": "open cnn websiteo", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00061", "utterance": "how do i make my android phone more secure", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00062", "utterance": "i need to update my address", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00063", "utterance": "what is that crunchy stuff on creme bruleo", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00064", "utterance": "which airports do southwest service around the greater new york city area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00065", "utterance": "can you retrieve client d's file please", "predicted_intent": "search_files", "score": null}
+{"sample_id": "clinc150_oos_test_00066", "utterance": "can you list all channels of a certain category", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00067", "utterance": "where does jelly come from", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00068", "utterance": "can you tell me the s&p average", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00069", "utterance": "how would you rate the airport i am traveling to", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00070", "utterance": "am i too old to be a sugar babyo", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00071", "utterance": "what was the closing number of the nasdaq today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00072", "utterance": "has ko gone up or down", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00073", "utterance": "how many cars average are on the road daily", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00074", "utterance": "what does the plus sign mean on my dashboard", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00075", "utterance": "how is ford's stock doing", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00076", "utterance": "what is my checking account number", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00077", "utterance": "when should i remove my snow tires", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00078", "utterance": "which stocks gained the most today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00079", "utterance": "what is the fee for a cash advance", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00080", "utterance": "tell me about the earthquake in california that happened this morning", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00081", "utterance": "change color contrast", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00082", "utterance": "what is the golden ratio's number", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00083", "utterance": "is the bank open on mlk day", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00084", "utterance": "can i deposit a check", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00085", "utterance": "from the second of the left ,the pink one", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00086", "utterance": "go and check the fridge", "predicted_intent": "restart_system", "score": null}
+{"sample_id": "clinc150_oos_test_00087", "utterance": "can you tell me the score of the heat game", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00088", "utterance": "can you mark this note as important", "predicted_intent": "copy_text", "score": null}
+{"sample_id": "clinc150_oos_test_00089", "utterance": "can you tell me how to multiply two fractions", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00090", "utterance": "i want to find a new car under $25000", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00091", "utterance": "when is the next full moon", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00092", "utterance": "how do i change the windshield wipers", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00093", "utterance": "why is the sky blue", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00094", "utterance": "should i do a complete stop at red lights", "predicted_intent": "negation", "score": null}
+{"sample_id": "clinc150_oos_test_00095", "utterance": "are all televisions high definition", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00096", "utterance": "can you tell me today's headlines pleasei", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00097", "utterance": "who invented custardo", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00098", "utterance": "how to be millionare", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00099", "utterance": "when does the stock market update", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00100", "utterance": "can you tell me how to get gum out of my rug", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00101", "utterance": "how can i get a better rate on my card", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00102", "utterance": "open up internet browser", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00103", "utterance": "it is white colour", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00104", "utterance": "what makes pi so mathematically important", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00105", "utterance": "why can you have the square root of a negative number", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00106", "utterance": "how much time do i have left on my 0% apr", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00107", "utterance": "what are the highest-rated android phones", "predicted_intent": "list_apps", "score": null}
+{"sample_id": "clinc150_oos_test_00108", "utterance": "what time do i need to arrive to make it on time", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00109", "utterance": "find articles about the protests in parisi", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00110", "utterance": "can you tell me how fast the average airplane enroute to california goes", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00111", "utterance": "how many hurricanes are in an average hurricane season", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00112", "utterance": "how does my current htc phone compare to other android phones", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00113", "utterance": "what movies are available", "predicted_intent": "list_apps", "score": null}
+{"sample_id": "clinc150_oos_test_00114", "utterance": "how many items are in a bakers dozen", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00115", "utterance": "what articles are written at the cnn site about the women's march", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00116", "utterance": "when does napa close", "predicted_intent": "close_app", "score": null}
+{"sample_id": "clinc150_oos_test_00117", "utterance": "what is the current price of tsla", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00118", "utterance": "when will world war 3 begin", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00119", "utterance": "what's going on in the world today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00120", "utterance": "what battery percentage is my phone at", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00121", "utterance": "can you sign out of my bank login", "predicted_intent": "logout_user", "score": null}
+{"sample_id": "clinc150_oos_test_00122", "utterance": "what is one standard deviation", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00123", "utterance": "has the market been up or down since the beginning of this year", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00124", "utterance": "how many moons does mars have", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00125", "utterance": "what is the cashback rate for my credit card", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00126", "utterance": "who has the best record in the nba", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00127", "utterance": "how long is the bank open until", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00128", "utterance": "what are some good games for my android phone", "predicted_intent": "list_apps", "score": null}
+{"sample_id": "clinc150_oos_test_00129", "utterance": "can my grace period be extended any possible way", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00130", "utterance": "how much over will overdraft protection cover", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00131", "utterance": "how fast am i going", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00132", "utterance": "who was the first person to discover cells", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00133", "utterance": "how many people died in yesterday's storm", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00134", "utterance": "how much memory do i have left on this phone", "predicted_intent": "get_system_info", "score": null}
+{"sample_id": "clinc150_oos_test_00135", "utterance": "can i set up mobile deposits", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00136", "utterance": "sell three calls of of nvda", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00137", "utterance": "what bills is congress talking about passing or blocking today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00138", "utterance": "how much data does my phone have left this month", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00139", "utterance": "how do i add someone to my account", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00140", "utterance": "how much money would my house sell for", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00141", "utterance": "how do i install new cabinets", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00142", "utterance": "is there a fee for cancelling a flight i've booked", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00143", "utterance": "delete the contact uncle john from my phone", "predicted_intent": "undo_last_action", "score": null}
+{"sample_id": "clinc150_oos_test_00144", "utterance": "search my contacts for the auto repair place", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00145", "utterance": "does my carrier have coverage in europe", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00146", "utterance": "is there a cheaper rate with another carrier for my mobile", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00147", "utterance": "what are the limits in my phone plan", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00148", "utterance": "is there a way to change your houses address", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00149", "utterance": "does dhl deliver to my address", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00150", "utterance": "how frequently is the bus running today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00151", "utterance": "is there a better bus route i should be taking", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00152", "utterance": "what stores are at my local mall", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00153", "utterance": "i need to get kalee added to my phone plan", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00154", "utterance": "what is the price of other company's similar phone plans", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00155", "utterance": "how long do i have to wait to get my refund", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00156", "utterance": "how long does it take the irs to issue a tax refund", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00157", "utterance": "do you know if it is possible to close my savings account", "predicted_intent": "close_app", "score": null}
+{"sample_id": "clinc150_oos_test_00158", "utterance": "how hard is it to close a bank account at wells fargo", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00159", "utterance": "add my wife as an authorized user to checking account 20905432", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00160", "utterance": "i would like to upgrade to full coverage for my car", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00161", "utterance": "who has the cheapest insurance for my model car in the area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00162", "utterance": "tell me the value on my current car", "predicted_intent": "get_system_info", "score": null}
+{"sample_id": "clinc150_oos_test_00163", "utterance": "where can i list my vehicle for sell", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00164", "utterance": "what is the price to buy more data on my phone", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00165", "utterance": "i need to add a person to my bank account", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00166", "utterance": "who is the best local real estate agent", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00167", "utterance": "i want to install new tiles in my kitchen", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00168", "utterance": "what's the way for delta to cancel a flight", "predicted_intent": "negation", "score": null}
+{"sample_id": "clinc150_oos_test_00169", "utterance": "read the phone number for mom in my phone contacts", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00170", "utterance": "create a contact labeled mom", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00171", "utterance": "do other providers have better coverage than my cell carrier", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00172", "utterance": "does centurytel offer any better plans than the one i'm on", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00173", "utterance": "what's going on in the world today, anything major", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00174", "utterance": "what is the extra digits that are sometimes included on my zip code", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00175", "utterance": "what's the extended zipcode for my address", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00176", "utterance": "is there an alternate bus stop close to my home i can use", "predicted_intent": "negation", "score": null}
+{"sample_id": "clinc150_oos_test_00177", "utterance": "what stores are in the local mall", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00178", "utterance": "add mary to my phone plan, please", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00179", "utterance": "how much is it to get more data on my phone plan", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00180", "utterance": "can i use direct deposit for my tax refund", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00181", "utterance": "how much of a refund will i get this year", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00182", "utterance": "please take all my money out of my checking account and close the account", "predicted_intent": "context_close", "score": null}
+{"sample_id": "clinc150_oos_test_00183", "utterance": "what are cars like mine selling for online", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00184", "utterance": "what's the blue book value of my car", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00185", "utterance": "what are the last 4 digits of my credit card number", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00186", "utterance": "switch over to low power mode to preserve battery life", "predicted_intent": "sleep_system", "score": null}
+{"sample_id": "clinc150_oos_test_00187", "utterance": "show me the most popular nonfiction book currently on the market", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00188", "utterance": "can you recommend some fiction books", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00189", "utterance": "how can i repair a broken watch", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00190", "utterance": "what's out at the theaters right now", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00191", "utterance": "what is the most popular movie currently in theaters", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00192", "utterance": "what is the cheapest new car for this year", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00193", "utterance": "show me new cars with the highest safety rating", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00194", "utterance": "i am looking for a suit for work", "predicted_intent": "create_folder", "score": null}
+{"sample_id": "clinc150_oos_test_00195", "utterance": "i need to find a black suit under $100", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00196", "utterance": "what is a good laptop for gaming", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00197", "utterance": "show me laptops for sale that are under $2,000", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00198", "utterance": "which element on the periodic table is k", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00199", "utterance": "what kind of bonds do molecules have", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00200", "utterance": "how much is my car worth used", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00201", "utterance": "look up prices for parking at the airport over the weekend", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00202", "utterance": "what is the best way for dealing with the airport", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00203", "utterance": "what are my hours this week at work", "predicted_intent": "list_directory", "score": null}
+{"sample_id": "clinc150_oos_test_00204", "utterance": "can you check my voicemail", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00205", "utterance": "how many voicemails are currently in my inbox", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00206", "utterance": "i would like to know how long a charge is suppose to last on my phone", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00207", "utterance": "check battery health on this device", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00208", "utterance": "what is a well reviewed book for a teenage girl to read", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00209", "utterance": "i want to find new cyberpunk fiction books", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00210", "utterance": "what channel is cw on", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00211", "utterance": "what is the most rented movie this week", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00212", "utterance": "what is a good movie to go see in theaters for a family with young kids", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00213", "utterance": "i would like to find a stylish suit for a party", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00214", "utterance": "can you give me suggestions for a professional suit under $200", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00215", "utterance": "when is it cheapest to travel to hawaii", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00216", "utterance": "i need a laptop with 16gb of ram", "predicted_intent": "get_system_info", "score": null}
+{"sample_id": "clinc150_oos_test_00217", "utterance": "what is the best reviewed laptop available on the market", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00218", "utterance": "give me information about the element carbon and its reactions with hydrogen", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00219", "utterance": "what is a good chemistry experiment to learn from", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00220", "utterance": "how much is this years model of my car cost", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00221", "utterance": "how do i best deal with the airport", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00222", "utterance": "remind me of the address for my workplace please", "predicted_intent": "context_move", "score": null}
+{"sample_id": "clinc150_oos_test_00223", "utterance": "what time do i have to go to work today", "predicted_intent": "create_folder", "score": null}
+{"sample_id": "clinc150_oos_test_00224", "utterance": "how many voicemail messages do i have", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00225", "utterance": "erase all voicemails in my inbox please", "predicted_intent": "undo_last_action", "score": null}
+{"sample_id": "clinc150_oos_test_00226", "utterance": "can you look up grocery coupons for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00227", "utterance": "what is money used for", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00228", "utterance": "what are some natural remedies to help ease stress", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00229", "utterance": "what are some good methods of relieving stress", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00230", "utterance": "how do you make sure a bridge doesn't fall down", "predicted_intent": "negated_ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00231", "utterance": "what is the median salary for someone with an engineering degree", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00232", "utterance": "what size pipes are used for sinks", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00233", "utterance": "why would the water be turned off", "predicted_intent": "shutdown_system", "score": null}
+{"sample_id": "clinc150_oos_test_00234", "utterance": "what is a good sink filter for water", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00235", "utterance": "what does water taste like", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00236", "utterance": "are there any sales on groceries today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00237", "utterance": "when was my lawn last mowed", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00238", "utterance": "what store has the best deals going on right now", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00239", "utterance": "can you tell me the best time to visit downtown when driving", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00240", "utterance": "am i currently connected to wifi", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00241", "utterance": "is there an internet outage in my area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00242", "utterance": "tell me about personal finance", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00243", "utterance": "does amazon collect my personal information", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00244", "utterance": "check the status of my amazon orders for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00245", "utterance": "what is the official language of romania", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00246", "utterance": "show me the best times to book flights for traveling to another country", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00247", "utterance": "disconnect from wifi immediately please", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00248", "utterance": "am i connected to wifi", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00249", "utterance": "list the contents of my safety deposit box at the bank", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00250", "utterance": "what's the more secure bank vault", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00251", "utterance": "what coupons do i have for restaurants", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00252", "utterance": "how do i make money", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00253", "utterance": "can you give me some stress management tips", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00254", "utterance": "how unhealthy is stress", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00255", "utterance": "what's the best way to build a skyscraper", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00256", "utterance": "find engineering programs to apply to", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00257", "utterance": "what kind of glue is used for gluing pipes together", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00258", "utterance": "check to see how many miles are on my car", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00259", "utterance": "how do i change my windshield wipers", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00260", "utterance": "how many ppm of particulate is in my local water", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00261", "utterance": "what color is water", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00262", "utterance": "is anything on my grocery list on sale today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00263", "utterance": "how long does it take for grass seed to grow on my lawn", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00264", "utterance": "please activate a wireless hotspot so i can use the internet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00265", "utterance": "look up a good broker for mutual funds", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00266", "utterance": "what are the best personal finance practices", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00267", "utterance": "will amazon ship an order even if there was a pricing mistake", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00268", "utterance": "where did mandarin originate from", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00269", "utterance": "what are some of the most visited countries for people looking to travel abroad", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00270", "utterance": "tell me which wifi network you are connected to right now", "predicted_intent": "list_directory", "score": null}
+{"sample_id": "clinc150_oos_test_00271", "utterance": "what is my current signal strength", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00272", "utterance": "if i'm locked in a bank vault what's the best way to get out", "predicted_intent": "lock_system", "score": null}
+{"sample_id": "clinc150_oos_test_00273", "utterance": "how do i upgrade my operating system", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00274", "utterance": "how much ram does my computer have", "predicted_intent": "get_system_info", "score": null}
+{"sample_id": "clinc150_oos_test_00275", "utterance": "is it ok to feed dogs people food", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00276", "utterance": "how do you fix a leaking sink", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00277", "utterance": "how do you unclog a toilet", "predicted_intent": "undo_action", "score": null}
+{"sample_id": "clinc150_oos_test_00278", "utterance": "can you tell me local crime in my area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00279", "utterance": "what's the power consumption of my fridge", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00280", "utterance": "what is the warranty on my microwave", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00281", "utterance": "how do i use my microwaves defrost", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00282", "utterance": "how do you get red wine out of the carpet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00283", "utterance": "how do i get stains out of the carpet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00284", "utterance": "what is the highest quality carpet available", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00285", "utterance": "has everyone come home from school", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00286", "utterance": "what time did my daughter get home from her date", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00287", "utterance": "is my computer free from viruses", "predicted_intent": "lock_system", "score": null}
+{"sample_id": "clinc150_oos_test_00288", "utterance": "are you allowed to call someone a dirty name as part of free speech", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00289", "utterance": "can you really get arrested for yelling fire in a crowded theater", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00290", "utterance": "what amendment guarantees the freedom of speech to americans", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00291", "utterance": "do employers have to honor freedom of speech", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00292", "utterance": "what's the average score on a round of golf", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00293", "utterance": "where is the closest driving range", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00294", "utterance": "when does tiger woods play next", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00295", "utterance": "how can i improve my golf swing", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00296", "utterance": "are your step-parent's parents considered your grandparents", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00297", "utterance": "what's a good gift to get for your grandparents", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00298", "utterance": "what year did my grandparents get married", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00299", "utterance": "fun gift ideas to give to grandparents", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00300", "utterance": "which came first; greek mythology or roman mythology", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00301", "utterance": "how many greek mythology characters are there", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00302", "utterance": "who created the world in greek mythology", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00303", "utterance": "what was hercules the god of", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00304", "utterance": "how many harry potter books are there", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00305", "utterance": "what is harry's real name", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00306", "utterance": "who played ronald weasly", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00307", "utterance": "how do you repel a bear when you're out on a hike", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00308", "utterance": "where's the best place to hike in the rockies", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00309", "utterance": "what should i wear to hike", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00310", "utterance": "what is the main cause of becoming homeless", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00311", "utterance": "how many people are jobless in america", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00312", "utterance": "how many homeless people are there", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00313", "utterance": "where are most homeless people", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00314", "utterance": "are indians nowadays reminiscent of a decade ago", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00315", "utterance": "what were indians like 100 years ago", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00316", "utterance": "how old is jennifer aniston", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00317", "utterance": "i need tips on how to overcome insomnia", "predicted_intent": "sleep_system", "score": null}
+{"sample_id": "clinc150_oos_test_00318", "utterance": "how many people have insomnia", "predicted_intent": "sleep_system", "score": null}
+{"sample_id": "clinc150_oos_test_00319", "utterance": "what causes dyslexia", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00320", "utterance": "is insomnia curable", "predicted_intent": "sleep_system", "score": null}
+{"sample_id": "clinc150_oos_test_00321", "utterance": "what are sigmund freud's most famous books", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00322", "utterance": "what year was jane austen born", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00323", "utterance": "where is te lawrence", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00324", "utterance": "who is jane goodall", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00325", "utterance": "how long does it take to get your yellow belt in karate", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00326", "utterance": "what's the most practiced form of mma in the world", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00327", "utterance": "what is the highest belt in karate", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00328", "utterance": "where does jiu jitsu originate", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00329", "utterance": "what's the proper subject verb order in japanese", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00330", "utterance": "how do i learn more about linguistics", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00331", "utterance": "what kind of paint do makeup artists use", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00332", "utterance": "the bus moves with tyre", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00333", "utterance": "how the bus moves", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00334", "utterance": "what are some good resources to learn about mental illness", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00335", "utterance": "are people with a mental illness eligible for disability", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00336", "utterance": "how many people suffer from mental illness", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00337", "utterance": "how can i get help for my mental health", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00338", "utterance": "what's trending now", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00339", "utterance": "what's the first romantic movie ever made", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00340", "utterance": "when was the term \"zombie\" first used", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00341", "utterance": "what kind of traits do vampires have", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00342", "utterance": "what do mummies eat", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00343", "utterance": "send information on flood clean up to my phone", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00344", "utterance": "what's the cost of buying a sump pump", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00345", "utterance": "recommend a flood clean up service", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00346", "utterance": "what is the safest model of airplane to fly in", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00347", "utterance": "what year was the first airplane built in", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00348", "utterance": "what's the best reviewed local roof repair place", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00349", "utterance": "what's the best type of plan to upgrade to", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00350", "utterance": "give me a suggestion for roofers", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00351", "utterance": "where can i buy new shingles", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00352", "utterance": "what's the safest pet to be around toddlers", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00353", "utterance": "why is my dog vomiting after eating", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00354", "utterance": "tiger", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00355", "utterance": "what's the average rent of apartments in my city", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00356", "utterance": "are there any apartments for rent nearby", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00357", "utterance": "what are apartment prices now", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00358", "utterance": "what's the highest building in the world", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00359", "utterance": "where is the closest architecture college", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00360", "utterance": "where can i submit my architecture plans", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00361", "utterance": "who is the best architecture", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00362", "utterance": "please give me a listing of all the bottled water brands in the area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00363", "utterance": "what are the lowest prices of bottled water at costco", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00364", "utterance": "how do they filter pollutants out of bottled water", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00365", "utterance": "what's the cost of bottled water", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00366", "utterance": "what's the cost to have a business card printed", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00367", "utterance": "when can i get a business card printed locally", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00368", "utterance": "what to use to design my business cards", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00369", "utterance": "download all the photos off my phone into the cloud", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00370", "utterance": "tell me about that kind of cameras", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00371", "utterance": "how much is the new nikon camera", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00372", "utterance": "what kind of camera should i buy", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00373", "utterance": "how much candy have i consumed this week", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00374", "utterance": "how many flavors of mnm's are there", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00375", "utterance": "who makes milky way bars", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00376", "utterance": "how safe is it to consume the substance h2o", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00377", "utterance": "how many elements are on the periodic table", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00378", "utterance": "what's the chemical composition of a fart", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00379", "utterance": "what is phosphorus on the periodic table", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00380", "utterance": "look up some christmas songs for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00381", "utterance": "is espn covering the golden state warriors game", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00382", "utterance": "how many calories does doing 20 situps burn", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00383", "utterance": "what is a normal resting heart rate", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00384", "utterance": "should i run every day", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00385", "utterance": "how many months do i left in my hbo subscription", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00386", "utterance": "when does game of thrones return on hbo", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00387", "utterance": "cancel my subscription to scientific american", "predicted_intent": "negation", "score": null}
+{"sample_id": "clinc150_oos_test_00388", "utterance": "i'd like to renew my subscription to playboy", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00389", "utterance": "what are popular lifestyle magazines", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00390", "utterance": "what are popular sports magazines", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00391", "utterance": "how can i use make up to cover a cut on my cheek", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00392", "utterance": "what's the best make-up to cover a black eye", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00393", "utterance": "send me videos of how to do a smoky eye", "predicted_intent": "context_move", "score": null}
+{"sample_id": "clinc150_oos_test_00394", "utterance": "whats the best rated lipstick", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00395", "utterance": "when will the government file another antitrust suit against microsoft", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00396", "utterance": "when will microsoft drop support for windows 7", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00397", "utterance": "how do i make a sentence have stylized strike out in microsoft word", "predicted_intent": "paste_text", "score": null}
+{"sample_id": "clinc150_oos_test_00398", "utterance": "how can i control where microsoft word inserts a page break", "predicted_intent": "close_app", "score": null}
+{"sample_id": "clinc150_oos_test_00399", "utterance": "what are the current prices for mushrooms", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00400", "utterance": "what bands are touring in my city this week", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00401", "utterance": "i need for you to look up some of the major gods in mythology", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00402", "utterance": "what was the original name of jesus in egyptian myth", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00403", "utterance": "was the god osiris a titan or an old god", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00404", "utterance": "tell me who aphrodite is", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00405", "utterance": "what activities can i to do outside today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00406", "utterance": "when will the daffodils bloom this year", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00407", "utterance": "what zelda games are available on the switch", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00408", "utterance": "i want to buy some nintendo switch game", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00409", "utterance": "how much does a nintendo switch cost", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00410", "utterance": "show me a cool nintendo switch game", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00411", "utterance": "can you check how many miles i walked today when i was out get the info from my phone", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00412", "utterance": "can you check how many steps i have walked in the last week from my phone app", "predicted_intent": "switch_app", "score": null}
+{"sample_id": "clinc150_oos_test_00413", "utterance": "what should i do if it hurts when i pee", "predicted_intent": "sleep_system", "score": null}
+{"sample_id": "clinc150_oos_test_00414", "utterance": "what are the symptoms of cancer", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00415", "utterance": "how many pokemon have i caught in my pokemon go app", "predicted_intent": "switch_app", "score": null}
+{"sample_id": "clinc150_oos_test_00416", "utterance": "tell me what pokemon is", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00417", "utterance": "has the school my kids go to been in the news for any reason", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00418", "utterance": "are there any school closures today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00419", "utterance": "how long is the school year", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00420", "utterance": "why did a bunch of christians go off murdering muslims in the middle ages", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00421", "utterance": "what was the point of the crusades", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00422", "utterance": "what other countries speak the english language", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00423", "utterance": "why doesn't english have consistent forms", "predicted_intent": "negated_ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00424", "utterance": "do they speak english in australia", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00425", "utterance": "who teaches english near me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00426", "utterance": "can you see what the budget for the united states military was in 2018", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00427", "utterance": "can you look at what the oldest age is someone can enlist in the army", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00428", "utterance": "how many years do you need to be in the army to get a college tuition", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00429", "utterance": "where are most the servicemen right now", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00430", "utterance": "what movies are playing at my local cinemax", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00431", "utterance": "what time is a star is born showing", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00432", "utterance": "what movies are playing", "predicted_intent": "list_apps", "score": null}
+{"sample_id": "clinc150_oos_test_00433", "utterance": "can you get me the scores from the games that were played last night", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00434", "utterance": "has there been any times when lebron james was arrested", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00435", "utterance": "what are the new player rankings for the nhl", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00436", "utterance": "who won in the gsw vs suns game last night", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00437", "utterance": "give me the news on the newspaper today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00438", "utterance": "tell me a list of my local papers", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00439", "utterance": "what's the newspaper today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00440", "utterance": "would you let me know who won the gold metal in gymnastics at the olympics", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00441", "utterance": "at the olympics, what country won the gold medal in basketball", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00442", "utterance": "where will the next olympics be hosted", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00443", "utterance": "when are the winter olympic games", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00444", "utterance": "what films are in the running for best song at this year's oscars", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00445", "utterance": "who are the nominees for best picture this year", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00446", "utterance": "give me information on the oscars", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00447", "utterance": "tell me about the oscars", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00448", "utterance": "why did we elect this woman who made amazon leave and take its jobs with it", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00449", "utterance": "how many people live in vermillion", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00450", "utterance": "what's a good way to organize my tools in my garage", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00451", "utterance": "what's the cost of a good pegboard", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00452", "utterance": "is the stop sign around the corner still knocked over", "predicted_intent": "negation", "score": null}
+{"sample_id": "clinc150_oos_test_00453", "utterance": "is there a fork in the road sign at main & 1st avenue", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00454", "utterance": "are there cameras hidden in stop lights", "predicted_intent": "negation", "score": null}
+{"sample_id": "clinc150_oos_test_00455", "utterance": "what does a flashing yellow light mean", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00456", "utterance": "what is the deadline to register at university of georgia", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00457", "utterance": "what universities are nearby to me and highly rated", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00458", "utterance": "what are the top rated universities within my state", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00459", "utterance": "will the anti-vaxxers die off if no one gives them vaccines", "predicted_intent": "negated_negation", "score": null}
+{"sample_id": "clinc150_oos_test_00460", "utterance": "how safe is the herpes vaccine they give women", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00461", "utterance": "where can i get the flu shot", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00462", "utterance": "when do i have to get the mmr", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00463", "utterance": "how much are the clorox detergents", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00464", "utterance": "when will nightwish be touring through my city", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00465", "utterance": "does iron maiden have any new releases", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00466", "utterance": "tell me something about linkin park", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00467", "utterance": "i need you to check the resistance of a coil wrapped 6 times with an id of 25mm", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00468", "utterance": "can you tell me whether the knicks will play the lakers this week", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00469", "utterance": "what do you do if your 4 year old just ate playdoh", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00470", "utterance": "when do the kids get out of school today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00471", "utterance": "please check up on my son's homework", "predicted_intent": "list_directory", "score": null}
+{"sample_id": "clinc150_oos_test_00472", "utterance": "give me a list of the top three landscaping companies nearby", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00473", "utterance": "when should you mow your grass after it's rained", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00474", "utterance": "how much sugar was in my urine this morning", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00475", "utterance": "what's a good blouse to wear with pink shoes", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00476", "utterance": "what are the best jeans in my size", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00477", "utterance": "how much does it cost to spay a puppy", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00478", "utterance": "what's the best style shoe to wear to the prom", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00479", "utterance": "can you tell me about that tornado that just tore up alabama", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00480", "utterance": "tell me what the hot topics are that are trending on google", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00481", "utterance": "what happened with the summit between trump and jong", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00482", "utterance": "check and see what the local news in broadcasting", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00483", "utterance": "please uninstall this intrusive social media app", "predicted_intent": "switch_app", "score": null}
+{"sample_id": "clinc150_oos_test_00484", "utterance": "upload the pictures to the correct album", "predicted_intent": "context_move", "score": null}
+{"sample_id": "clinc150_oos_test_00485", "utterance": "i have a super runny nose and want to find a doctor", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00486", "utterance": "which medicine to relieve my cough", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00487", "utterance": "how do i get rid of blocked nose at home", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00488", "utterance": "how do i get rid of sore throat at home", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00489", "utterance": "how can i make my living room appear to be bigger than it is", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00490", "utterance": "i'd like to find some curtains that look good in this room", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00491", "utterance": "how to paint walls", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00492", "utterance": "how to fix walls", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00493", "utterance": "can you tell me the purpose of a safe deposit box", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00494", "utterance": "can you store a gun in a safe deposit box", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00495", "utterance": "how do you get a safe deposit box", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00496", "utterance": "look up how to apply cream to smooth itchiness", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00497", "utterance": "how do i deal with angry, painful red bumps", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00498", "utterance": "where should i go if i hammered a nail through my foot", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00499", "utterance": "how long does it take to call an ambulance", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00500", "utterance": "how to get the right medicine", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00501", "utterance": "how to take care of the sick", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00502", "utterance": "do vegans really want to blame cows for climate change", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00503", "utterance": "give me a recommendation for a local landscaper", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00504", "utterance": "i need to hire a grass treatment specialist", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00505", "utterance": "when is the best time of year for pruning", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00506", "utterance": "find someone local who mows lawns", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00507", "utterance": "create a speech on historical events surrounding albert einstein", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00508", "utterance": "create a pamphlet on albert einsteins childhood", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00509", "utterance": "what is albert einstein famous for", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00510", "utterance": "when was albert einstein born", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00511", "utterance": "when will cameron release the sequel to avatar", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00512", "utterance": "can you please start the avatar movie for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00513", "utterance": "is the movie avatar culturally insensitive", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00514", "utterance": "could you create a new avatar for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00515", "utterance": "does bill gates still have any material participation in the running of microsoft", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00516", "utterance": "tell me more about bill gates", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00517", "utterance": "give me the weather forecast for today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00518", "utterance": "what is bitcoin trading for currently", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00519", "utterance": "where can i have a black and white photo blown up to poster size", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00520", "utterance": "adjust the contrast of the black and white photos", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00521", "utterance": "can you colorize a black and white photo", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00522", "utterance": "add color to the black and white photos", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00523", "utterance": "how many people were killed in the boston marathon by bombers", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00524", "utterance": "compile a list of historical events from the boston marathon", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00525", "utterance": "time my next run at the boston marathon", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00526", "utterance": "when will the next boston marathon be", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00527", "utterance": "look up which animal is represented in this year's chinese new year", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00528", "utterance": "what is the animal for this chinese new year", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00529", "utterance": "would it be legal to have battles to the death in a homemade colosseum", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00530", "utterance": "do the romans still use the colosseum for anything today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00531", "utterance": "where is the colosseum", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00532", "utterance": "can you really time your compressions to queen's \"another one bites the dust\"", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00533", "utterance": "do i have to put my mouth on theirs when doing cpr", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00534", "utterance": "what is the breath to compression ratio for cpr", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00535", "utterance": "tell me how to perform cpr", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00536", "utterance": "create a for-while loop that continues 10 times", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00537", "utterance": "where are classes taught near me for c++", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00538", "utterance": "declare a variable named \"golf\"", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00539", "utterance": "how do i write c++", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00540", "utterance": "is the depiction of gold mining in the movie the ballad of buster scruggs realistic", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00541", "utterance": "do you own the mineral rights to gold nuggets you find in your back yard", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00542", "utterance": "where is the best place to mine for gold", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00543", "utterance": "when was the gold rush", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00544", "utterance": "make a list of facts about green book", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00545", "utterance": "find out when green book was created", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00546", "utterance": "who wrote green book", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00547", "utterance": "what's the main export by the peoples of greenland", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00548", "utterance": "how many people still live on greenland", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00549", "utterance": "scan my photos and tell me which hair style is most suiting for my face", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00550", "utterance": "create several photos of me with different hair styles", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00551", "utterance": "latest hair styles for long natural hair", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00552", "utterance": "show video of hair styling tips", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00553", "utterance": "did a man really die trying to be loved by a horse", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00554", "utterance": "how many acres do you need to buy a horse", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00555", "utterance": "get me a picture of a horse", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00556", "utterance": "does eating poop really help your gut fauna", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00557", "utterance": "is there a vaccine for ebola", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00558", "utterance": "find out how many latin scholars there are at the university of chicago", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00559", "utterance": "make a list of side hustles i could start today to make a little extra cash", "predicted_intent": "list_apps", "score": null}
+{"sample_id": "clinc150_oos_test_00560", "utterance": "make a list of stocks that would be good to invest in to start making money", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00561", "utterance": "how can i add my signature to the proposed bill legalizing prostitution", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00562", "utterance": "what's the roi doing arbitrage with ebay", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00563", "utterance": "do women still bare their chests for beads at mardi gras", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00564", "utterance": "when's the next mardi gras going to be", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00565", "utterance": "what is the best way to kill microbes", "predicted_intent": "close_app", "score": null}
+{"sample_id": "clinc150_oos_test_00566", "utterance": "start a speech on microbes for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00567", "utterance": "inform me of what microbes are", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00568", "utterance": "what is the top 10 best modems", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00569", "utterance": "what is the time signature for the castlevania song bloody tears", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00570", "utterance": "can you tell me what key frank zappa's keep it greasy is in", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00571", "utterance": "please go to wikipedia and search for articles related to nsa", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00572", "utterance": "can the nsa crack the encryption on my iphone", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00573", "utterance": "does the nsa listen to me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00574", "utterance": "could you pull up the nsa website", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00575", "utterance": "can you see if the octopus eggs have hatched yet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00576", "utterance": "what do you do if your cat eats an octopus", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00577", "utterance": "find out which museum houses the most post modern art in new york state", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00578", "utterance": "look up the top 3 selling post modern artists in the united states", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00579", "utterance": "create a portrait for me using post modern art", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00580", "utterance": "find me examples of post modern art", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00581", "utterance": "find the names of all the rain forests located in south america", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00582", "utterance": "does cutting down the rain forest really add to global warming", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00583", "utterance": "what's the current demand for wood from rain forests", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00584", "utterance": "what's the current prevailing interest rate for mortgages in my area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00585", "utterance": "how's the real estate market doing this week", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00586", "utterance": "please list my real estate for sale", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00587", "utterance": "make an ad to sell my real estate", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00588", "utterance": "what's the status of robotic servants from japan", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00589", "utterance": "finish the final touches on my newest robotic creation", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00590", "utterance": "can a robot really travel back in time", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00591", "utterance": "program my new robot to bring me snacks", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00592", "utterance": "how long would it take you to die of thirst in the sahara desert", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00593", "utterance": "can a samurai sword deflect a bullet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00594", "utterance": "how much for a samurai sword", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00595", "utterance": "make a list of what materials have been used for spacesuits", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00596", "utterance": "what size space suit should you get based on your girth", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00597", "utterance": "see if you can purchase a spacesuit online", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00598", "utterance": "compile a folder of paintings of sparta", "predicted_intent": "list_directory", "score": null}
+{"sample_id": "clinc150_oos_test_00599", "utterance": "display history of sparta", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00600", "utterance": "compile a list of articles pertaining to venture capital funding for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00601", "utterance": "start a portfolio on venture capital funding for me to look over", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00602", "utterance": "how do i get venture capital for my app", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00603", "utterance": "what's the latest vc funded company", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00604", "utterance": "i'd like to hire a wedding planner and need help finding one", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00605", "utterance": "how to plan for weddings", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00606", "utterance": "find out how many whales are currently in monterey bay", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00607", "utterance": "make a chart of the different types of whales", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00608", "utterance": "what did my best friend do in the kitchen while we were gone", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00609", "utterance": "what's my boss' home address", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00610", "utterance": "what's it like to have parents who actually love you", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00611", "utterance": "is there any news if my parents survived the crash", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00612", "utterance": "tell me who gives the best motivational speeches on the web", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00613", "utterance": "find an article on celebrities who made it out of poverty", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00614", "utterance": "send me a motivational quote everyday for the next week", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00615", "utterance": "who is the hardest working man in hollywood", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00616", "utterance": "tell me where i can get more information on getting a job at the post office", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00617", "utterance": "pull up the classifieds and read the career section to me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00618", "utterance": "help me find a new position as a programmer", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00619", "utterance": "what's the best career search website", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00620", "utterance": "write the next chapter of my biography and let me know when you have finished it", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00621", "utterance": "give me a list of the biographies written by nyu professors after 2001", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00622", "utterance": "i would like for you to start a biography on me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00623", "utterance": "show me all biographies on teddy kennedy", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00624", "utterance": "find out what supplies i am missing and will need on my upcoming camping trip", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00625", "utterance": "what are the camping restrictions at bear island", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00626", "utterance": "find articles that can help me advance my position in my work field", "predicted_intent": "list_directory", "score": null}
+{"sample_id": "clinc150_oos_test_00627", "utterance": "show me what one should do to get ahead in a tech corporation", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00628", "utterance": "get me a copy of a book on negotiation in the workplace", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00629", "utterance": "look up ways for me to advance my job placement", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00630", "utterance": "see if there is a recipe to make a casserole without any dairy", "predicted_intent": "negated_ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00631", "utterance": "tell me in how many different colors i can get dinner plates from pier one imports", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00632", "utterance": "tell me amazon's choice for a set of 4 dinner plates", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00633", "utterance": "find out where i can by melamine dinner plates", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00634", "utterance": "find out what the maximum memory size is that i can buy in a dvd", "predicted_intent": "get_system_info", "score": null}
+{"sample_id": "clinc150_oos_test_00635", "utterance": "tell me who makes the best dvd's for movie storage", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00636", "utterance": "how many dvds do i currently have on file", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00637", "utterance": "give me a listing of all my dvd's", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00638", "utterance": "look up the conversion rate for the euro to dollar exchange", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00639", "utterance": "how do i put a lens that's fallen out back in my glasses", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00640", "utterance": "i need you to order a new pair of eyeglasses for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00641", "utterance": "tell me what my current eyeglasses prescription is", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00642", "utterance": "show me examples of cute eyeglass frames", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00643", "utterance": "make a list of all sites in the us where spirits have been seen at night", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00644", "utterance": "tell me how to get rid of a spirit that's haunting me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00645", "utterance": "show me how to contact a paranormal spirit", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00646", "utterance": "tell me a scary story", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00647", "utterance": "show me the goals of my local police department in terms of reducing crime", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00648", "utterance": "make a list of goals i need to meet in order to write a book", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00649", "utterance": "what is the distance between the goal posts in football", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00650", "utterance": "remind me what my weight loss goals are", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00651", "utterance": "give me a list of tax attorneys that practice in my city", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00652", "utterance": "tell me how i can file a pleading in circuit court", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00653", "utterance": "give me the number of a traffic attorney near here", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00654", "utterance": "what are the top rated local lawyers", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00655", "utterance": "find out how many miles the mississippi waterway runs", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00656", "utterance": "tell me what the longest tributary is in venezuela", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00657", "utterance": "please book another boat for this weekends trip", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00658", "utterance": "get me a list of universities that provide full scholarships in arizona", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00659", "utterance": "tell me where to go to get my son enrolled in public kindergarten", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00660", "utterance": "do a job search on monstercom for jobs in the tech field in arlington, va", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00661", "utterance": "i need to find work, help me connect to a local business through linkedin", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00662", "utterance": "detail a list of possible job openings in the miami public school system", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00663", "utterance": "look for a position similar to mine that is open around my area", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00664", "utterance": "find out where one can get involved in discussing local election issues", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00665", "utterance": "give me a list of the top 5 issues people have in this country", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00666", "utterance": "what is the government department that regulates emissions", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00667", "utterance": "what's the highest rated social services non-profit", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00668", "utterance": "explain to me the process of evaporation", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00669", "utterance": "how do i write an iep for a high schooler", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00670", "utterance": "tell me how to refinish a wooden desk", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00671", "utterance": "tell me how to make a lesson plan", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00672", "utterance": "tell me where i can get the cheapest tennis balls on the internet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00673", "utterance": "play the current tennis match on the tv in the living room", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00674", "utterance": "give me a list of the top 10 tennis players in the world", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00675", "utterance": "make a chart of all the tennis scores from this year", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00676", "utterance": "find the best prices for toothpaste at any store within a 5 mile radius of my location", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00677", "utterance": "tell me what the best shampoo is for someone with dry scalp", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00678", "utterance": "what's the best price on a gray xl ll bean men's parka", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00679", "utterance": "tell me who has the cheapest watch bands on ebay", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00680", "utterance": "how do i set the time on my tag heuer", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00681", "utterance": "tell me the steps as to how to begin a career as a journalist", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00682", "utterance": "give me prices on a copy of the mla grammar handbook", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00683", "utterance": "put words on the paper about what you want", "predicted_intent": "switch_app", "score": null}
+{"sample_id": "clinc150_oos_test_00684", "utterance": "put into words what you want", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00685", "utterance": "what kind of foods are border collies allergic to", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00686", "utterance": "find out how i can best clip my dog's nails", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00687", "utterance": "what is the lifespan of a border collie", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00688", "utterance": "look up daily dog kennels in my area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00689", "utterance": "give me a list of grocery stores that sell japanese sweet potatoes", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00690", "utterance": "tell me the price of bananas at whole foods this week", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00691", "utterance": "call the grocery store and get their operational hours", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00692", "utterance": "call an uber to take me to the closest grocery store", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00693", "utterance": "show me how many community centers are located within 5 miles of my location", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00694", "utterance": "which houses do not have automatic spot lights in front of their garage", "predicted_intent": "negated_negation", "score": null}
+{"sample_id": "clinc150_oos_test_00695", "utterance": "are all the street lamps working on my street", "predicted_intent": "list_directory", "score": null}
+{"sample_id": "clinc150_oos_test_00696", "utterance": "make a list of all community gardens near me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00697", "utterance": "tell me where to send my resume in order to get a job at delta airlines", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00698", "utterance": "review my resume for spelling errors", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00699", "utterance": "please print out copies of my resume", "predicted_intent": "copy_text", "score": null}
+{"sample_id": "clinc150_oos_test_00700", "utterance": "please spell check my resume", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00701", "utterance": "where can i get 100% merino wool t-shirts on the internet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00702", "utterance": "show me all listings on amazon for leather belts for men", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00703", "utterance": "tell me how many blue ties i own", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00704", "utterance": "who is the start of the movie almost famous", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00705", "utterance": "search up someone who plays in a movie", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00706", "utterance": "search up the cast in the walking dead", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00707", "utterance": "tell me about the amusement park", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00708", "utterance": "what's the amusement park like", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00709", "utterance": "take a ride on the ferris wheel", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00710", "utterance": "go on the ferris wheel", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00711", "utterance": "what is the cost of four double a batteries", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00712", "utterance": "instruct a list of all the brands of cereal manufactured by kelloggs", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00713", "utterance": "compare prices of malt-o-meal to kelloggs", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00714", "utterance": "what kinds of cereal are gluten free", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00715", "utterance": "what kinds of cereal are low sugar", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00716", "utterance": "what is the last time the living room was vacuumed", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00717", "utterance": "search all movies created by disney in the 1980's", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00718", "utterance": "does disney world close when it storms", "predicted_intent": "close_app", "score": null}
+{"sample_id": "clinc150_oos_test_00719", "utterance": "mickey mouse is a huge part of disney", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00720", "utterance": "what are the hours for disney world", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00721", "utterance": "what time did i get the last text message i received", "predicted_intent": "type_text", "score": null}
+{"sample_id": "clinc150_oos_test_00722", "utterance": "please read me the last text message i received", "predicted_intent": "type_text", "score": null}
+{"sample_id": "clinc150_oos_test_00723", "utterance": "read my friend's text message", "predicted_intent": "type_text", "score": null}
+{"sample_id": "clinc150_oos_test_00724", "utterance": "watch the stories on instagram", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00725", "utterance": "update my status on instagram", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00726", "utterance": "can you check on what it would cost me to upgrade my iphone with t-mobile", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00727", "utterance": "please alert me when my iphone battery falls below 30%", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00728", "utterance": "can you look at when the next iphone is due out", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00729", "utterance": "what type of industries do innovation managers work in", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00730", "utterance": "what are the requirements of a lab technician", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00731", "utterance": "generate a list of 20 songs that include the word love in the title", "predicted_intent": "list_apps", "score": null}
+{"sample_id": "clinc150_oos_test_00732", "utterance": "create a 500 word letter expressing love", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00733", "utterance": "find a couple's therapist who can help me and my wife", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00734", "utterance": "what does the average cost of an engagement ring", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00735", "utterance": "what is popular in fashion right now", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00736", "utterance": "does denim go with anything", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00737", "utterance": "accept incoming phone call", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00738", "utterance": "deny incoming phone call", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00739", "utterance": "what do i wear on my feet when it rains", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00740", "utterance": "what do i put on my feet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00741", "utterance": "what are the words to the chorus for this song", "predicted_intent": "switch_app", "score": null}
+{"sample_id": "clinc150_oos_test_00742", "utterance": "display the song lyrics for me", "predicted_intent": "type_text", "score": null}
+{"sample_id": "clinc150_oos_test_00743", "utterance": "google \"odell beckham free agency\"", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00744", "utterance": "clear my search history", "predicted_intent": "undo_last_action", "score": null}
+{"sample_id": "clinc150_oos_test_00745", "utterance": "compare the new life growth in trees when the seasons change", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00746", "utterance": "plant all your flowers just after easter in early april", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00747", "utterance": "find a good toy to give a 5 year old boy that costs less than $40", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00748", "utterance": "find out where i can buy a barbie doll for my niece", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00749", "utterance": "look on amazon for the price of a nitendo switch", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00750", "utterance": "what brand was the last advertisement for", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00751", "utterance": "how do i skip all of the advertisements", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00752", "utterance": "make a list of decor i would need to have a titanic themed birthday party", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00753", "utterance": "aquire the soundtracks from the movie if i stay and add them to my ipod", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00754", "utterance": "i watched \"were the millers\" on netflix last night", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00755", "utterance": "can you find \"were the millers\" on hulu", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00756", "utterance": "how many people have held the role of county attorney bearing the family name \"dixon\"", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00757", "utterance": "tell me about the candidates running for local office in my area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00758", "utterance": "find out who is the representative of my district", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00759", "utterance": "generate a list of the past 10 judge executives", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00760", "utterance": "look up the email address of the local police", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00761", "utterance": "how many hits have i done today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00762", "utterance": "change out the older photos with the newer ones", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00763", "utterance": "organize photos by year they were taken", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00764", "utterance": "can you group my photos by location", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00765", "utterance": "organize my photos by date please", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00766", "utterance": "tell me what my local park's policy is on letting dogs off of leashes", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00767", "utterance": "look up the operating hours of my local park on weekends", "predicted_intent": "switch_app", "score": null}
+{"sample_id": "clinc150_oos_test_00768", "utterance": "how many parks are within 20 miles of me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00769", "utterance": "check to see if i still have allergy medication", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00770", "utterance": "sign me up for the writing class you told me about 2 days ago", "predicted_intent": "type_text", "score": null}
+{"sample_id": "clinc150_oos_test_00771", "utterance": "find articles on essay writing for beginners", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00772", "utterance": "how long should an essay be", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00773", "utterance": "how do you start an essay", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00774", "utterance": "what should you do if your laundry machine is making a high pitched whine", "predicted_intent": "decrease_volume", "score": null}
+{"sample_id": "clinc150_oos_test_00775", "utterance": "find out who the best appliance repairman is for the downtown area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00776", "utterance": "look up local repair shops that work on vacuum cleaners", "predicted_intent": "list_directory", "score": null}
+{"sample_id": "clinc150_oos_test_00777", "utterance": "can i get a sear's appliance repairman", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00778", "utterance": "find directions to the sunshine car wash from my house", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00779", "utterance": "can you book me an appointment at a car wash", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00780", "utterance": "what brush can i use to wash my car that won't scratch it", "predicted_intent": "negated_ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00781", "utterance": "please clean the car windows", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00782", "utterance": "vacuum out the car", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00783", "utterance": "schedule an appointment with the credit counselor for tuesday", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00784", "utterance": "find a credit mentoring service number for me please", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00785", "utterance": "how much does it cost to get two jackets dry cleaned", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00786", "utterance": "look up articles on the green dry cleaning industry", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00787", "utterance": "find a cleaner that specializes in suede", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00788", "utterance": "when should you use a dry cleaner", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00789", "utterance": "create emergency phone numbers list", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00790", "utterance": "do sets of 25 set-ups each morning til you have completed your goal", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00791", "utterance": "keep a note of how many miles you walk a day", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00792", "utterance": "how much weight should i lift to get buff", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00793", "utterance": "what's a good stretch to do to limber up", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00794", "utterance": "look up the most requested famous person for quotes", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00795", "utterance": "what is the most famous quote on the internet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00796", "utterance": "make a list of the top 100 famous quotes", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00797", "utterance": "show me the top 10 quotes by mark twain", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00798", "utterance": "what do you do if you can't stop vomiting", "predicted_intent": "negated_negation", "score": null}
+{"sample_id": "clinc150_oos_test_00799", "utterance": "what should i take for a cold", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00800", "utterance": "i have too many credit cards, is there any way you can help me organize them", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00801", "utterance": "find a credit counseling service for me on the web", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00802", "utterance": "explain how to reduce my debt burden", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00803", "utterance": "look up the current auto loan rate at chase bank", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00804", "utterance": "look up student loan offers on google", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00805", "utterance": "check current prime mortgage rate", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00806", "utterance": "what should you do if you can't be bothered to get out of bed", "predicted_intent": "negated_sleep_system", "score": null}
+{"sample_id": "clinc150_oos_test_00807", "utterance": "send me a quote from a motivational speaker twice a day", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00808", "utterance": "find me a book on motivational speaking from amazon", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00809", "utterance": "check to see if i need a pass to use the parking garages downtown", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00810", "utterance": "can you check to see which parking garages are open downtown", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00811", "utterance": "how much does it cost to use the parking garage downtown", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00812", "utterance": "what's a good way of backing out of a parking spot", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00813", "utterance": "search the web for monthly parking near my house", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00814", "utterance": "find out where parking is close to the stadium", "predicted_intent": "close_app", "score": null}
+{"sample_id": "clinc150_oos_test_00815", "utterance": "how do i get perfect alignment with the curb", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00816", "utterance": "describe to me how i can learn to make small talk", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00817", "utterance": "explain how small talk helps bind groups together", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00818", "utterance": "what do you do all day while i'm at work", "predicted_intent": "context_move", "score": null}
+{"sample_id": "clinc150_oos_test_00819", "utterance": "so, hang out around this house often", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00820", "utterance": "tell me the best way to freshen the smell in my car", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00821", "utterance": "where's the closest car wash my car smells", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00822", "utterance": "how much is auto febreeze on amazon", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00823", "utterance": "find out how to deodorize a car", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00824", "utterance": "see if you can find a good vegetable wash for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00825", "utterance": "look up website on container gardening", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00826", "utterance": "are we allowed to wash our cars during the drought", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00827", "utterance": "request a refund on the car wax i bought yesterday", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00828", "utterance": "i'd like to hire someone to wash my car", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00829", "utterance": "find out what gentlemen are wearing to weddings these days", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00830", "utterance": "find me articles on appropriate wedding attire", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00831", "utterance": "zip the back of the brides maid dress", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00832", "utterance": "rent the tuxedo the day before", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00833", "utterance": "find available letter writing classes at the local community college", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00834", "utterance": "find me a graphic tutorial on writing longhand", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00835", "utterance": "order me a book of stamps and envelopes", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00836", "utterance": "start listening to me dictate a letter", "predicted_intent": "open_app", "score": null}
+{"sample_id": "clinc150_oos_test_00837", "utterance": "email my boss, tell him i wont be in today", "predicted_intent": "negated_ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00838", "utterance": "are the schools closed", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00839", "utterance": "let me know what time the patriots game starts", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00840", "utterance": "tell me how long until the nascar race begins", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00841", "utterance": "are there any sales on liquor", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00842", "utterance": "what shows are on tonight", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00843", "utterance": "are there any new job postings in my area in the last hour for jobs on craigslist", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00844", "utterance": "see if there are any employment agencies hiring managers right now", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00845", "utterance": "can you tell me what the best places are to look for a job online", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00846", "utterance": "sign me up for the slack employment forum", "predicted_intent": "switch_app", "score": null}
+{"sample_id": "clinc150_oos_test_00847", "utterance": "please replay the last five minutes", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00848", "utterance": "can you enable subtitles", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00849", "utterance": "consult the gq website to find what men wear to weddings", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00850", "utterance": "order me a blue pin stripe suit from saville row", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00851", "utterance": "what's in fashion this month", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00852", "utterance": "is it too late to wear white", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00853", "utterance": "how many calories does jumping up and down burn", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00854", "utterance": "how many push-ups do i need to do to get ripped", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00855", "utterance": "fill up my water bottle for the gym", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00856", "utterance": "pick out an excerise outfit for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00857", "utterance": "find out how long a cold should last before i call a doctor", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00858", "utterance": "what should i take for nausea", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00859", "utterance": "how do you relieve a hangover", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00860", "utterance": "what is a good home remedy for a rash", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00861", "utterance": "i have a rash, what can i use for it", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00862", "utterance": "can you order some ointment for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00863", "utterance": "how do i get rid of an itchy rash", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00864", "utterance": "forward the text i just got from henry to giselle", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00865", "utterance": "please read the text message i just received", "predicted_intent": "type_text", "score": null}
+{"sample_id": "clinc150_oos_test_00866", "utterance": "save my text on my laptop hard drive", "predicted_intent": "copy_text", "score": null}
+{"sample_id": "clinc150_oos_test_00867", "utterance": "what time does my ex-boss leave the office", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00868", "utterance": "how much does gun ammunition cost", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00869", "utterance": "restart my newspaper delivery for monday", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00870", "utterance": "are there any messages", "predicted_intent": "type_text", "score": null}
+{"sample_id": "clinc150_oos_test_00871", "utterance": "what's that smell", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00872", "utterance": "get me a list of the best savings account rates right now", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00873", "utterance": "is beer legal in this state", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00874", "utterance": "get me articles and pics of different types of household bugs for this area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00875", "utterance": "what should i do if i saw a cockroach in my house", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00876", "utterance": "look up articles on squealing brakes for ford f-150's", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00877", "utterance": "please answer the phone and put it on speaker on the tv", "predicted_intent": "increase_volume", "score": null}
+{"sample_id": "clinc150_oos_test_00878", "utterance": "can you tell me who's calling me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00879", "utterance": "answer the phone", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00880", "utterance": "ignore call", "predicted_intent": "mute_volume", "score": null}
+{"sample_id": "clinc150_oos_test_00881", "utterance": "find out what type of wax is needed for a late model ford sedan", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00882", "utterance": "what's the first thing you should do to wash your car", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00883", "utterance": "what supplies do i need to clean my car", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00884", "utterance": "look up articles on car washing at home", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00885", "utterance": "how old is the oldest person that is in the guiness book of world records", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00886", "utterance": "how could i get into the guiness book of world records", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00887", "utterance": "what person is the heaviest ever recorded", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00888", "utterance": "who has the longest hair ever", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00889", "utterance": "can you look at what average reviews say about the new windows phone on amazon for me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00890", "utterance": "tell me a summary of reviews that oakley frogskins get on amazon", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00891", "utterance": "make me a list of the top ten reviewed hiking boots on jetcom", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00892", "utterance": "show me a tabulation of reviews for lcd tv's on amazon", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00893", "utterance": "can you tell me what happened to han solo in episode 4", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00894", "utterance": "how many movies are in the star wars series", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00895", "utterance": "how many star wars movies are there", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00896", "utterance": "who plays han solo", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00897", "utterance": "which movie is it that someone says perfectly balanced as all things should be", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00898", "utterance": "what movie is the line today is our independence day from", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00899", "utterance": "what movie is it that says today is a good day to die", "predicted_intent": "type_text", "score": null}
+{"sample_id": "clinc150_oos_test_00900", "utterance": "what movie does it's just a flesh wound come from", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00901", "utterance": "is michonne wrong for not working with the kingdom to put on the fair", "predicted_intent": "negated_negation", "score": null}
+{"sample_id": "clinc150_oos_test_00902", "utterance": "which actors have played more than 1 comic book character", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00903", "utterance": "what marvel movie did mark ruffalo first appear in", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00904", "utterance": "why did negan return to his jail cell", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00905", "utterance": "is there more than one occult that a person can join", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00906", "utterance": "can i summon a demon using just an ouija board", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00907", "utterance": "what's the best way to drown a witch", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00908", "utterance": "what does it mean to join the occult", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00909", "utterance": "did madison really bathe in the potomac naked", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00910", "utterance": "can you explain a good risk strategy to me", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00911", "utterance": "what are the rules for chess", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00912", "utterance": "fill out the paperwork for tonys new daycare center", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00913", "utterance": "i need to find a new babysitter", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00914", "utterance": "get me a list of divorce attorneys in the new york area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00915", "utterance": "how long does it take to get a divorce finalized", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00916", "utterance": "where can i find the best divorce lawyer", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00917", "utterance": "make me a map of all earthquake hotspots in the continental us", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00918", "utterance": "how much damage did the last earthquake here do", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00919", "utterance": "what was the latest tremor on the richter scale", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00920", "utterance": "get me articles on earthquake preparedness", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00921", "utterance": "what is appropriate to spend on a bouquet of flowers for mother's day", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00922", "utterance": "get me a list of personal conservation tips that i can use around the house", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00923", "utterance": "look up the average temperature changes over the last 30 years for my area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00924", "utterance": "is the polar vortex of 2019 apart of global warming", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00925", "utterance": "what is global warming", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00926", "utterance": "can you book me a tee time at cantigny at 2 pm on saturday", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00927", "utterance": "what's the best golf club to use on the lower nine", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00928", "utterance": "how do i stop my child from setting small animals on fire for amusement", "predicted_intent": "negation", "score": null}
+{"sample_id": "clinc150_oos_test_00929", "utterance": "review chapter 6 with my son and verify his math homework answers", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00930", "utterance": "can you look up how i shoot a time lapse video on my iphone camera or is it even possible", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00931", "utterance": "how do i turn up the resolution that i am taking pictures in on my camera phone", "predicted_intent": "open_file", "score": null}
+{"sample_id": "clinc150_oos_test_00932", "utterance": "print out the photos i took today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00933", "utterance": "can you find me sheet music for the beatles white album online", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00934", "utterance": "find me a good band instructor or two to compare in my area", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00935", "utterance": "can i get a starter course for the trumpet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00936", "utterance": "how many keys does a xylophone have", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00937", "utterance": "how many polar bears are still alive in the arctic", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00938", "utterance": "are polar bears on the endangered species list", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00939", "utterance": "what is the life expectancy of a polar bear", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00940", "utterance": "can a polar bear live in alabama", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00941", "utterance": "when will george rr martin publish the next game of thrones book", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00942", "utterance": "show me the new york times most popular book list for this week", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00943", "utterance": "how many books are in piers anthony virtual mode series", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00944", "utterance": "order the new book titled \"ghost work\"", "predicted_intent": "create_folder", "score": null}
+{"sample_id": "clinc150_oos_test_00945", "utterance": "please check if god is really living in a small apartment in brussels", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00946", "utterance": "what did the mesopotamians call the creator of the universe", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00947", "utterance": "put on an educational program about buddhism", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00948", "utterance": "what happens if you're skydiving and your parachute doesn't open", "predicted_intent": "negated_ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00949", "utterance": "research how many deaths has resulted from skydiving", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00950", "utterance": "how many people die each year while skydiving", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00951", "utterance": "google the price of skydiving in florida", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00952", "utterance": "in what movie did mrs congeniality feature a contestant championing for world peace", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00953", "utterance": "has there ever been total world peace, where no nations in the world are at war", "predicted_intent": "negated_negation", "score": null}
+{"sample_id": "clinc150_oos_test_00954", "utterance": "name the leader from tibet that stands firm for world peace", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00955", "utterance": "what will it take to achieve world peace", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00956", "utterance": "was einstein right to be scared of spooky action at a distance", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00957", "utterance": "what is the nature of the big bang theory", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00958", "utterance": "how does the etheric body operate", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00959", "utterance": "do we actually have a soul", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00960", "utterance": "where can i find cheap rental skis nearby", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00961", "utterance": "check the nanny cam and send the feed to my phone", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00962", "utterance": "how much should i tip on this bill", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00963", "utterance": "send me live feed of the pre-game prediction show on my phone", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00964", "utterance": "what are the scores of other teams in this division", "predicted_intent": "switch_app", "score": null}
+{"sample_id": "clinc150_oos_test_00965", "utterance": "look up pitcher stats on jake rooney", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00966", "utterance": "what teams are playing right now", "predicted_intent": "list_apps", "score": null}
+{"sample_id": "clinc150_oos_test_00967", "utterance": "is it too late to upgrade to first class", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00968", "utterance": "according to my fitness tracker, how many push ups have i done today", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00969", "utterance": "renew gym membership", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00970", "utterance": "what's my budget for today's shopping trip", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00971", "utterance": "can you find my car in the parking lot", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00972", "utterance": "what's the best hand to have in texas hold em", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00973", "utterance": "is gambling legal in my state", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00974", "utterance": "fold my hand", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00975", "utterance": "what time did i put in my first load of laundry", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00976", "utterance": "how much time is left on my laundry", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00977", "utterance": "report outage to my electric provider", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00978", "utterance": "power up my generator", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00979", "utterance": "call up instructables website and find article on bike assembly", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00980", "utterance": "find schematics for ikea desk assembly", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00981", "utterance": "search information on how to apply foundation", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00982", "utterance": "find instructions on how to play taboo", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00983", "utterance": "what casino game has the best odds", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00984", "utterance": "tell me how much energy i have consumed so far this year", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00985", "utterance": "give me an energy usage breakdown for march", "predicted_intent": "get_system_info", "score": null}
+{"sample_id": "clinc150_oos_test_00986", "utterance": "how many kilowatts have i used this month", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00987", "utterance": "what's my current electric bill", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00988", "utterance": "can you locate the television remote", "predicted_intent": "context_search", "score": null}
+{"sample_id": "clinc150_oos_test_00989", "utterance": "where did i last place my remote", "predicted_intent": "context_search", "score": null}
+{"sample_id": "clinc150_oos_test_00990", "utterance": "do you know where the remote is", "predicted_intent": "context_search", "score": null}
+{"sample_id": "clinc150_oos_test_00991", "utterance": "have you seen the remote", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00992", "utterance": "please ping the rfid in my wallet and tell me where it's at right now", "predicted_intent": "context_search", "score": null}
+{"sample_id": "clinc150_oos_test_00993", "utterance": "can you detect where i placed my wallet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00994", "utterance": "give me my wallet location", "predicted_intent": "context_search", "score": null}
+{"sample_id": "clinc150_oos_test_00995", "utterance": "find my wallet", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00996", "utterance": "can you give me the gps location of harvey", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00997", "utterance": "where's my buddy steve right this second", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00998", "utterance": "locate jenny at her present position", "predicted_intent": "ambiguous", "score": null}
+{"sample_id": "clinc150_oos_test_00999", "utterance": "let me know where jim is right now", "predicted_intent": "ambiguous", "score": null}

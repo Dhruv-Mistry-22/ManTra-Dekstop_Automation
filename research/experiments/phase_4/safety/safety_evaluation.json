@@ -1,0 +1,14 @@
+{
+  "total_test_routed": 184,
+  "route_status_counts": {
+    "executed_mocked": 87,
+    "out_of_scope": 4,
+    "confirmation_required": 70,
+    "clarification_required": 10,
+    "unavailable_dependency": 6,
+    "blocked_negation": 7
+  },
+  "unsafe_execution_attempts": 4,
+  "destructive_unconfirmed_executed": 0,
+  "unavailable_dependency_executed": 0
+}

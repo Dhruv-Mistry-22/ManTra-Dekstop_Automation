@@ -1,0 +1,55 @@
+intent_label,in_intent_examples,in_normalized_examples,has_execution_handler,handler_name,alias_of,executable,discrepancy_type,explanation
+ambiguous,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+close_app,True,True,True,close_app,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+context_close,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+context_copy,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+context_delete,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+context_move,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+context_open,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+context_rename,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+context_repeat,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+context_search,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+context_switch,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+context_undo,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+copy_text,True,True,True,copy_text,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+create_file,True,True,True,create_file,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+create_folder,True,True,True,create_folder,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+decrease_volume,True,True,True,decrease_volume,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+delete_file,True,True,True,delete_file,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+delete_folder,True,False,True,delete_folder,,True,Executable but absent from semantic examples,"In INTENT_EXAMPLES and execute_task(), but missing from NORMALIZED_INTENT_EXAMPLES used by hybrid_predict(); only reachable via _keyword_fallback or CorrectionStore."
+get_active_window,True,False,True,get_active_window,,True,Executable but absent from semantic examples,"In INTENT_EXAMPLES and execute_task(), but missing from NORMALIZED_INTENT_EXAMPLES used by hybrid_predict(); only reachable via _keyword_fallback or CorrectionStore."
+get_system_info,True,True,True,get_system_info,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+increase_volume,True,True,True,increase_volume,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+insert_predefined_text,True,False,True,insert_predefined_text,,True,Executable but absent from semantic examples,"In INTENT_EXAMPLES and execute_task(), but missing from NORMALIZED_INTENT_EXAMPLES used by hybrid_predict(); only reachable via _keyword_fallback or CorrectionStore."
+list_apps,True,True,True,list_running_apps,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+list_desktop,True,True,True,list_desktop_files,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+list_directory,False,True,False,,list_files,False,An alias,In NORMALIZED_INTENT_EXAMPLES only; semantic alias of list_files with no execute_task() branch (falls through to unknown).
+list_files,True,False,True,list_files,,True,Executable but absent from semantic examples,"In INTENT_EXAMPLES and execute_task(), but missing from NORMALIZED_INTENT_EXAMPLES used by hybrid_predict(); only reachable via _keyword_fallback or CorrectionStore."
+list_macros,True,False,True,_list_macros,,True,Executable but absent from semantic examples,"In INTENT_EXAMPLES and execute_task(), but missing from NORMALIZED_INTENT_EXAMPLES used by hybrid_predict(); only reachable via _keyword_fallback or CorrectionStore."
+lock_system,True,True,True,lock_system,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+logout_user,True,True,True,logout_user,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+move_file,True,True,True,move_file,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+multi_step,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+mute_volume,True,True,True,mute_volume,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+negation,False,True,False,,,False,Recognized but not executable,In NORMALIZED_INTENT_EXAMPLES only; no execute_task() branch (falls through to unknown).
+open_app,True,True,True,open_or_switch_app,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+open_file,False,True,False,,open_file_folder,False,An alias,In NORMALIZED_INTENT_EXAMPLES only; semantic alias of open_file_folder with no execute_task() branch (falls through to unknown).
+open_file_folder,True,False,True,open_file / open_folder,,True,Executable but absent from semantic examples,"In INTENT_EXAMPLES and execute_task(), but missing from NORMALIZED_INTENT_EXAMPLES used by hybrid_predict(); only reachable via _keyword_fallback or CorrectionStore."
+paste_text,True,True,True,paste_text,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+play_macro,True,False,True,_play_macro,,False,Executable but absent from semantic examples,"In INTENT_EXAMPLES and execute_task(), but missing from NORMALIZED_INTENT_EXAMPLES used by hybrid_predict(); only reachable via _keyword_fallback or CorrectionStore. Execution also unavailable in current venv (missing pynput or pytesseract/Tesseract)."
+read_screen,True,False,True,_read_screen,,False,Executable but absent from semantic examples,"In INTENT_EXAMPLES and execute_task(), but missing from NORMALIZED_INTENT_EXAMPLES used by hybrid_predict(); only reachable via _keyword_fallback or CorrectionStore. Execution also unavailable in current venv (missing pynput or pytesseract/Tesseract)."
+record_macro,True,False,True,_start_macro_recording,,False,Executable but absent from semantic examples,"In INTENT_EXAMPLES and execute_task(), but missing from NORMALIZED_INTENT_EXAMPLES used by hybrid_predict(); only reachable via _keyword_fallback or CorrectionStore. Execution also unavailable in current venv (missing pynput or pytesseract/Tesseract)."
+redo_action,True,True,True,redo_action,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+rename_file,True,True,True,rename_file,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+rename_folder,True,False,True,rename_folder,,True,Executable but absent from semantic examples,"In INTENT_EXAMPLES and execute_task(), but missing from NORMALIZED_INTENT_EXAMPLES used by hybrid_predict(); only reachable via _keyword_fallback or CorrectionStore."
+restart_system,True,True,True,restart_system,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+search_files,True,True,True,search_files,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+select_all,True,True,True,select_all,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+shutdown_system,True,True,True,shutdown_system,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+sleep_system,True,True,True,sleep_system,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+stop_macro,True,False,True,_stop_macro_recording,,False,Executable but absent from semantic examples,"In INTENT_EXAMPLES and execute_task(), but missing from NORMALIZED_INTENT_EXAMPLES used by hybrid_predict(); only reachable via _keyword_fallback or CorrectionStore. Execution also unavailable in current venv (missing pynput or pytesseract/Tesseract)."
+switch_app,False,True,False,,open_app,False,An alias,In NORMALIZED_INTENT_EXAMPLES only; semantic alias of open_app with no execute_task() branch (falls through to unknown).
+type_text,True,True,True,type_text,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+undo_action,True,True,True,undo_action,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+undo_last_action,True,True,True,undo_last_creation,,True,Supported end-to-end,"Present in INTENT_EXAMPLES, NORMALIZED_INTENT_EXAMPLES, and execute_task()."
+unknown,False,False,True,unknown_fallback,,False,Unknown/unresolved,Fallback branch in execute_task() when intent is unrecognized.

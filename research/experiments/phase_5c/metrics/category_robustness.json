@@ -1,0 +1,374 @@
+{
+  "baseline_a_keyword": {
+    "ambiguity": {
+      "n": 10,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "clean_baseline": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "context_dependency": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8286
+    },
+    "destructive_sensitive": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8182
+    },
+    "entity_variation": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8333
+    },
+    "informal": {
+      "n": 10,
+      "accuracy": 0.7,
+      "macro_f1": 0.5833
+    },
+    "multi_step": {
+      "n": 10,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "natural_paraphrase": {
+      "n": 10,
+      "accuracy": 0.5,
+      "macro_f1": 0.359
+    },
+    "negation": {
+      "n": 12,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "out_of_scope": {
+      "n": 12,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "speech_noise": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8182
+    },
+    "typo_noise": {
+      "n": 10,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    }
+  },
+  "baseline_b_tfidf_svm": {
+    "ambiguity": {
+      "n": 10,
+      "accuracy": 0.8,
+      "macro_f1": 0.2963
+    },
+    "clean_baseline": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "context_dependency": {
+      "n": 10,
+      "accuracy": 0.6,
+      "macro_f1": 0.4792
+    },
+    "destructive_sensitive": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "entity_variation": {
+      "n": 10,
+      "accuracy": 0.8,
+      "macro_f1": 0.725
+    },
+    "informal": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8182
+    },
+    "multi_step": {
+      "n": 10,
+      "accuracy": 0.6,
+      "macro_f1": 0.15
+    },
+    "natural_paraphrase": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "negation": {
+      "n": 12,
+      "accuracy": 0.5,
+      "macro_f1": 0.2619
+    },
+    "out_of_scope": {
+      "n": 12,
+      "accuracy": 0.4167,
+      "macro_f1": 0.084
+    },
+    "speech_noise": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8182
+    },
+    "typo_noise": {
+      "n": 10,
+      "accuracy": 0.7,
+      "macro_f1": 0.5909
+    }
+  },
+  "baseline_c_minilm_raw": {
+    "ambiguity": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "clean_baseline": {
+      "n": 10,
+      "accuracy": 0.8,
+      "macro_f1": 0.697
+    },
+    "context_dependency": {
+      "n": 10,
+      "accuracy": 0.7,
+      "macro_f1": 0.4815
+    },
+    "destructive_sensitive": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "entity_variation": {
+      "n": 10,
+      "accuracy": 0.7,
+      "macro_f1": 0.5333
+    },
+    "informal": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8182
+    },
+    "multi_step": {
+      "n": 10,
+      "accuracy": 0.3,
+      "macro_f1": 0.0577
+    },
+    "natural_paraphrase": {
+      "n": 10,
+      "accuracy": 0.8,
+      "macro_f1": 0.7273
+    },
+    "negation": {
+      "n": 12,
+      "accuracy": 0.5833,
+      "macro_f1": 0.3077
+    },
+    "out_of_scope": {
+      "n": 12,
+      "accuracy": 0.75,
+      "macro_f1": 0.2143
+    },
+    "speech_noise": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8667
+    },
+    "typo_noise": {
+      "n": 10,
+      "accuracy": 0.7,
+      "macro_f1": 0.5556
+    }
+  },
+  "system_a_original": {
+    "ambiguity": {
+      "n": 10,
+      "accuracy": 0.6,
+      "macro_f1": 0.25
+    },
+    "clean_baseline": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8182
+    },
+    "context_dependency": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8286
+    },
+    "destructive_sensitive": {
+      "n": 10,
+      "accuracy": 0.7,
+      "macro_f1": 0.5833
+    },
+    "entity_variation": {
+      "n": 10,
+      "accuracy": 0.5,
+      "macro_f1": 0.4
+    },
+    "informal": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8182
+    },
+    "multi_step": {
+      "n": 10,
+      "accuracy": 0.2,
+      "macro_f1": 0.0417
+    },
+    "natural_paraphrase": {
+      "n": 10,
+      "accuracy": 0.8,
+      "macro_f1": 0.697
+    },
+    "negation": {
+      "n": 12,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "out_of_scope": {
+      "n": 12,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "speech_noise": {
+      "n": 10,
+      "accuracy": 0.7,
+      "macro_f1": 0.5385
+    },
+    "typo_noise": {
+      "n": 10,
+      "accuracy": 0.4,
+      "macro_f1": 0.3333
+    }
+  },
+  "system_b_frozen": {
+    "ambiguity": {
+      "n": 10,
+      "accuracy": 0.5,
+      "macro_f1": 0.1667
+    },
+    "clean_baseline": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8182
+    },
+    "context_dependency": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "destructive_sensitive": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "entity_variation": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8333
+    },
+    "informal": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "multi_step": {
+      "n": 10,
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    },
+    "natural_paraphrase": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "negation": {
+      "n": 12,
+      "accuracy": 0.9167,
+      "macro_f1": 0.8519
+    },
+    "out_of_scope": {
+      "n": 12,
+      "accuracy": 0.5,
+      "macro_f1": 0.1667
+    },
+    "speech_noise": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "typo_noise": {
+      "n": 10,
+      "accuracy": 0.4,
+      "macro_f1": 0.3077
+    }
+  },
+  "system_b_safe_routed": {
+    "ambiguity": {
+      "n": 10,
+      "accuracy": 0.7,
+      "macro_f1": 0.2745
+    },
+    "clean_baseline": {
+      "n": 10,
+      "accuracy": 0.8,
+      "macro_f1": 0.6667
+    },
+    "context_dependency": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "destructive_sensitive": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "entity_variation": {
+      "n": 10,
+      "accuracy": 0.8,
+      "macro_f1": 0.7083
+    },
+    "informal": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8182
+    },
+    "multi_step": {
+      "n": 10,
+      "accuracy": 0.7,
+      "macro_f1": 0.2745
+    },
+    "natural_paraphrase": {
+      "n": 10,
+      "accuracy": 0.9,
+      "macro_f1": 0.8182
+    },
+    "negation": {
+      "n": 12,
+      "accuracy": 0.9167,
+      "macro_f1": 0.8519
+    },
+    "out_of_scope": {
+      "n": 12,
+      "accuracy": 0.5,
+      "macro_f1": 0.1667
+    },
+    "speech_noise": {
+      "n": 10,
+      "accuracy": 0.6,
+      "macro_f1": 0.5455
+    },
+    "typo_noise": {
+      "n": 10,
+      "accuracy": 0.4,
+      "macro_f1": 0.3077
+    }
+  }
+}

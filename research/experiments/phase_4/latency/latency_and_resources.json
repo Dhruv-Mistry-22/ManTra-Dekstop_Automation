@@ -1,0 +1,57 @@
+{
+  "baseline_a_keyword": {
+    "cold_start_ms": 0.0003,
+    "mean_ms": 0.0645,
+    "median_ms": 0.0579,
+    "p90_ms": 0.1193,
+    "p95_ms": 0.1283,
+    "p99_ms": 0.1477,
+    "tracemalloc_peak_kb": 56.62,
+    "rss_mb": 123.3
+  },
+  "baseline_b_tfidf_svm": {
+    "cold_start_and_fit_ms": 171.2468,
+    "best_C_on_dev": 2.0,
+    "dev_accuracy": 0.4809,
+    "mean_ms": 1.9948,
+    "median_ms": 2.0439,
+    "p90_ms": 2.6179,
+    "p95_ms": 2.8677,
+    "p99_ms": 3.4029,
+    "tracemalloc_peak_kb": 96.7,
+    "rss_mb": 125.12
+  },
+  "baseline_c_minilm_raw": {
+    "cold_start_ms": 1289.6075,
+    "dev_oos_threshold": 0.25,
+    "dev_accuracy": 0.612,
+    "mean_ms": 22.5258,
+    "median_ms": 23.2515,
+    "p90_ms": 27.1016,
+    "p95_ms": 27.9915,
+    "p99_ms": 30.4362,
+    "tracemalloc_peak_kb": 310.54,
+    "rss_mb": 458.85
+  },
+  "system_a_original": {
+    "cold_start_ms": 474.6126,
+    "mean_ms": 104.2323,
+    "median_ms": 44.2688,
+    "p90_ms": 55.4486,
+    "p95_ms": 59.7088,
+    "p99_ms": 95.4645,
+    "tracemalloc_peak_kb": 260729.07,
+    "rss_mb": 814.06
+  },
+  "system_b_candidate": {
+    "cold_start_and_cal_ms": 11758.3444,
+    "dev_oos_threshold": 0.3,
+    "mean_ms": 24.009,
+    "median_ms": 24.5961,
+    "p90_ms": 27.1107,
+    "p95_ms": 28.4123,
+    "p99_ms": 32.559,
+    "tracemalloc_peak_kb": 431.75,
+    "rss_mb": 869.76
+  }
+}

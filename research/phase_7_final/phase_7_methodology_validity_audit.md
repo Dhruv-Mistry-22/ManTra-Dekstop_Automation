@@ -1,0 +1,7 @@
+# Phase 7 Methodology & Validity Audit
+
+1. **Dataset Construction & Provenance:** `v0.1.0-candidate` (`299`), `v0.2.0-candidate` (`939`), and `robustness_challenge_v1` (`124`) are programmatically generated (`candidate_unreviewed`). `100` pilot records have AI-assisted labels (`ai_assisted_unverified_by_human`, `gemini-3-flash-preview`); `0` human-annotated records exist.
+2. **Train/Dev/Test Separation & Leakage:** `v0.2.0-candidate` (`572/183/184`) enforces grouped splitting by `paraphrase_family_id`, `conversation_id`, and split-disjoint `APPS_*_POOL` (`0` leaks, `0` exact/near>=95 cross-split duplicates). Phase 5C has `24` exact overlaps with `v0.2.0` (`18` train, `6` test) and `3` with `v0.1.0` (`97` clean in `clean_challenge_manifest.json`).
+3. **Public Dataset Licensing & Mappings:** `HWU64` (`11,036`, `CC BY 4.0`), `CLINC150` (`23,700`, `CC BY 3.0`), `BANKING77` (`13,083`, `CC BY 4.0`) kept locally without redistribution; `3/292` labels mapped to desktop intents (`increase_volume`, `decrease_volume`, `mute_volume`), `289/292` kept `oos`/`unmappable`.
+4. **Threshold Calibration & Adaptive Isolation:** `System B` `oos_threshold=0.30` calibrated strictly on `v0.2.0` `dev` (`183`); `0` rows in all experimental `corrections` SQLite tables; `data/mantra_v2.db` untouched.
+5. **Statistical Power:** Aggregate Phase 4/5B/6 Track B–C comparisons are well-powered (`N=184`, `1,000–5,500`), whereas Track A (`N=36`), negation (`n=7..12`), and context (`n=3..10`) slices are exploratory.

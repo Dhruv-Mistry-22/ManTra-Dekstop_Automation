@@ -1,0 +1,14 @@
+true\pred,ambiguous,decrease_volume,increase_volume,mute_volume,negated_increase_volume,negated_negation,oos,open_app,search_files,shutdown_system,sleep_system,type_text,unknown
+ambiguous,0,0,0,0,0,0,0,0,0,0,0,0,0
+decrease_volume,0,7,1,0,0,0,0,0,0,0,0,0,0
+increase_volume,1,1,10,0,0,1,0,0,0,0,0,0,0
+mute_volume,0,2,1,10,0,1,0,0,0,0,1,0,0
+negated_increase_volume,0,0,0,0,0,0,0,0,0,0,0,0,0
+negated_negation,0,0,0,0,0,0,0,0,0,0,0,0,0
+oos,0,0,0,0,0,0,0,0,0,0,0,0,0
+open_app,0,0,0,0,0,0,0,0,0,0,0,0,0
+search_files,0,0,0,0,0,0,0,0,0,0,0,0,0
+shutdown_system,0,0,0,0,0,0,0,0,0,0,0,0,0
+sleep_system,0,0,0,0,0,0,0,0,0,0,0,0,0
+type_text,0,0,0,0,0,0,0,0,0,0,0,0,0
+unknown,0,0,0,0,0,0,0,0,0,0,0,0,0

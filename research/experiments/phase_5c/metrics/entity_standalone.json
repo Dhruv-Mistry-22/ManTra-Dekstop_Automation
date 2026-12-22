@@ -1,0 +1,9 @@
+{
+  "tp": 39,
+  "fp": 9,
+  "fn": 11,
+  "precision": 0.8125,
+  "recall": 0.78,
+  "f1": 0.7959,
+  "normalization_exact_accuracy": 1.0
+}

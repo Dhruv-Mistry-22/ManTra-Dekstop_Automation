@@ -1,0 +1,317 @@
+{
+  "dataset": "banking77",
+  "total_external_labels": 77,
+  "mapped_to_mantra_canonical": 0,
+  "mapped_to_oos_or_unmappable": 77,
+  "policy": "All 77 banking intents are strictly out-of-domain ('oos') for desktop automation; never treated as desktop automation ground truth.",
+  "mappings": {
+    "Refund_not_showing_up": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "activate_my_card": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "age_limit": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "apple_pay_or_google_pay": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "atm_support": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "automatic_top_up": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "balance_not_updated_after_bank_transfer": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "balance_not_updated_after_cheque_or_cash_deposit": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "beneficiary_not_allowed": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "cancel_transfer": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "card_about_to_expire": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "card_acceptance": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "card_arrival": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "card_delivery_estimate": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "card_linking": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "card_not_working": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "card_payment_fee_charged": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "card_payment_not_recognised": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "card_payment_wrong_exchange_rate": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "card_swallowed": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "cash_withdrawal_charge": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "cash_withdrawal_not_recognised": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "change_pin": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "compromised_card": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "contactless_not_working": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "country_support": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "declined_card_payment": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "declined_cash_withdrawal": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "declined_transfer": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "direct_debit_payment_not_recognised": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "disposable_card_limits": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "edit_personal_details": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "exchange_charge": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "exchange_rate": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "exchange_via_app": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "extra_charge_on_statement": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "failed_transfer": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "fiat_currency_support": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "get_disposable_virtual_card": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "get_physical_card": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "getting_spare_card": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "getting_virtual_card": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "lost_or_stolen_card": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "lost_or_stolen_phone": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "order_physical_card": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "passcode_forgotten": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "pending_card_payment": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "pending_cash_withdrawal": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "pending_top_up": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "pending_transfer": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "pin_blocked": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "receiving_money": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "request_refund": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "reverted_card_payment?": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "supported_cards_and_currencies": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "terminate_account": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "top_up_by_bank_transfer_charge": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "top_up_by_card_charge": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "top_up_by_cash_or_cheque": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "top_up_failed": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "top_up_limits": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "top_up_reverted": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "topping_up_by_card": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "transaction_charged_twice": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "transfer_fee_charged": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "transfer_into_account": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "transfer_not_received_by_recipient": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "transfer_timing": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "unable_to_verify_identity": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "verify_my_identity": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "verify_source_of_funds": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "verify_top_up": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "virtual_card_not_working": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "visa_or_mastercard": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "why_verify_identity": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "wrong_amount_of_cash_received": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    },
+    "wrong_exchange_rate_for_cash_withdrawal": {
+      "mantra_intent": "oos",
+      "rationale": "Banking domain is out-of-scope for Windows desktop automation."
+    }
+  }
+}

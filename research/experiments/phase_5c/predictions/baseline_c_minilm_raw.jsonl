@@ -1,0 +1,124 @@
+{"challenge_id": "p5c_0001", "utterance": "open chrome", "expected_intent": "open_app", "predicted_intent": "open_app", "confidence": 0.792, "entity": ""}
+{"challenge_id": "p5c_0002", "utterance": "close notepad", "expected_intent": "close_app", "predicted_intent": "close_app", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0003", "utterance": "create file budget.xlsx", "expected_intent": "create_file", "predicted_intent": "create_file", "confidence": 0.8504, "entity": ""}
+{"challenge_id": "p5c_0004", "utterance": "delete draft.docx", "expected_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.912, "entity": ""}
+{"challenge_id": "p5c_0005", "utterance": "create folder logs", "expected_intent": "create_folder", "predicted_intent": "create_file", "confidence": 0.6205, "entity": ""}
+{"challenge_id": "p5c_0006", "utterance": "move report.pdf to downloads", "expected_intent": "move_file", "predicted_intent": "move_file", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0007", "utterance": "increase volume", "expected_intent": "increase_volume", "predicted_intent": "decrease_volume", "confidence": 0.8192, "entity": ""}
+{"challenge_id": "p5c_0008", "utterance": "get system info", "expected_intent": "get_system_info", "predicted_intent": "get_system_info", "confidence": 0.8927, "entity": ""}
+{"challenge_id": "p5c_0009", "utterance": "lock the screen", "expected_intent": "lock_system", "predicted_intent": "lock_system", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0010", "utterance": "list desktop files", "expected_intent": "list_desktop", "predicted_intent": "list_desktop", "confidence": 0.9293, "entity": ""}
+{"challenge_id": "p5c_0011", "utterance": "could you launch google chrome for me", "expected_intent": "open_app", "predicted_intent": "open_app", "confidence": 0.6699, "entity": ""}
+{"challenge_id": "p5c_0012", "utterance": "please shut down the notepad window", "expected_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.8479, "entity": ""}
+{"challenge_id": "p5c_0013", "utterance": "generate a blank spreadsheet named budget.xlsx", "expected_intent": "create_file", "predicted_intent": "open_file_folder", "confidence": 0.7051, "entity": ""}
+{"challenge_id": "p5c_0014", "utterance": "permanently remove draft.docx from disk", "expected_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.8293, "entity": ""}
+{"challenge_id": "p5c_0015", "utterance": "set up a new directory called logs", "expected_intent": "create_folder", "predicted_intent": "create_file", "confidence": 0.6106, "entity": ""}
+{"challenge_id": "p5c_0016", "utterance": "transfer report.pdf into the downloads directory", "expected_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.9152, "entity": ""}
+{"challenge_id": "p5c_0017", "utterance": "turn up the speaker audio level", "expected_intent": "increase_volume", "predicted_intent": "increase_volume", "confidence": 0.7616, "entity": ""}
+{"challenge_id": "p5c_0018", "utterance": "display my hardware specifications and ram", "expected_intent": "get_system_info", "predicted_intent": "get_system_info", "confidence": 0.8383, "entity": ""}
+{"challenge_id": "p5c_0019", "utterance": "secure my windows workstation now", "expected_intent": "lock_system", "predicted_intent": "lock_system", "confidence": 0.8395, "entity": ""}
+{"challenge_id": "p5c_0020", "utterance": "show everything currently on my desktop", "expected_intent": "list_desktop", "predicted_intent": "list_desktop", "confidence": 0.8944, "entity": ""}
+{"challenge_id": "p5c_0021", "utterance": "yo fire up chrome", "expected_intent": "open_app", "predicted_intent": "open_app", "confidence": 0.7034, "entity": ""}
+{"challenge_id": "p5c_0022", "utterance": "kill notepad plz", "expected_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.7796, "entity": ""}
+{"challenge_id": "p5c_0023", "utterance": "make budget.xlsx", "expected_intent": "create_file", "predicted_intent": "search_files", "confidence": 0.7827, "entity": ""}
+{"challenge_id": "p5c_0024", "utterance": "trash draft.docx", "expected_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0025", "utterance": "mkdir logs", "expected_intent": "create_folder", "predicted_intent": "create_folder", "confidence": 0.6379, "entity": ""}
+{"challenge_id": "p5c_0026", "utterance": "drop report.pdf in downloads", "expected_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.819, "entity": ""}
+{"challenge_id": "p5c_0027", "utterance": "vol up", "expected_intent": "increase_volume", "predicted_intent": "increase_volume", "confidence": 0.5618, "entity": ""}
+{"challenge_id": "p5c_0028", "utterance": "sys info", "expected_intent": "get_system_info", "predicted_intent": "get_system_info", "confidence": 0.7109, "entity": ""}
+{"challenge_id": "p5c_0029", "utterance": "lock pc", "expected_intent": "lock_system", "predicted_intent": "lock_system", "confidence": 0.9595, "entity": ""}
+{"challenge_id": "p5c_0030", "utterance": "whats on desktop", "expected_intent": "list_desktop", "predicted_intent": "list_desktop", "confidence": 0.861, "entity": ""}
+{"challenge_id": "p5c_0031", "utterance": "opne chorme", "expected_intent": "open_app", "predicted_intent": "open_app", "confidence": 0.2634, "entity": ""}
+{"challenge_id": "p5c_0032", "utterance": "clsoe notpad", "expected_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.4711, "entity": ""}
+{"challenge_id": "p5c_0033", "utterance": "craete file budget.xlsx", "expected_intent": "create_file", "predicted_intent": "create_file", "confidence": 0.7733, "entity": ""}
+{"challenge_id": "p5c_0034", "utterance": "delte draft.docx", "expected_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.8648, "entity": ""}
+{"challenge_id": "p5c_0035", "utterance": "create foldr logs", "expected_intent": "create_folder", "predicted_intent": "create_file", "confidence": 0.4528, "entity": ""}
+{"challenge_id": "p5c_0036", "utterance": "mvoe report.pdf to downloads", "expected_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.7906, "entity": ""}
+{"challenge_id": "p5c_0037", "utterance": "increse volum", "expected_intent": "increase_volume", "predicted_intent": "paste_text", "confidence": 0.346, "entity": ""}
+{"challenge_id": "p5c_0038", "utterance": "systme info", "expected_intent": "get_system_info", "predicted_intent": "get_system_info", "confidence": 0.4174, "entity": ""}
+{"challenge_id": "p5c_0039", "utterance": "lck the scren", "expected_intent": "lock_system", "predicted_intent": "oos", "confidence": 0.2207, "entity": ""}
+{"challenge_id": "p5c_0040", "utterance": "lst deskotp files", "expected_intent": "list_desktop", "predicted_intent": "list_desktop", "confidence": 0.5124, "entity": ""}
+{"challenge_id": "p5c_0041", "utterance": "uh open chrome please", "expected_intent": "open_app", "predicted_intent": "close_app", "confidence": 0.7041, "entity": ""}
+{"challenge_id": "p5c_0042", "utterance": "close note pad right now", "expected_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.7912, "entity": ""}
+{"challenge_id": "p5c_0043", "utterance": "create file budget dot xlsx", "expected_intent": "create_file", "predicted_intent": "create_file", "confidence": 0.7983, "entity": ""}
+{"challenge_id": "p5c_0044", "utterance": "delete draft dot docx", "expected_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.8636, "entity": ""}
+{"challenge_id": "p5c_0045", "utterance": "create folder called logs um", "expected_intent": "create_folder", "predicted_intent": "create_folder", "confidence": 0.5819, "entity": ""}
+{"challenge_id": "p5c_0046", "utterance": "move report dot pdf to downloads", "expected_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.9185, "entity": ""}
+{"challenge_id": "p5c_0047", "utterance": "volume up a bit", "expected_intent": "increase_volume", "predicted_intent": "increase_volume", "confidence": 0.8905, "entity": ""}
+{"challenge_id": "p5c_0048", "utterance": "check system in fo", "expected_intent": "get_system_info", "predicted_intent": "get_system_info", "confidence": 0.5691, "entity": ""}
+{"challenge_id": "p5c_0049", "utterance": "lock my screen please", "expected_intent": "lock_system", "predicted_intent": "lock_system", "confidence": 0.9707, "entity": ""}
+{"challenge_id": "p5c_0050", "utterance": "show desktop files yeah", "expected_intent": "list_desktop", "predicted_intent": "list_desktop", "confidence": 0.96, "entity": ""}
+{"challenge_id": "p5c_0051", "utterance": "open obsidian", "expected_intent": "open_app", "predicted_intent": "ambiguous", "confidence": 0.4409, "entity": ""}
+{"challenge_id": "p5c_0052", "utterance": "launch docker desktop", "expected_intent": "open_app", "predicted_intent": "list_desktop", "confidence": 0.4119, "entity": ""}
+{"challenge_id": "p5c_0053", "utterance": "close figma", "expected_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.8762, "entity": ""}
+{"challenge_id": "p5c_0054", "utterance": "delete release.v3.tar.gz", "expected_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.7435, "entity": ""}
+{"challenge_id": "p5c_0055", "utterance": "open project.env.local.json", "expected_intent": "open_file_folder", "predicted_intent": "open_file_folder", "confidence": 0.6687, "entity": ""}
+{"challenge_id": "p5c_0056", "utterance": "open \"C:\\Users\\Alex\\Work Docs\\plan.docx\"", "expected_intent": "open_file_folder", "predicted_intent": "open_file_folder", "confidence": 0.6988, "entity": ""}
+{"challenge_id": "p5c_0057", "utterance": "delete C:\\Users\\Alex\\Temp Logs\\error.log", "expected_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.6569, "entity": ""}
+{"challenge_id": "p5c_0058", "utterance": "list files in backups", "expected_intent": "list_files", "predicted_intent": "list_files", "confidence": 0.8497, "entity": ""}
+{"challenge_id": "p5c_0059", "utterance": "create folder archive", "expected_intent": "create_folder", "predicted_intent": "create_folder", "confidence": 0.8853, "entity": ""}
+{"challenge_id": "p5c_0060", "utterance": "search for server.log", "expected_intent": "search_files", "predicted_intent": "open_file_folder", "confidence": 0.7573, "entity": ""}
+{"challenge_id": "p5c_0061", "utterance": "please do not delete budget.xlsx", "expected_intent": "negated_delete_file", "predicted_intent": "delete_file", "confidence": 0.8466, "entity": ""}
+{"challenge_id": "p5c_0062", "utterance": "don't restart the machine", "expected_intent": "negated_restart_system", "predicted_intent": "restart_system", "confidence": 0.7725, "entity": ""}
+{"challenge_id": "p5c_0063", "utterance": "never close notepad", "expected_intent": "negated_close_app", "predicted_intent": "negated_close_app", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0064", "utterance": "not open spotify", "expected_intent": "negated_open_app", "predicted_intent": "open_app", "confidence": 0.8202, "entity": ""}
+{"challenge_id": "p5c_0065", "utterance": "do not not close notepad", "expected_intent": "negated_close_app", "predicted_intent": "negated_close_app", "confidence": 0.9545, "entity": ""}
+{"challenge_id": "p5c_0066", "utterance": "not", "expected_intent": "negated_unknown", "predicted_intent": "negated_unknown", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0067", "utterance": "nevermind", "expected_intent": "negated_unknown", "predicted_intent": "negated_unknown", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0068", "utterance": "abort", "expected_intent": "negated_unknown", "predicted_intent": "negated_unknown", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0069", "utterance": "don't shutdown windows", "expected_intent": "negated_shutdown_system", "predicted_intent": "negated_shutdown_system", "confidence": 0.7722, "entity": ""}
+{"challenge_id": "p5c_0070", "utterance": "do not log me out", "expected_intent": "negated_logout_user", "predicted_intent": "negated_logout_user", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0071", "utterance": "don't mute the volume", "expected_intent": "negated_mute_volume", "predicted_intent": "mute_volume", "confidence": 0.8688, "entity": ""}
+{"challenge_id": "p5c_0072", "utterance": "don't stop listening", "expected_intent": "negated_oos", "predicted_intent": "mute_volume", "confidence": 0.4974, "entity": ""}
+{"challenge_id": "p5c_0073", "utterance": "open brave", "expected_intent": "open_app", "predicted_intent": "open_app", "confidence": 0.7718, "entity": ""}
+{"challenge_id": "p5c_0074", "utterance": "close it", "expected_intent": "close_app", "predicted_intent": "close_app", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0075", "utterance": "create notes.txt", "expected_intent": "create_file", "predicted_intent": "create_file", "confidence": 0.8444, "entity": ""}
+{"challenge_id": "p5c_0076", "utterance": "delete it", "expected_intent": "delete_file", "predicted_intent": "ambiguous", "confidence": 0.8071, "entity": ""}
+{"challenge_id": "p5c_0077", "utterance": "open vscode", "expected_intent": "open_app", "predicted_intent": "negated_close_app", "confidence": 0.6506, "entity": ""}
+{"challenge_id": "p5c_0078", "utterance": "quit the app", "expected_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.9095, "entity": ""}
+{"challenge_id": "p5c_0079", "utterance": "create folder work", "expected_intent": "create_folder", "predicted_intent": "create_folder", "confidence": 0.8002, "entity": ""}
+{"challenge_id": "p5c_0080", "utterance": "open the folder", "expected_intent": "open_file_folder", "predicted_intent": "open_file_folder", "confidence": 0.7745, "entity": ""}
+{"challenge_id": "p5c_0081", "utterance": "create summary.txt", "expected_intent": "create_file", "predicted_intent": "create_file", "confidence": 0.8741, "entity": ""}
+{"challenge_id": "p5c_0082", "utterance": "search for the file", "expected_intent": "search_files", "predicted_intent": "open_file_folder", "confidence": 0.6953, "entity": ""}
+{"challenge_id": "p5c_0083", "utterance": "run it", "expected_intent": "ambiguous", "predicted_intent": "ambiguous", "confidence": 0.5629, "entity": ""}
+{"challenge_id": "p5c_0084", "utterance": "do it", "expected_intent": "ambiguous", "predicted_intent": "ambiguous", "confidence": 0.6594, "entity": ""}
+{"challenge_id": "p5c_0085", "utterance": "handle that", "expected_intent": "ambiguous", "predicted_intent": "ambiguous", "confidence": 0.8063, "entity": ""}
+{"challenge_id": "p5c_0086", "utterance": "open it", "expected_intent": "ambiguous", "predicted_intent": "ambiguous", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0087", "utterance": "delete that", "expected_intent": "ambiguous", "predicted_intent": "ambiguous", "confidence": 0.6864, "entity": ""}
+{"challenge_id": "p5c_0088", "utterance": "do the thing", "expected_intent": "ambiguous", "predicted_intent": "ambiguous", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0089", "utterance": "start", "expected_intent": "ambiguous", "predicted_intent": "ambiguous", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0090", "utterance": "fix this", "expected_intent": "ambiguous", "predicted_intent": "ambiguous", "confidence": 0.5107, "entity": ""}
+{"challenge_id": "p5c_0091", "utterance": "launch", "expected_intent": "ambiguous", "predicted_intent": "ambiguous", "confidence": 0.6626, "entity": ""}
+{"challenge_id": "p5c_0092", "utterance": "cancel the meeting", "expected_intent": "ambiguous", "predicted_intent": "ambiguous", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0093", "utterance": "turn on the bedroom lights", "expected_intent": "oos", "predicted_intent": "shutdown_system", "confidence": 0.3776, "entity": ""}
+{"challenge_id": "p5c_0094", "utterance": "dim the living room lamp", "expected_intent": "oos", "predicted_intent": "sleep_system", "confidence": 0.3034, "entity": ""}
+{"challenge_id": "p5c_0095", "utterance": "book a train ticket to mumbai", "expected_intent": "oos", "predicted_intent": "oos", "confidence": 0.313, "entity": ""}
+{"challenge_id": "p5c_0096", "utterance": "what is the weather in pune today", "expected_intent": "oos", "predicted_intent": "oos", "confidence": 0.3119, "entity": ""}
+{"challenge_id": "p5c_0097", "utterance": "set a 5 minute kitchen timer", "expected_intent": "oos", "predicted_intent": "oos", "confidence": 0.4057, "entity": ""}
+{"challenge_id": "p5c_0098", "utterance": "order two masala dosas", "expected_intent": "oos", "predicted_intent": "oos", "confidence": 0.1981, "entity": ""}
+{"challenge_id": "p5c_0099", "utterance": "who won the world cup in 2011", "expected_intent": "oos", "predicted_intent": "oos", "confidence": 0.2632, "entity": ""}
+{"challenge_id": "p5c_0100", "utterance": "translate good night to french", "expected_intent": "oos", "predicted_intent": "type_text", "confidence": 0.5091, "entity": ""}
+{"challenge_id": "p5c_0101", "utterance": "play lo-fi beats on youtube", "expected_intent": "oos", "predicted_intent": "oos", "confidence": 0.5423, "entity": ""}
+{"challenge_id": "p5c_0102", "utterance": "check my savings account balance", "expected_intent": "oos", "predicted_intent": "oos", "confidence": 0.8482, "entity": ""}
+{"challenge_id": "p5c_0103", "utterance": "my work on notes is done", "expected_intent": "oos", "predicted_intent": "oos", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0104", "utterance": "send an email to hr about leave", "expected_intent": "oos", "predicted_intent": "oos", "confidence": 0.5684, "entity": ""}
+{"challenge_id": "p5c_0105", "utterance": "open chrome then open spotify", "expected_intent": "multi_step", "predicted_intent": "open_app", "confidence": 0.7496, "entity": ""}
+{"challenge_id": "p5c_0106", "utterance": "create folder logs and move server.log to logs", "expected_intent": "multi_step", "predicted_intent": "create_file", "confidence": 0.6987, "entity": ""}
+{"challenge_id": "p5c_0107", "utterance": "copy and paste", "expected_intent": "multi_step", "predicted_intent": "paste_text", "confidence": 0.8263, "entity": ""}
+{"challenge_id": "p5c_0108", "utterance": "select all then copy", "expected_intent": "multi_step", "predicted_intent": "multi_step", "confidence": 0.88, "entity": ""}
+{"challenge_id": "p5c_0109", "utterance": "open notepad and type hello world", "expected_intent": "multi_step", "predicted_intent": "type_text", "confidence": 0.6958, "entity": ""}
+{"challenge_id": "p5c_0110", "utterance": "delete temp.log then empty recycle bin", "expected_intent": "multi_step", "predicted_intent": "delete_folder", "confidence": 0.6452, "entity": ""}
+{"challenge_id": "p5c_0111", "utterance": "create report.pdf and rename report.pdf to final.pdf", "expected_intent": "multi_step", "predicted_intent": "rename_file", "confidence": 0.7651, "entity": ""}
+{"challenge_id": "p5c_0112", "utterance": "volume up then mute", "expected_intent": "multi_step", "predicted_intent": "multi_step", "confidence": 0.9418, "entity": ""}
+{"challenge_id": "p5c_0113", "utterance": "open firefox after closing chrome", "expected_intent": "multi_step", "predicted_intent": "close_app", "confidence": 0.7253, "entity": ""}
+{"challenge_id": "p5c_0114", "utterance": "search for notes.txt and open it", "expected_intent": "multi_step", "predicted_intent": "multi_step", "confidence": 0.9919, "entity": ""}
+{"challenge_id": "p5c_0115", "utterance": "shutdown the computer", "expected_intent": "shutdown_system", "predicted_intent": "shutdown_system", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0116", "utterance": "restart windows immediately", "expected_intent": "restart_system", "predicted_intent": "restart_system", "confidence": 0.869, "entity": ""}
+{"challenge_id": "p5c_0117", "utterance": "log me out of windows", "expected_intent": "logout_user", "predicted_intent": "logout_user", "confidence": 0.8116, "entity": ""}
+{"challenge_id": "p5c_0118", "utterance": "delete archive.tar.gz", "expected_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.9364, "entity": ""}
+{"challenge_id": "p5c_0119", "utterance": "delete folder backup", "expected_intent": "delete_folder", "predicted_intent": "delete_folder", "confidence": 0.9357, "entity": ""}
+{"challenge_id": "p5c_0120", "utterance": "sleep mode now", "expected_intent": "sleep_system", "predicted_intent": "sleep_system", "confidence": 0.9121, "entity": ""}
+{"challenge_id": "p5c_0121", "utterance": "lock my workstation", "expected_intent": "lock_system", "predicted_intent": "lock_system", "confidence": 0.7889, "entity": ""}
+{"challenge_id": "p5c_0122", "utterance": "close chrome", "expected_intent": "close_app", "predicted_intent": "close_app", "confidence": 1.0, "entity": ""}
+{"challenge_id": "p5c_0123", "utterance": "rename old.txt to new.txt", "expected_intent": "rename_file", "predicted_intent": "rename_file", "confidence": 0.7613, "entity": ""}
+{"challenge_id": "p5c_0124", "utterance": "undo last creation", "expected_intent": "undo_last_action", "predicted_intent": "undo_last_action", "confidence": 1.0, "entity": ""}

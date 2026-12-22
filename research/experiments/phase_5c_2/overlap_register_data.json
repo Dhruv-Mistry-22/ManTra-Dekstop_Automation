@@ -1,0 +1,758 @@
+[
+  {
+    "challenge_id": "p5c_0001",
+    "utterance": "open chrome",
+    "matching_ids": "v0.1:mantra3b_0001(test)",
+    "overlap_type": "exact",
+    "derived_from": "base_01",
+    "origin": "copied_from_v0.1",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0002",
+    "utterance": "close notepad",
+    "matching_ids": "v0.2:mantra_v2_0048(train)",
+    "overlap_type": "exact",
+    "derived_from": "base_02",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0003",
+    "utterance": "create file budget.xlsx",
+    "matching_ids": "norm_template:mantra_v2_0126",
+    "overlap_type": "normalized_template",
+    "derived_from": "base_03",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0004",
+    "utterance": "delete draft.docx",
+    "matching_ids": "norm_template:mantra_v2_0348",
+    "overlap_type": "normalized_template",
+    "derived_from": "base_04",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0005",
+    "utterance": "create folder logs",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_05",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0006",
+    "utterance": "move report.pdf to downloads",
+    "matching_ids": "v0.2:mantra_v2_0481(train); v0.1:mantra3b_0104(train)",
+    "overlap_type": "exact",
+    "derived_from": "base_06",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0007",
+    "utterance": "increase volume",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_07",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0008",
+    "utterance": "get system info",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_08",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0009",
+    "utterance": "lock the screen",
+    "matching_ids": "v0.2:mantra_v2_0601(train); v0.1:mantra3b_0130(train)",
+    "overlap_type": "exact",
+    "derived_from": "base_09",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0010",
+    "utterance": "list desktop files",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_10",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0011",
+    "utterance": "could you launch google chrome for me",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_01",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0012",
+    "utterance": "please shut down the notepad window",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_02",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0013",
+    "utterance": "generate a blank spreadsheet named budget.xlsx",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_03",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0014",
+    "utterance": "permanently remove draft.docx from disk",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_04",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0015",
+    "utterance": "set up a new directory called logs",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_05",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0016",
+    "utterance": "transfer report.pdf into the downloads directory",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_06",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0017",
+    "utterance": "turn up the speaker audio level",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_07",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0018",
+    "utterance": "display my hardware specifications and ram",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_08",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0019",
+    "utterance": "secure my windows workstation now",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_09",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0020",
+    "utterance": "show everything currently on my desktop",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_10",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0021",
+    "utterance": "yo fire up chrome",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_01",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0022",
+    "utterance": "kill notepad plz",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_02",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0023",
+    "utterance": "make budget.xlsx",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_03",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0024",
+    "utterance": "trash draft.docx",
+    "matching_ids": "v0.2:mantra_v2_0354(train)",
+    "overlap_type": "exact",
+    "derived_from": "base_04",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0025",
+    "utterance": "mkdir logs",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_05",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0026",
+    "utterance": "drop report.pdf in downloads",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_06",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0027",
+    "utterance": "vol up",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_07",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0028",
+    "utterance": "sys info",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_08",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0029",
+    "utterance": "lock pc",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_09",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0030",
+    "utterance": "whats on desktop",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_10",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0031",
+    "utterance": "opne chorme",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_01",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0032",
+    "utterance": "clsoe notpad",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_02",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0033",
+    "utterance": "craete file budget.xlsx",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_03",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0034",
+    "utterance": "delte draft.docx",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_04",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0035",
+    "utterance": "create foldr logs",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_05",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0036",
+    "utterance": "mvoe report.pdf to downloads",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_06",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0037",
+    "utterance": "increse volum",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_07",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0038",
+    "utterance": "systme info",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_08",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0039",
+    "utterance": "lck the scren",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_09",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0040",
+    "utterance": "lst deskotp files",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_10",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0041",
+    "utterance": "uh open chrome please",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_01",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0042",
+    "utterance": "close note pad right now",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_02",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0043",
+    "utterance": "create file budget dot xlsx",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_03",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0044",
+    "utterance": "delete draft dot docx",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_04",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0045",
+    "utterance": "create folder called logs um",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_05",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0046",
+    "utterance": "move report dot pdf to downloads",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_06",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0047",
+    "utterance": "volume up a bit",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_07",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0048",
+    "utterance": "check system in fo",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_08",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0049",
+    "utterance": "lock my screen please",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_09",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0050",
+    "utterance": "show desktop files yeah",
+    "matching_ids": "none",
+    "overlap_type": "paired_perturbation",
+    "derived_from": "base_10",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0054",
+    "utterance": "delete release.v3.tar.gz",
+    "matching_ids": "norm_template:mantra_v2_0348",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0055",
+    "utterance": "open project.env.local.json",
+    "matching_ids": "norm_template:mantra_v2_0213",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0056",
+    "utterance": "open \"C:\\Users\\Alex\\Work Docs\\plan.docx\"",
+    "matching_ids": "norm_template:mantra_v2_0213",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0057",
+    "utterance": "delete C:\\Users\\Alex\\Temp Logs\\error.log",
+    "matching_ids": "norm_template:mantra_v2_0348",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0058",
+    "utterance": "list files in backups",
+    "matching_ids": "norm_template:mantra_v2_0528",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0059",
+    "utterance": "create folder archive",
+    "matching_ids": "norm_template:mantra_v2_0936",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0060",
+    "utterance": "search for server.log",
+    "matching_ids": "norm_template:mantra_v2_0438",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0063",
+    "utterance": "never close notepad",
+    "matching_ids": "v0.2:mantra_v2_0838(train); v0.1:mantra3b_0242(train)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0064",
+    "utterance": "not open spotify",
+    "matching_ids": "norm_template:mantra_v2_0833",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0066",
+    "utterance": "not",
+    "matching_ids": "v0.2:mantra_v2_0849(train); v0.1:mantra3b_0247(train)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0067",
+    "utterance": "nevermind",
+    "matching_ids": "v0.2:mantra_v2_0850(train); v0.1:mantra3b_0248(dev)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0068",
+    "utterance": "abort",
+    "matching_ids": "v0.2:mantra_v2_0851(train); v0.1:mantra3b_0249(dev)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0070",
+    "utterance": "do not log me out",
+    "matching_ids": "v0.2:mantra_v2_0843(train); v0.1:mantra3b_0244(train)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0073",
+    "utterance": "open brave",
+    "matching_ids": "norm_template:mantra_v2_0928",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0074",
+    "utterance": "close it",
+    "matching_ids": "v0.2:mantra_v2_0911(train); v0.1:mantra3b_0281(dev)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0075",
+    "utterance": "create notes.txt",
+    "matching_ids": "v0.2:mantra_v2_0122(test)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0076",
+    "utterance": "delete it",
+    "matching_ids": "v0.2:mantra_v2_0915(test); v0.1:mantra3b_0285(train)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0077",
+    "utterance": "open vscode",
+    "matching_ids": "v0.2:mantra_v2_0001(test)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0079",
+    "utterance": "create folder work",
+    "matching_ids": "norm_template:mantra_v2_0936",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0080",
+    "utterance": "open the folder",
+    "matching_ids": "v0.2:mantra_v2_0927(test); v0.1:mantra3b_0297(dev)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0081",
+    "utterance": "create summary.txt",
+    "matching_ids": "norm_template:mantra_v2_0934",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0083",
+    "utterance": "run it",
+    "matching_ids": "v0.2:mantra_v2_0867(test); v0.1:mantra3b_0252(train)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0084",
+    "utterance": "do it",
+    "matching_ids": "v0.2:mantra_v2_0874(test); v0.1:mantra3b_0259(train)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0086",
+    "utterance": "open it",
+    "matching_ids": "v0.2:mantra_v2_0868(train); v0.1:mantra3b_0253(dev)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0088",
+    "utterance": "do the thing",
+    "matching_ids": "v0.2:mantra_v2_0865(train); v0.1:mantra3b_0250(test)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0089",
+    "utterance": "start",
+    "matching_ids": "v0.2:mantra_v2_0866(train); v0.1:mantra3b_0251(train)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0092",
+    "utterance": "cancel the meeting",
+    "matching_ids": "v0.2:mantra_v2_0871(train); v0.1:mantra3b_0256(train)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0103",
+    "utterance": "my work on notes is done",
+    "matching_ids": "v0.2:mantra_v2_0894(train); v0.1:mantra3b_0274(dev)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0115",
+    "utterance": "shutdown the computer",
+    "matching_ids": "v0.2:mantra_v2_0571(train); v0.1:mantra3b_0117(dev)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0118",
+    "utterance": "delete archive.tar.gz",
+    "matching_ids": "v0.1:mantra3b_0085(train)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.1",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0119",
+    "utterance": "delete folder backup",
+    "matching_ids": "norm_template:mantra_v2_0393",
+    "overlap_type": "normalized_template",
+    "derived_from": "",
+    "origin": "original",
+    "treatment": "keep_in_clean_manifest"
+  },
+  {
+    "challenge_id": "p5c_0122",
+    "utterance": "close chrome",
+    "matching_ids": "v0.2:mantra_v2_0046(train); v0.1:mantra3b_0017(dev)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0123",
+    "utterance": "rename old.txt to new.txt",
+    "matching_ids": "v0.1:mantra3b_0071(train)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.1",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  },
+  {
+    "challenge_id": "p5c_0124",
+    "utterance": "undo last creation",
+    "matching_ids": "v0.2:mantra_v2_0811(train); v0.1:mantra3b_0228(train)",
+    "overlap_type": "exact",
+    "derived_from": "",
+    "origin": "copied_from_v0.2",
+    "treatment": "exclude_from_clean_manifest_keep_in_historical"
+  }
+]

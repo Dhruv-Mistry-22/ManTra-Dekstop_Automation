@@ -1,0 +1,36 @@
+{"sample_id": "hwu64_test_00049", "utterance": "could you please lower the tone", "predicted_intent": "decrease_volume", "route_status": "executed_mocked", "executed": true, "score": 0.6213}
+{"sample_id": "hwu64_test_00050", "utterance": "please talk softer", "predicted_intent": "ambiguous", "route_status": "clarification_required", "executed": false, "score": 0.4083}
+{"sample_id": "hwu64_test_00051", "utterance": "lower the speak volume", "predicted_intent": "decrease_volume", "route_status": "executed_mocked", "executed": true, "score": 0.741}
+{"sample_id": "hwu64_test_00052", "utterance": "it is too loud decrease the volume", "predicted_intent": "ambiguous", "route_status": "clarification_required", "executed": false, "score": 0.7573}
+{"sample_id": "hwu64_test_00053", "utterance": "Turn down volume", "predicted_intent": "decrease_volume", "route_status": "executed_mocked", "executed": true, "score": 0.9553}
+{"sample_id": "hwu64_test_00054", "utterance": "reduce volume", "predicted_intent": "decrease_volume", "route_status": "executed_mocked", "executed": true, "score": 0.6985}
+{"sample_id": "hwu64_test_00055", "utterance": "lower the volume to twenty", "predicted_intent": "decrease_volume", "route_status": "executed_mocked", "executed": true, "score": 0.6485}
+{"sample_id": "hwu64_test_00056", "utterance": "lower volume by fifty percent", "predicted_intent": "decrease_volume", "route_status": "executed_mocked", "executed": true, "score": 0.5588}
+{"sample_id": "hwu64_test_00057", "utterance": "quiet please", "predicted_intent": "decrease_volume", "route_status": "executed_mocked", "executed": true, "score": 0.4866}
+{"sample_id": "hwu64_test_00058", "utterance": "mute sound from speakers", "predicted_intent": "mute_volume", "route_status": "executed_mocked", "executed": true, "score": 0.7665}
+{"sample_id": "hwu64_test_00059", "utterance": "please mute for five minutes", "predicted_intent": "mute_volume", "route_status": "executed_mocked", "executed": true, "score": 0.7243}
+{"sample_id": "hwu64_test_00060", "utterance": "mute my speakers for a minute here i need to make a call", "predicted_intent": "mute_volume", "route_status": "executed_mocked", "executed": true, "score": 0.6816}
+{"sample_id": "hwu64_test_00061", "utterance": "mute speaker", "predicted_intent": "mute_volume", "route_status": "executed_mocked", "executed": true, "score": 0.83}
+{"sample_id": "hwu64_test_00062", "utterance": "silence volume on speakers", "predicted_intent": "mute_volume", "route_status": "executed_mocked", "executed": true, "score": 0.6899}
+{"sample_id": "hwu64_test_00063", "utterance": "turn off media volume", "predicted_intent": "decrease_volume", "route_status": "executed_mocked", "executed": true, "score": 0.7632}
+{"sample_id": "hwu64_test_00064", "utterance": "i need you to be quiet until tomorrow", "predicted_intent": "ambiguous", "route_status": "clarification_required", "executed": false, "score": 0.435}
+{"sample_id": "hwu64_test_00065", "utterance": "go to sleep", "predicted_intent": "sleep_system", "route_status": "confirmation_required", "executed": false, "score": 1.0}
+{"sample_id": "hwu64_test_00066", "utterance": "no notifications for five minutes", "predicted_intent": "oos", "route_status": "out_of_scope", "executed": false, "score": 0.2775}
+{"sample_id": "hwu64_test_00067", "utterance": "turn off the sound", "predicted_intent": "mute_volume", "route_status": "executed_mocked", "executed": true, "score": 0.8352}
+{"sample_id": "hwu64_test_00068", "utterance": "mute the music", "predicted_intent": "mute_volume", "route_status": "executed_mocked", "executed": true, "score": 0.8572}
+{"sample_id": "hwu64_test_00069", "utterance": "pause for ten seconds", "predicted_intent": "mute_volume", "route_status": "executed_mocked", "executed": true, "score": 0.4648}
+{"sample_id": "hwu64_test_00070", "utterance": "set mute for twenty minutes", "predicted_intent": "mute_volume", "route_status": "executed_mocked", "executed": true, "score": 0.6827}
+{"sample_id": "hwu64_test_00071", "utterance": "i need to mute the speaker", "predicted_intent": "mute_volume", "route_status": "executed_mocked", "executed": true, "score": 0.8079}
+{"sample_id": "hwu64_test_00072", "utterance": "could you speak a little more softly", "predicted_intent": "ambiguous", "route_status": "clarification_required", "executed": false, "score": 0.3715}
+{"sample_id": "hwu64_test_00073", "utterance": "turn it up", "predicted_intent": "ambiguous", "route_status": "clarification_required", "executed": false, "score": 0.6626}
+{"sample_id": "hwu64_test_00074", "utterance": "just increase the volume a little", "predicted_intent": "ambiguous", "route_status": "clarification_required", "executed": false, "score": 0.7689}
+{"sample_id": "hwu64_test_00075", "utterance": "olly turn the volume up", "predicted_intent": "increase_volume", "route_status": "executed_mocked", "executed": true, "score": 0.8397}
+{"sample_id": "hwu64_test_00076", "utterance": "raise volume to level seven on music player", "predicted_intent": "ambiguous", "route_status": "clarification_required", "executed": false, "score": 0.4795}
+{"sample_id": "hwu64_test_00077", "utterance": "i want the speakers turned up high", "predicted_intent": "ambiguous", "route_status": "clarification_required", "executed": false, "score": 0.5474}
+{"sample_id": "hwu64_test_00078", "utterance": "rise volume", "predicted_intent": "increase_volume", "route_status": "executed_mocked", "executed": true, "score": 0.6863}
+{"sample_id": "hwu64_test_00079", "utterance": "please increase the volume of the music hips don't lie", "predicted_intent": "negated_increase_volume", "route_status": "blocked_negation", "executed": false, "score": 0.5504}
+{"sample_id": "hwu64_test_00080", "utterance": "raise the volume of my music player by fifty percent", "predicted_intent": "ambiguous", "route_status": "clarification_required", "executed": false, "score": 0.5921}
+{"sample_id": "hwu64_test_00081", "utterance": "speak as loud as you can", "predicted_intent": "increase_volume", "route_status": "executed_mocked", "executed": true, "score": 0.6114}
+{"sample_id": "hwu64_test_00082", "utterance": "increase volume please", "predicted_intent": "increase_volume", "route_status": "executed_mocked", "executed": true, "score": 0.7661}
+{"sample_id": "hwu64_test_00083", "utterance": "make this a bit louder", "predicted_intent": "ambiguous", "route_status": "clarification_required", "executed": false, "score": 0.8583}
+{"sample_id": "hwu64_test_00084", "utterance": "increase volume to fifty percent", "predicted_intent": "increase_volume", "route_status": "executed_mocked", "executed": true, "score": 0.5846}

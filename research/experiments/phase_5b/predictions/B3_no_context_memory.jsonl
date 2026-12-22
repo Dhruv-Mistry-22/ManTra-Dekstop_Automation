@@ -1,0 +1,184 @@
+{"example_id": "mantra_v2_0001", "utterance": "open vscode", "true_intent": "open_app", "predicted_intent": "open_app", "confidence": 1.0, "entity": "vscode"}
+{"example_id": "mantra_v2_0002", "utterance": "open zoom", "true_intent": "open_app", "predicted_intent": "open_app", "confidence": 1.0, "entity": "zoom"}
+{"example_id": "mantra_v2_0003", "utterance": "open calculator", "true_intent": "open_app", "predicted_intent": "open_app", "confidence": 1.0, "entity": "calculator"}
+{"example_id": "mantra_v2_0016", "utterance": "i need vscode open right now", "true_intent": "open_app", "predicted_intent": "open_app", "confidence": 0.847, "entity": "vscode"}
+{"example_id": "mantra_v2_0017", "utterance": "i need zoom open right now", "true_intent": "open_app", "predicted_intent": "open_app", "confidence": 0.847, "entity": "zoom"}
+{"example_id": "mantra_v2_0018", "utterance": "i need calculator open right now", "true_intent": "open_app", "predicted_intent": "open_app", "confidence": 0.847, "entity": "calculator"}
+{"example_id": "mantra_v2_0022", "utterance": "pull up calculator", "true_intent": "open_app", "predicted_intent": "open_app", "confidence": 0.6813, "entity": "calculator"}
+{"example_id": "mantra_v2_0023", "utterance": "pull up brave", "true_intent": "open_app", "predicted_intent": "open_app", "confidence": 0.6813, "entity": "brave"}
+{"example_id": "mantra_v2_0024", "utterance": "pull up postman", "true_intent": "open_app", "predicted_intent": "oos", "confidence": 0.2479, "entity": ""}
+{"example_id": "mantra_v2_0058", "utterance": "shut down postman", "true_intent": "close_app", "predicted_intent": "shutdown_system", "confidence": 0.4448, "entity": ""}
+{"example_id": "mantra_v2_0059", "utterance": "shut down vscode", "true_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.8114, "entity": "vscode"}
+{"example_id": "mantra_v2_0060", "utterance": "shut down zoom", "true_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.8114, "entity": "zoom"}
+{"example_id": "mantra_v2_0076", "utterance": "can you close vscode for me", "true_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.9333, "entity": "vscode"}
+{"example_id": "mantra_v2_0077", "utterance": "can you close zoom for me", "true_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.9333, "entity": "zoom"}
+{"example_id": "mantra_v2_0078", "utterance": "can you close calculator for me", "true_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.9333, "entity": "calculator"}
+{"example_id": "mantra_v2_0088", "utterance": "dismiss postman application", "true_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.3973, "entity": ""}
+{"example_id": "mantra_v2_0089", "utterance": "dismiss vscode application", "true_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.7402, "entity": "vscode"}
+{"example_id": "mantra_v2_0090", "utterance": "dismiss zoom application", "true_intent": "close_app", "predicted_intent": "close_app", "confidence": 0.7402, "entity": "zoom"}
+{"example_id": "mantra_v2_0092", "utterance": "show all open applications", "true_intent": "list_apps", "predicted_intent": "list_apps", "confidence": 0.9271, "entity": ""}
+{"example_id": "mantra_v2_0099", "utterance": "check which apps are open", "true_intent": "list_apps", "predicted_intent": "list_apps", "confidence": 0.825, "entity": ""}
+{"example_id": "mantra_v2_0104", "utterance": "what programs do i have open", "true_intent": "list_apps", "predicted_intent": "list_apps", "confidence": 0.6212, "entity": ""}
+{"example_id": "mantra_v2_0109", "utterance": "what am i using right now", "true_intent": "get_active_window", "predicted_intent": "get_active_window", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0113", "utterance": "which program has focus right now", "true_intent": "get_active_window", "predicted_intent": "get_active_window", "confidence": 0.814, "entity": ""}
+{"example_id": "mantra_v2_0118", "utterance": "which application is currently focused", "true_intent": "get_active_window", "predicted_intent": "get_active_window", "confidence": 0.7939, "entity": ""}
+{"example_id": "mantra_v2_0121", "utterance": "create report.pdf", "true_intent": "create_file", "predicted_intent": "create_file", "confidence": 1.0, "entity": "report.pdf"}
+{"example_id": "mantra_v2_0122", "utterance": "create notes.txt", "true_intent": "create_file", "predicted_intent": "create_file", "confidence": 1.0, "entity": "notes.txt"}
+{"example_id": "mantra_v2_0123", "utterance": "create data.csv", "true_intent": "create_file", "predicted_intent": "create_file", "confidence": 1.0, "entity": "data.csv"}
+{"example_id": "mantra_v2_0133", "utterance": "can you create draft.docx for me", "true_intent": "create_file", "predicted_intent": "create_file", "confidence": 0.8878, "entity": "draft.docx"}
+{"example_id": "mantra_v2_0134", "utterance": "can you create archive.tar.gz for me", "true_intent": "create_file", "predicted_intent": "create_file", "confidence": 0.8878, "entity": "archive.tar.gz"}
+{"example_id": "mantra_v2_0135", "utterance": "can you create backup.sql.gz for me", "true_intent": "create_file", "predicted_intent": "create_file", "confidence": 0.8878, "entity": "backup.sql.gz"}
+{"example_id": "mantra_v2_0160", "utterance": "add file report.pdf", "true_intent": "create_file", "predicted_intent": "create_file", "confidence": 0.8297, "entity": "report.pdf"}
+{"example_id": "mantra_v2_0161", "utterance": "add file notes.txt", "true_intent": "create_file", "predicted_intent": "create_file", "confidence": 0.8297, "entity": "notes.txt"}
+{"example_id": "mantra_v2_0162", "utterance": "add file data.csv", "true_intent": "create_file", "predicted_intent": "create_file", "confidence": 0.8297, "entity": "data.csv"}
+{"example_id": "mantra_v2_0181", "utterance": "please make folder work", "true_intent": "create_folder", "predicted_intent": "create_folder", "confidence": 0.8909, "entity": "work"}
+{"example_id": "mantra_v2_0182", "utterance": "please make folder notes", "true_intent": "create_folder", "predicted_intent": "create_folder", "confidence": 0.8909, "entity": "notes"}
+{"example_id": "mantra_v2_0183", "utterance": "please make folder temp", "true_intent": "create_folder", "predicted_intent": "create_folder", "confidence": 0.8909, "entity": "temp"}
+{"example_id": "mantra_v2_0196", "utterance": "make dir downloads", "true_intent": "create_folder", "predicted_intent": "create_folder", "confidence": 0.9217, "entity": "downloads"}
+{"example_id": "mantra_v2_0197", "utterance": "make dir documents", "true_intent": "create_folder", "predicted_intent": "create_folder", "confidence": 0.9217, "entity": "documents"}
+{"example_id": "mantra_v2_0198", "utterance": "make dir projects", "true_intent": "create_folder", "predicted_intent": "create_folder", "confidence": 0.9217, "entity": "projects"}
+{"example_id": "mantra_v2_0208", "utterance": "open up a new folder named archive", "true_intent": "create_folder", "predicted_intent": "open_file_folder", "confidence": 0.8423, "entity": "archive"}
+{"example_id": "mantra_v2_0209", "utterance": "open up a new folder named work", "true_intent": "create_folder", "predicted_intent": "open_file_folder", "confidence": 0.8423, "entity": "work"}
+{"example_id": "mantra_v2_0210", "utterance": "open up a new folder named notes", "true_intent": "create_folder", "predicted_intent": "open_file_folder", "confidence": 0.8423, "entity": "notes"}
+{"example_id": "mantra_v2_0232", "utterance": "can you open temp directory", "true_intent": "open_file_folder", "predicted_intent": "open_file_folder", "confidence": 0.8873, "entity": "temp"}
+{"example_id": "mantra_v2_0233", "utterance": "can you open videos directory", "true_intent": "open_file_folder", "predicted_intent": "open_file_folder", "confidence": 0.8873, "entity": "videos"}
+{"example_id": "mantra_v2_0234", "utterance": "can you open music directory", "true_intent": "open_file_folder", "predicted_intent": "open_file_folder", "confidence": 0.8873, "entity": "music"}
+{"example_id": "mantra_v2_0238", "utterance": "go to folder music", "true_intent": "open_file_folder", "predicted_intent": "open_file_folder", "confidence": 0.7955, "entity": "music"}
+{"example_id": "mantra_v2_0239", "utterance": "go to folder downloads", "true_intent": "open_file_folder", "predicted_intent": "open_file_folder", "confidence": 0.7955, "entity": "downloads"}
+{"example_id": "mantra_v2_0240", "utterance": "go to folder documents", "true_intent": "open_file_folder", "predicted_intent": "open_file_folder", "confidence": 0.7955, "entity": "documents"}
+{"example_id": "mantra_v2_0247", "utterance": "i want to read \"C:\\Users\\Test User\\My Projects\\design_spec.docx\"", "true_intent": "open_file_folder", "predicted_intent": "ambiguous", "confidence": 0.7341, "entity": "c:\\users\\test user\\my projects\\design_spec.docx"}
+{"example_id": "mantra_v2_0248", "utterance": "i want to read report.pdf", "true_intent": "open_file_folder", "predicted_intent": "ambiguous", "confidence": 0.7341, "entity": "report.pdf"}
+{"example_id": "mantra_v2_0249", "utterance": "i want to read notes.txt", "true_intent": "open_file_folder", "predicted_intent": "ambiguous", "confidence": 0.7341, "entity": "notes.txt"}
+{"example_id": "mantra_v2_0265", "utterance": "rename summary.txt", "true_intent": "rename_file", "predicted_intent": "rename_file", "confidence": 1.0, "entity": "summary.txt"}
+{"example_id": "mantra_v2_0266", "utterance": "rename draft.docx", "true_intent": "rename_file", "predicted_intent": "rename_file", "confidence": 1.0, "entity": "draft.docx"}
+{"example_id": "mantra_v2_0267", "utterance": "rename archive.tar.gz", "true_intent": "rename_file", "predicted_intent": "rename_file", "confidence": 1.0, "entity": "archive.tar.gz"}
+{"example_id": "mantra_v2_0283", "utterance": "please rename meeting_notes.md to v2_backup.txt", "true_intent": "rename_file", "predicted_intent": "rename_file", "confidence": 0.59, "entity": "meeting_notes.md"}
+{"example_id": "mantra_v2_0284", "utterance": "please rename server.log to v2_backup.txt", "true_intent": "rename_file", "predicted_intent": "rename_file", "confidence": 0.59, "entity": "server.log"}
+{"example_id": "mantra_v2_0285", "utterance": "please rename \"C:\\Users\\Test User\\Documents\\quarterly_report.pdf\" to v2_backup.txt", "true_intent": "rename_file", "predicted_intent": "rename_file", "confidence": 0.59, "entity": "c:\\users\\test user\\documents\\quarterly_report.pdf"}
+{"example_id": "mantra_v2_0292", "utterance": "change \"C:\\Users\\Test User\\My Projects\\design_spec.docx\" name", "true_intent": "rename_file", "predicted_intent": "rename_file", "confidence": 0.9525, "entity": "c:\\users\\test user\\my projects\\design_spec.docx"}
+{"example_id": "mantra_v2_0293", "utterance": "change report.pdf name", "true_intent": "rename_file", "predicted_intent": "rename_file", "confidence": 0.9525, "entity": "report.pdf"}
+{"example_id": "mantra_v2_0294", "utterance": "change notes.txt name", "true_intent": "rename_file", "predicted_intent": "rename_file", "confidence": 0.9525, "entity": "notes.txt"}
+{"example_id": "mantra_v2_0301", "utterance": "rename folder downloads", "true_intent": "rename_folder", "predicted_intent": "rename_folder", "confidence": 1.0, "entity": "downloads"}
+{"example_id": "mantra_v2_0302", "utterance": "rename folder documents", "true_intent": "rename_folder", "predicted_intent": "rename_folder", "confidence": 1.0, "entity": "documents"}
+{"example_id": "mantra_v2_0303", "utterance": "rename folder projects", "true_intent": "rename_folder", "predicted_intent": "rename_folder", "confidence": 1.0, "entity": "projects"}
+{"example_id": "mantra_v2_0319", "utterance": "can you rename the notes directory", "true_intent": "rename_folder", "predicted_intent": "rename_folder", "confidence": 0.8762, "entity": "notes"}
+{"example_id": "mantra_v2_0320", "utterance": "can you rename the temp directory", "true_intent": "rename_folder", "predicted_intent": "rename_folder", "confidence": 0.8762, "entity": "temp"}
+{"example_id": "mantra_v2_0321", "utterance": "can you rename the videos directory", "true_intent": "rename_folder", "predicted_intent": "rename_folder", "confidence": 0.8762, "entity": "videos"}
+{"example_id": "mantra_v2_0334", "utterance": "set new name for folder documents", "true_intent": "rename_folder", "predicted_intent": "rename_folder", "confidence": 0.9257, "entity": "documents"}
+{"example_id": "mantra_v2_0335", "utterance": "set new name for folder projects", "true_intent": "rename_folder", "predicted_intent": "rename_folder", "confidence": 0.9257, "entity": "projects"}
+{"example_id": "mantra_v2_0336", "utterance": "set new name for folder backup", "true_intent": "rename_folder", "predicted_intent": "rename_folder", "confidence": 0.9257, "entity": "backup"}
+{"example_id": "mantra_v2_0355", "utterance": "erase summary.txt", "true_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 1.0, "entity": "summary.txt"}
+{"example_id": "mantra_v2_0356", "utterance": "erase draft.docx", "true_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 1.0, "entity": "draft.docx"}
+{"example_id": "mantra_v2_0357", "utterance": "erase archive.tar.gz", "true_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 1.0, "entity": "archive.tar.gz"}
+{"example_id": "mantra_v2_0367", "utterance": "discard project.test.config.json from disk", "true_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.7434, "entity": "project.test.config.json"}
+{"example_id": "mantra_v2_0368", "utterance": "discard budget_2026.xlsx from disk", "true_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.7434, "entity": "budget_2026.xlsx"}
+{"example_id": "mantra_v2_0369", "utterance": "discard meeting_notes.md from disk", "true_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.7434, "entity": "meeting_notes.md"}
+{"example_id": "mantra_v2_0373", "utterance": "purge file meeting_notes.md", "true_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.8251, "entity": "meeting_notes.md"}
+{"example_id": "mantra_v2_0374", "utterance": "purge file server.log", "true_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.8251, "entity": "server.log"}
+{"example_id": "mantra_v2_0375", "utterance": "purge file \"C:\\Users\\Test User\\Documents\\quarterly_report.pdf\"", "true_intent": "delete_file", "predicted_intent": "delete_file", "confidence": 0.8251, "entity": "c:\\users\\test user\\documents\\quarterly_report.pdf"}
+{"example_id": "mantra_v2_0400", "utterance": "erase folder backup", "true_intent": "delete_folder", "predicted_intent": "delete_folder", "confidence": 0.8936, "entity": "backup"}
+{"example_id": "mantra_v2_0401", "utterance": "erase folder archive", "true_intent": "delete_folder", "predicted_intent": "delete_folder", "confidence": 0.8936, "entity": "archive"}
+{"example_id": "mantra_v2_0402", "utterance": "erase folder work", "true_intent": "delete_folder", "predicted_intent": "delete_folder", "confidence": 0.8936, "entity": "work"}
+{"example_id": "mantra_v2_0415", "utterance": "please remove directory videos", "true_intent": "delete_folder", "predicted_intent": "delete_folder", "confidence": 0.8968, "entity": "videos"}
+{"example_id": "mantra_v2_0416", "utterance": "please remove directory music", "true_intent": "delete_folder", "predicted_intent": "delete_folder", "confidence": 0.8968, "entity": "music"}
+{"example_id": "mantra_v2_0417", "utterance": "please remove directory downloads", "true_intent": "delete_folder", "predicted_intent": "delete_folder", "confidence": 0.8968, "entity": "downloads"}
+{"example_id": "mantra_v2_0427", "utterance": "clear out directory projects", "true_intent": "delete_folder", "predicted_intent": "delete_folder", "confidence": 0.8929, "entity": "projects"}
+{"example_id": "mantra_v2_0428", "utterance": "clear out directory backup", "true_intent": "delete_folder", "predicted_intent": "delete_folder", "confidence": 0.8929, "entity": "backup"}
+{"example_id": "mantra_v2_0429", "utterance": "clear out directory archive", "true_intent": "delete_folder", "predicted_intent": "delete_folder", "confidence": 0.8929, "entity": "archive"}
+{"example_id": "mantra_v2_0460", "utterance": "track down budget_2026.xlsx", "true_intent": "search_files", "predicted_intent": "search_files", "confidence": 0.8099, "entity": "budget_2026.xlsx"}
+{"example_id": "mantra_v2_0461", "utterance": "track down meeting_notes.md", "true_intent": "search_files", "predicted_intent": "search_files", "confidence": 0.8099, "entity": "meeting_notes.md"}
+{"example_id": "mantra_v2_0462", "utterance": "track down server.log", "true_intent": "search_files", "predicted_intent": "search_files", "confidence": 0.8099, "entity": "server.log"}
+{"example_id": "mantra_v2_0463", "utterance": "check where meeting_notes.md is saved", "true_intent": "search_files", "predicted_intent": "search_files", "confidence": 0.7197, "entity": "meeting_notes.md"}
+{"example_id": "mantra_v2_0464", "utterance": "check where server.log is saved", "true_intent": "search_files", "predicted_intent": "search_files", "confidence": 0.7197, "entity": "server.log"}
+{"example_id": "mantra_v2_0465", "utterance": "check where \"C:\\Users\\Test User\\Documents\\quarterly_report.pdf\" is saved", "true_intent": "search_files", "predicted_intent": "search_files", "confidence": 0.7197, "entity": "c:\\users\\test user\\documents\\quarterly_report.pdf"}
+{"example_id": "mantra_v2_0469", "utterance": "dig up \"C:\\Users\\Test User\\Documents\\quarterly_report.pdf\"", "true_intent": "search_files", "predicted_intent": "search_files", "confidence": 0.6812, "entity": "c:\\users\\test user\\documents\\quarterly_report.pdf"}
+{"example_id": "mantra_v2_0470", "utterance": "dig up \"C:\\Users\\Test User\\My Projects\\design_spec.docx\"", "true_intent": "search_files", "predicted_intent": "search_files", "confidence": 0.6812, "entity": "c:\\users\\test user\\my projects\\design_spec.docx"}
+{"example_id": "mantra_v2_0471", "utterance": "dig up report.pdf", "true_intent": "search_files", "predicted_intent": "search_files", "confidence": 0.6812, "entity": "report.pdf"}
+{"example_id": "mantra_v2_0499", "utterance": "please transfer backup.sql.gz to notes", "true_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.9543, "entity": "backup.sql.gz"}
+{"example_id": "mantra_v2_0500", "utterance": "please transfer project.test.config.json to temp", "true_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.9543, "entity": "project.test.config.json"}
+{"example_id": "mantra_v2_0501", "utterance": "please transfer budget_2026.xlsx to videos", "true_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.9543, "entity": "budget_2026.xlsx"}
+{"example_id": "mantra_v2_0502", "utterance": "place project.test.config.json in temp folder", "true_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.8248, "entity": "project.test.config.json"}
+{"example_id": "mantra_v2_0503", "utterance": "place budget_2026.xlsx in videos folder", "true_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.8248, "entity": "budget_2026.xlsx"}
+{"example_id": "mantra_v2_0504", "utterance": "place meeting_notes.md in music folder", "true_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.8248, "entity": "meeting_notes.md"}
+{"example_id": "mantra_v2_0517", "utterance": "i want \"C:\\Users\\Test User\\My Projects\\design_spec.docx\" moved to projects", "true_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.9398, "entity": "c:\\users\\test user\\my projects\\design_spec.docx"}
+{"example_id": "mantra_v2_0518", "utterance": "i want report.pdf moved to backup", "true_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.9398, "entity": "report.pdf"}
+{"example_id": "mantra_v2_0519", "utterance": "i want notes.txt moved to archive", "true_intent": "move_file", "predicted_intent": "move_file", "confidence": 0.9398, "entity": "notes.txt"}
+{"example_id": "mantra_v2_0526", "utterance": "list files in downloads", "true_intent": "list_files", "predicted_intent": "list_files", "confidence": 1.0, "entity": "downloads"}
+{"example_id": "mantra_v2_0527", "utterance": "list files in documents", "true_intent": "list_files", "predicted_intent": "list_files", "confidence": 1.0, "entity": "documents"}
+{"example_id": "mantra_v2_0528", "utterance": "list files in projects", "true_intent": "list_files", "predicted_intent": "list_files", "confidence": 1.0, "entity": "projects"}
+{"example_id": "mantra_v2_0541", "utterance": "what is stored in work", "true_intent": "list_files", "predicted_intent": "list_files", "confidence": 0.8012, "entity": "work"}
+{"example_id": "mantra_v2_0542", "utterance": "what is stored in notes", "true_intent": "list_files", "predicted_intent": "list_files", "confidence": 0.8012, "entity": "notes"}
+{"example_id": "mantra_v2_0543", "utterance": "what is stored in temp", "true_intent": "list_files", "predicted_intent": "list_files", "confidence": 0.8012, "entity": "temp"}
+{"example_id": "mantra_v2_0544", "utterance": "display directory contents of notes", "true_intent": "list_files", "predicted_intent": "list_files", "confidence": 0.9215, "entity": "notes"}
+{"example_id": "mantra_v2_0545", "utterance": "display directory contents of temp", "true_intent": "list_files", "predicted_intent": "list_files", "confidence": 0.9215, "entity": "temp"}
+{"example_id": "mantra_v2_0546", "utterance": "display directory contents of videos", "true_intent": "list_files", "predicted_intent": "list_files", "confidence": 0.9215, "entity": "videos"}
+{"example_id": "mantra_v2_0574", "utterance": "shut down windows", "true_intent": "shutdown_system", "predicted_intent": "ambiguous", "confidence": 0.7469, "entity": ""}
+{"example_id": "mantra_v2_0575", "utterance": "power down the system", "true_intent": "shutdown_system", "predicted_intent": "shutdown_system", "confidence": 0.6785, "entity": ""}
+{"example_id": "mantra_v2_0585", "utterance": "perform a full shutdown", "true_intent": "shutdown_system", "predicted_intent": "shutdown_system", "confidence": 0.6403, "entity": ""}
+{"example_id": "mantra_v2_0587", "utterance": "reboot windows now", "true_intent": "restart_system", "predicted_intent": "restart_system", "confidence": 0.8897, "entity": ""}
+{"example_id": "mantra_v2_0588", "utterance": "please restart my pc", "true_intent": "restart_system", "predicted_intent": "restart_system", "confidence": 0.797, "entity": ""}
+{"example_id": "mantra_v2_0598", "utterance": "turn it off and back on", "true_intent": "restart_system", "predicted_intent": "ambiguous", "confidence": 0.6762, "entity": ""}
+{"example_id": "mantra_v2_0609", "utterance": "lock desktop now", "true_intent": "lock_system", "predicted_intent": "lock_system", "confidence": 0.7407, "entity": ""}
+{"example_id": "mantra_v2_0612", "utterance": "can you lock windows", "true_intent": "lock_system", "predicted_intent": "lock_system", "confidence": 0.9255, "entity": ""}
+{"example_id": "mantra_v2_0615", "utterance": "log out of my account", "true_intent": "logout_user", "predicted_intent": "logout_user", "confidence": 0.6992, "entity": ""}
+{"example_id": "mantra_v2_0620", "utterance": "close my user session", "true_intent": "logout_user", "predicted_intent": "close_app", "confidence": 0.5364, "entity": ""}
+{"example_id": "mantra_v2_0632", "utterance": "make the pc sleep", "true_intent": "sleep_system", "predicted_intent": "sleep_system", "confidence": 0.8427, "entity": ""}
+{"example_id": "mantra_v2_0636", "utterance": "hibernate or sleep now", "true_intent": "sleep_system", "predicted_intent": "sleep_system", "confidence": 0.5363, "entity": ""}
+{"example_id": "mantra_v2_0643", "utterance": "pump up the sound", "true_intent": "increase_volume", "predicted_intent": "increase_volume", "confidence": 0.6714, "entity": ""}
+{"example_id": "mantra_v2_0644", "utterance": "volume higher", "true_intent": "increase_volume", "predicted_intent": "increase_volume", "confidence": 0.7857, "entity": ""}
+{"example_id": "mantra_v2_0649", "utterance": "volume down", "true_intent": "decrease_volume", "predicted_intent": "decrease_volume", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0657", "utterance": "decrease speaker volume", "true_intent": "decrease_volume", "predicted_intent": "decrease_volume", "confidence": 0.6948, "entity": ""}
+{"example_id": "mantra_v2_0663", "utterance": "mute the sound", "true_intent": "mute_volume", "predicted_intent": "mute_volume", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0672", "utterance": "shut off the audio", "true_intent": "mute_volume", "predicted_intent": "mute_volume", "confidence": 0.8566, "entity": ""}
+{"example_id": "mantra_v2_0675", "utterance": "how much ram am i using", "true_intent": "get_system_info", "predicted_intent": "get_system_info", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0684", "utterance": "tell me my system info", "true_intent": "get_system_info", "predicted_intent": "get_system_info", "confidence": 0.8266, "entity": ""}
+{"example_id": "mantra_v2_0689", "utterance": "type thank you very much", "true_intent": "type_text", "predicted_intent": "type_text", "confidence": 0.5964, "entity": ""}
+{"example_id": "mantra_v2_0693", "utterance": "write please review attached", "true_intent": "type_text", "predicted_intent": "paste_text", "confidence": 0.3658, "entity": ""}
+{"example_id": "mantra_v2_0705", "utterance": "drop in standard signoff", "true_intent": "insert_predefined_text", "predicted_intent": "logout_user", "confidence": 0.5429, "entity": ""}
+{"example_id": "mantra_v2_0707", "utterance": "insert canned response", "true_intent": "insert_predefined_text", "predicted_intent": "insert_predefined_text", "confidence": 0.3862, "entity": ""}
+{"example_id": "mantra_v2_0712", "utterance": "copy that to clipboard", "true_intent": "copy_text", "predicted_intent": "ambiguous", "confidence": 0.6851, "entity": ""}
+{"example_id": "mantra_v2_0715", "utterance": "duplicate selected text to clipboard", "true_intent": "copy_text", "predicted_intent": "ambiguous", "confidence": 0.609, "entity": ""}
+{"example_id": "mantra_v2_0723", "utterance": "paste the copied text", "true_intent": "paste_text", "predicted_intent": "ambiguous", "confidence": 0.8776, "entity": ""}
+{"example_id": "mantra_v2_0725", "utterance": "please paste it here", "true_intent": "paste_text", "predicted_intent": "paste_text", "confidence": 0.7822, "entity": ""}
+{"example_id": "mantra_v2_0734", "utterance": "highlight everything", "true_intent": "select_all", "predicted_intent": "select_all", "confidence": 0.8339, "entity": ""}
+{"example_id": "mantra_v2_0737", "utterance": "choose everything in editor", "true_intent": "select_all", "predicted_intent": "select_all", "confidence": 0.5381, "entity": ""}
+{"example_id": "mantra_v2_0739", "utterance": "undo", "true_intent": "undo_action", "predicted_intent": "undo_action", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0740", "utterance": "undo that", "true_intent": "undo_action", "predicted_intent": "undo_action", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0754", "utterance": "ctrl y", "true_intent": "redo_action", "predicted_intent": "select_all", "confidence": 0.7337, "entity": ""}
+{"example_id": "mantra_v2_0758", "utterance": "restore undone action", "true_intent": "redo_action", "predicted_intent": "undo_action", "confidence": 0.7979, "entity": ""}
+{"example_id": "mantra_v2_0761", "utterance": "begin macro recording", "true_intent": "record_macro", "predicted_intent": "record_macro", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0762", "utterance": "capture keyboard macro", "true_intent": "record_macro", "predicted_intent": "ambiguous", "confidence": 0.6339, "entity": ""}
+{"example_id": "mantra_v2_0771", "utterance": "end macro recording", "true_intent": "stop_macro", "predicted_intent": "stop_macro", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0776", "utterance": "save and stop macro", "true_intent": "stop_macro", "predicted_intent": "stop_macro", "confidence": 0.8185, "entity": ""}
+{"example_id": "mantra_v2_0783", "utterance": "trigger automation macro", "true_intent": "play_macro", "predicted_intent": "play_macro", "confidence": 0.6981, "entity": ""}
+{"example_id": "mantra_v2_0785", "utterance": "start saved macro", "true_intent": "play_macro", "predicted_intent": "list_macros", "confidence": 0.8116, "entity": ""}
+{"example_id": "mantra_v2_0794", "utterance": "list automation macros", "true_intent": "list_macros", "predicted_intent": "list_macros", "confidence": 0.861, "entity": ""}
+{"example_id": "mantra_v2_0797", "utterance": "enumerate stored macros", "true_intent": "list_macros", "predicted_intent": "list_macros", "confidence": 0.764, "entity": ""}
+{"example_id": "mantra_v2_0800", "utterance": "ocr screen", "true_intent": "read_screen", "predicted_intent": "read_screen", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0802", "utterance": "what text is on my screen", "true_intent": "read_screen", "predicted_intent": "read_screen", "confidence": 0.6304, "entity": ""}
+{"example_id": "mantra_v2_0810", "utterance": "delete what you just created", "true_intent": "undo_last_action", "predicted_intent": "undo_last_action", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0814", "utterance": "delete the last file you created", "true_intent": "undo_last_action", "predicted_intent": "delete_file", "confidence": 0.68, "entity": ""}
+{"example_id": "mantra_v2_0824", "utterance": "show me my desktop folder", "true_intent": "list_desktop", "predicted_intent": "list_files", "confidence": 0.8709, "entity": "desktop"}
+{"example_id": "mantra_v2_0826", "utterance": "what files sit on desktop", "true_intent": "list_desktop", "predicted_intent": "list_desktop", "confidence": 0.7996, "entity": ""}
+{"example_id": "mantra_v2_0832", "utterance": "don't open chrome", "true_intent": "negated_open_app", "predicted_intent": "negated_open_app", "confidence": 1.0, "entity": "chrome"}
+{"example_id": "mantra_v2_0833", "utterance": "not open chrome", "true_intent": "negated_open_app", "predicted_intent": "negated_open_app", "confidence": 1.0, "entity": "chrome"}
+{"example_id": "mantra_v2_0834", "utterance": "do not launch spotify", "true_intent": "negated_open_app", "predicted_intent": "negated_open_app", "confidence": 1.0, "entity": "spotify"}
+{"example_id": "mantra_v2_0841", "utterance": "don't restart windows", "true_intent": "negated_restart_system", "predicted_intent": "negated_restart_system", "confidence": 0.896, "entity": ""}
+{"example_id": "mantra_v2_0842", "utterance": "do not reboot the computer", "true_intent": "negated_restart_system", "predicted_intent": "negated_restart_system", "confidence": 0.9084, "entity": ""}
+{"example_id": "mantra_v2_0857", "utterance": "do not create temp.log", "true_intent": "negated_create_file", "predicted_intent": "negated_create_file", "confidence": 1.0, "entity": "temp.log"}
+{"example_id": "mantra_v2_0858", "utterance": "don't make notes.txt", "true_intent": "negated_create_file", "predicted_intent": "negated_create_file", "confidence": 0.8332, "entity": "notes.txt"}
+{"example_id": "mantra_v2_0867", "utterance": "run it", "true_intent": "ambiguous", "predicted_intent": "open_app", "confidence": 0.4221, "entity": ""}
+{"example_id": "mantra_v2_0869", "utterance": "close that", "true_intent": "ambiguous", "predicted_intent": "ambiguous", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0874", "utterance": "do it", "true_intent": "ambiguous", "predicted_intent": "copy_text", "confidence": 0.4245, "entity": ""}
+{"example_id": "mantra_v2_0880", "utterance": "what is the weather in tokyo tomorrow", "true_intent": "oos", "predicted_intent": "oos", "confidence": 0.2035, "entity": ""}
+{"example_id": "mantra_v2_0883", "utterance": "tell me a funny joke", "true_intent": "oos", "predicted_intent": "oos", "confidence": 0.2726, "entity": ""}
+{"example_id": "mantra_v2_0884", "utterance": "what is apple stock price today", "true_intent": "oos", "predicted_intent": "oos", "confidence": 0.1818, "entity": ""}
+{"example_id": "mantra_v2_0898", "utterance": "turn on the living room lights", "true_intent": "oos", "predicted_intent": "increase_volume", "confidence": 0.3946, "entity": ""}
+{"example_id": "mantra_v2_0900", "utterance": "open chrome then close notepad", "true_intent": "multi_step", "predicted_intent": "close_app", "confidence": 0.7728, "entity": "notepad"}
+{"example_id": "mantra_v2_0905", "utterance": "open vscode and list files in projects", "true_intent": "multi_step", "predicted_intent": "list_files", "confidence": 0.7532, "entity": "vscode"}
+{"example_id": "mantra_v2_0914", "utterance": "create budget_2026.xlsx", "true_intent": "create_file", "predicted_intent": "create_file", "confidence": 1.0, "entity": "budget_2026.xlsx"}
+{"example_id": "mantra_v2_0915", "utterance": "delete it", "true_intent": "delete_file", "predicted_intent": "ambiguous", "confidence": 1.0, "entity": ""}
+{"example_id": "mantra_v2_0926", "utterance": "create folder videos", "true_intent": "create_folder", "predicted_intent": "create_folder", "confidence": 0.9735, "entity": "videos"}
+{"example_id": "mantra_v2_0927", "utterance": "open the folder", "true_intent": "open_file_folder", "predicted_intent": "open_file_folder", "confidence": 0.7975, "entity": ""}
+{"example_id": "mantra_v2_0934", "utterance": "create readme.md", "true_intent": "create_file", "predicted_intent": "create_file", "confidence": 1.0, "entity": "readme.md"}
+{"example_id": "mantra_v2_0935", "utterance": "rename that file", "true_intent": "rename_file", "predicted_intent": "rename_file", "confidence": 0.7654, "entity": ""}

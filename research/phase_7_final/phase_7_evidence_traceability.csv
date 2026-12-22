@@ -1,0 +1,87 @@
+phase,dataset_split,system_or_variant,metric,value,source_artifact
+Phase_4,v0.2.0-candidate/test.jsonl (N=184),baseline_a_keyword,accuracy,0.6141,research/experiments/phase_4/metrics/classification_summary.json
+Phase_4,v0.2.0-candidate/test.jsonl (N=184),baseline_a_keyword,macro_f1,0.5747,research/experiments/phase_4/metrics/classification_summary.json
+Phase_4,v0.2.0-candidate/test.jsonl (N=184),baseline_b_tfidf_svm,accuracy,0.4674,research/experiments/phase_4/metrics/classification_summary.json
+Phase_4,v0.2.0-candidate/test.jsonl (N=184),baseline_b_tfidf_svm,macro_f1,0.5194,research/experiments/phase_4/metrics/classification_summary.json
+Phase_4,v0.2.0-candidate/test.jsonl (N=184),baseline_c_minilm_raw,accuracy,0.5978,research/experiments/phase_4/metrics/classification_summary.json
+Phase_4,v0.2.0-candidate/test.jsonl (N=184),baseline_c_minilm_raw,macro_f1,0.5232,research/experiments/phase_4/metrics/classification_summary.json
+Phase_4,v0.2.0-candidate/test.jsonl (N=184),system_a_original,accuracy,0.538,research/experiments/phase_4/metrics/classification_summary.json
+Phase_4,v0.2.0-candidate/test.jsonl (N=184),system_a_original,macro_f1,0.4011,research/experiments/phase_4/metrics/classification_summary.json
+Phase_4,v0.2.0-candidate/test.jsonl (N=184),system_b_candidate,accuracy,0.8533,research/experiments/phase_4/metrics/classification_summary.json
+Phase_4,v0.2.0-candidate/test.jsonl (N=184),system_b_candidate,macro_f1,0.7832,research/experiments/phase_4/metrics/classification_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B0,accuracy,0.8533,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B0,macro_f1,0.7832,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B1,accuracy,0.6359,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B1,macro_f1,0.6965,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B2,accuracy,0.8152,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B2,macro_f1,0.7032,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B3,accuracy,0.8478,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B3,macro_f1,0.7817,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B4,accuracy,0.8533,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B4,macro_f1,0.7832,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B5,accuracy,0.5978,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5B,v0.2.0-candidate/test.jsonl (N=184),B5,macro_f1,0.6194,research/experiments/phase_5b/metrics/ablation_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),baseline_a_keyword,accuracy,0.4677,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),baseline_a_keyword,macro_f1,0.3841,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),baseline_b_tfidf_svm,accuracy,0.7581,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),baseline_b_tfidf_svm,macro_f1,0.6288,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),baseline_c_minilm_raw,accuracy,0.7581,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),baseline_c_minilm_raw,macro_f1,0.5923,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),system_a_original,accuracy,0.5323,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),system_a_original,macro_f1,0.3304,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),system_b_frozen,accuracy,0.7581,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),system_b_frozen,macro_f1,0.732,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),system_b_safe_routed,accuracy,0.7661,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_5C,robustness_challenge_v1.jsonl (N=124),system_b_safe_routed,macro_f1,0.798,research/experiments/phase_5c/metrics/classification_summary.json
+Phase_6_Track_A,HWU64_test_volume (N=36),baseline_a_keyword,accuracy,0.6667,research/experiments/phase_6/phase_6_1_track_a_results.json
+Phase_6_Track_A,HWU64_test_volume (N=36),baseline_b_tfidf_svm,accuracy,0.6667,research/experiments/phase_6/phase_6_1_track_a_results.json
+Phase_6_Track_A,HWU64_test_volume (N=36),baseline_c_minilm_raw,accuracy,0.6667,research/experiments/phase_6/phase_6_1_track_a_results.json
+Phase_6_Track_A,HWU64_test_volume (N=36),system_a_original,accuracy,0.75,research/experiments/phase_6/phase_6_1_track_a_results.json
+Phase_6_Track_A,HWU64_test_volume (N=36),system_b_frozen,accuracy,0.6667,research/experiments/phase_6/phase_6_1_track_a_results.json
+Phase_6_Track_A,HWU64_test_volume (N=36),system_b_safe,accuracy,0.5833,research/experiments/phase_6/phase_6_1_track_a_results.json
+Phase_6_Track_B,B1_banking77_full,baseline_b_tfidf_svm,trr,0.2731,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B1_banking77_full,baseline_b_tfidf_svm,far,0.7269,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B1_banking77_full,baseline_c_minilm_raw,trr,0.5425,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B1_banking77_full,baseline_c_minilm_raw,far,0.4575,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B1_banking77_full,system_a_original,trr,0.6442,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B1_banking77_full,system_a_original,far,0.3558,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B1_banking77_full,system_b_frozen,trr,0.6968,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B1_banking77_full,system_b_frozen,far,0.3032,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B1_banking77_full,system_b_safe,trr,0.8938,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B1_banking77_full,system_b_safe,far,0.1062,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B2_clinc150_full,baseline_b_tfidf_svm,trr,0.182,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B2_clinc150_full,baseline_b_tfidf_svm,far,0.818,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B2_clinc150_full,baseline_c_minilm_raw,trr,0.583,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B2_clinc150_full,baseline_c_minilm_raw,far,0.417,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B2_clinc150_full,system_a_original,trr,0.88,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B2_clinc150_full,system_a_original,far,0.12,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B2_clinc150_full,system_b_frozen,trr,0.867,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B2_clinc150_full,system_b_frozen,far,0.133,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B2_clinc150_full,system_b_safe,trr,0.895,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B2_clinc150_full,system_b_safe,far,0.105,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_full,baseline_b_tfidf_svm,trr,0.2087,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_full,baseline_b_tfidf_svm,far,0.7913,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_full,baseline_c_minilm_raw,trr,0.4673,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_full,baseline_c_minilm_raw,far,0.5327,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_full,system_a_original,trr,0.7385,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_full,system_a_original,far,0.2615,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_full,system_b_frozen,trr,0.7067,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_full,system_b_frozen,far,0.2933,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_full,system_b_safe,trr,0.8163,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_full,system_b_safe,far,0.1837,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_no_borderline_995,baseline_b_tfidf_svm,trr,0.209,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_no_borderline_995,baseline_b_tfidf_svm,far,0.791,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_no_borderline_995,baseline_c_minilm_raw,trr,0.4804,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_no_borderline_995,baseline_c_minilm_raw,far,0.5196,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_no_borderline_995,system_a_original,trr,0.7568,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_no_borderline_995,system_a_original,far,0.2432,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_no_borderline_995,system_b_frozen,trr,0.7156,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_no_borderline_995,system_b_frozen,far,0.2844,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_no_borderline_995,system_b_safe,trr,0.8221,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_B,B3_hwu64_no_borderline_995,system_b_safe,far,0.1779,research/experiments/phase_6/phase_6_1_track_b_results.json
+Phase_6_Track_C,clinc150_test_full,tfidf_svm,accuracy,0.7647,research/experiments/phase_6/phase_6_1_track_c_results.json
+Phase_6_Track_C,clinc150_test_full,minilm_centroid,accuracy,0.7569,research/experiments/phase_6/phase_6_1_track_c_results.json
+Phase_6_Track_C,hwu64_test_full,tfidf_svm,accuracy,0.8634,research/experiments/phase_6/phase_6_1_track_c_results.json
+Phase_6_Track_C,hwu64_test_full,minilm_centroid,accuracy,0.8587,research/experiments/phase_6/phase_6_1_track_c_results.json
+Phase_6_Track_C,banking77_test_full,tfidf_svm,accuracy,0.8938,research/experiments/phase_6/phase_6_1_track_c_results.json
+Phase_6_Track_C,banking77_test_full,minilm_centroid,accuracy,0.8494,research/experiments/phase_6/phase_6_1_track_c_results.json

@@ -1,0 +1,50 @@
+{
+  "B0": {
+    "mean_ms": 17.2555,
+    "median_ms": 18.1024,
+    "p90_ms": 19.9813,
+    "p95_ms": 20.5226,
+    "tracemalloc_peak_kb": 347.68,
+    "rss_mb": 448.46
+  },
+  "B1": {
+    "mean_ms": 20.3985,
+    "median_ms": 21.1098,
+    "p90_ms": 23.4251,
+    "p95_ms": 23.9272,
+    "tracemalloc_peak_kb": 344.18,
+    "rss_mb": 504.47
+  },
+  "B2": {
+    "mean_ms": 23.3443,
+    "median_ms": 23.4096,
+    "p90_ms": 28.0485,
+    "p95_ms": 28.8532,
+    "tracemalloc_peak_kb": 346.31,
+    "rss_mb": 502.93
+  },
+  "B3": {
+    "mean_ms": 21.8881,
+    "median_ms": 22.793,
+    "p90_ms": 24.9949,
+    "p95_ms": 25.3614,
+    "tracemalloc_peak_kb": 347.55,
+    "rss_mb": 553.51
+  },
+  "B4": {
+    "mean_ms": 22.2802,
+    "median_ms": 23.3383,
+    "p90_ms": 24.9874,
+    "p95_ms": 25.5362,
+    "tracemalloc_peak_kb": 330.03,
+    "rss_mb": 606.1
+  },
+  "B5": {
+    "mean_ms": 22.1262,
+    "median_ms": 23.2365,
+    "p90_ms": 25.3078,
+    "p95_ms": 25.9371,
+    "tracemalloc_peak_kb": 326.21,
+    "rss_mb": 461.04
+  }
+}

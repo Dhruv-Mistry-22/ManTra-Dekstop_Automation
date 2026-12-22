@@ -1,0 +1,28 @@
+challenge_id,matched_dataset_id,dataset_version,split,exact_match,normalized_match,near_duplicate,paraphrase_family,intra_challenge_duplicate,included_in_24,included_in_27,explanation
+p5c_0001,mantra3b_0001,v0.1.0,test,True,True,False,fam_open_app_oa_chrome_direct,False,False,True,"Exact match in v0.1.0 ONLY (absent from v0.2.0), so excluded from Phase 5C.1 v0.2-only count (24) but included in Phase 5C.2 multi-dataset count (27)."
+p5c_0002,mantra_v2_0048,v0.2.0,train,True,True,False,v2fam_close_app_ca_imp,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0006,mantra_v2_0481,v0.2.0,train,True,True,False,v2fam_move_file_mf_1,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0009,mantra_v2_0601,v0.2.0,train,True,True,False,v2fam_lock_system_00,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0024,mantra_v2_0354,v0.2.0,train,True,True,False,v2fam_delete_file_df_3,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0063,mantra_v2_0838,v0.2.0,train,True,True,False,v2fam_neg_04,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0066,mantra_v2_0849,v0.2.0,train,True,True,False,v2fam_neg_09,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0067,mantra_v2_0850,v0.2.0,train,True,True,False,v2fam_neg_09,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0068,mantra_v2_0851,v0.2.0,train,True,True,False,v2fam_neg_09,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0070,mantra_v2_0843,v0.2.0,train,True,True,False,v2fam_neg_06,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0074,mantra_v2_0911,v0.2.0,train,True,True,False,v2fam_ctx2_01,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0075,mantra_v2_0122,v0.2.0,test,True,True,False,v2fam_create_file_cf_1,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0076,mantra_v2_0915,v0.2.0,test,True,True,False,v2fam_ctx2_03,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0077,mantra_v2_0001,v0.2.0,test,True,True,False,v2fam_open_app_oa_imp,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0080,mantra_v2_0927,v0.2.0,test,True,True,False,v2fam_ctx2_09,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0083,mantra_v2_0867,v0.2.0,test,True,True,False,v2fam_amb_03,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0084,mantra_v2_0874,v0.2.0,test,True,True,False,v2fam_amb_10,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0086,mantra_v2_0868,v0.2.0,train,True,True,False,v2fam_amb_04,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0088,mantra_v2_0865,v0.2.0,train,True,True,False,v2fam_amb_01,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0089,mantra_v2_0866,v0.2.0,train,True,True,False,v2fam_amb_02,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0092,mantra_v2_0871,v0.2.0,train,True,True,False,v2fam_amb_07,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0103,mantra_v2_0894,v0.2.0,train,True,True,False,v2fam_oos_15,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0115,mantra_v2_0571,v0.2.0,train,True,True,False,v2fam_shutdown_system_00,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0118,mantra3b_0085,v0.1.0,train,True,True,False,fam_delete_file_df_targz,False,False,True,"Exact match in v0.1.0 ONLY (absent from v0.2.0), so excluded from Phase 5C.1 v0.2-only count (24) but included in Phase 5C.2 multi-dataset count (27)."
+p5c_0122,mantra_v2_0046,v0.2.0,train,True,True,False,v2fam_close_app_ca_imp,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).
+p5c_0123,mantra3b_0071,v0.1.0,train,True,True,False,fam_rename_file_rf_old,False,False,True,"Exact match in v0.1.0 ONLY (absent from v0.2.0), so excluded from Phase 5C.1 v0.2-only count (24) but included in Phase 5C.2 multi-dataset count (27)."
+p5c_0124,mantra_v2_0811,v0.2.0,train,True,True,False,v2fam_undo_last_action_02,False,True,True,Exact match in v0.2.0 (counted in both 24 and 27).

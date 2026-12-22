@@ -1,0 +1,4 @@
+label,precision,recall,f1,support
+decrease_volume,0.7778,0.875,0.8235,8
+increase_volume,1.0,0.5385,0.7,13
+mute_volume,1.0,0.6667,0.8,15

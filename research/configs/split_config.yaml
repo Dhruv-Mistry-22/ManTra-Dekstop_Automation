@@ -1,0 +1,23 @@
+# Split & Leakage Prevention Policy
+split_ratios:
+  train: 0.60
+  dev: 0.20
+  test: 0.20
+
+grouping:
+  group_by_field: "paraphrase_family_id"
+  require_disjoint_groups: true
+  context_sequence_field: "conversation_id"
+  preserve_conversation_turns: true
+
+leakage_rules:
+  adaptive_learning_allowed_splits: ["train"]
+  threshold_tuning_allowed_splits: ["train", "dev"]
+  held_out_test_split: "test"
+  forbid_test_in_correction_store: true
+  forbid_cross_split_paraphrase_family: true
+  forbid_cross_split_conversation_id: true
+
+dataset_versioning:
+  manifest_dir: "research/datasets/manifests"
+  checksum_algorithm: "sha256"

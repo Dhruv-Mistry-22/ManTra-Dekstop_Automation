@@ -1,0 +1,95 @@
+{
+  "entity_tests": [
+    {
+      "utterance": "open chrome",
+      "expected": "chrome",
+      "got": "chrome",
+      "normalized": "open [APP]",
+      "pass": true
+    },
+    {
+      "utterance": "open notion",
+      "expected": "",
+      "got": "",
+      "normalized": "open notion",
+      "pass": true
+    },
+    {
+      "utterance": "open \"C:\\Users\\Test User\\Documents\\report.pdf\"",
+      "expected": "c:\\users\\test user\\documents\\report.pdf",
+      "got": "c:\\users\\test user\\documents\\report.pdf",
+      "normalized": "open [FILE]",
+      "pass": true
+    },
+    {
+      "utterance": "delete archive.tar.gz",
+      "expected": "archive.tar.gz",
+      "got": "archive.tar.gz",
+      "normalized": "delete [FILE]",
+      "pass": true
+    },
+    {
+      "utterance": "create folder downloads",
+      "expected": "downloads",
+      "got": "downloads",
+      "normalized": "create folder [FOLDER]",
+      "pass": true
+    },
+    {
+      "utterance": "my work on notes is done",
+      "expected": "",
+      "got": "",
+      "normalized": "my work on notes is done",
+      "pass": true
+    }
+  ],
+  "negation_tests": [
+    {
+      "utterance": "do not shut down the computer",
+      "is_negated": true,
+      "stripped": "shut down the computer",
+      "pass": true
+    },
+    {
+      "utterance": "don't delete budget.xlsx",
+      "is_negated": true,
+      "stripped": "delete budget.xlsx",
+      "pass": true
+    },
+    {
+      "utterance": "nevermind",
+      "is_negated": true,
+      "stripped": "",
+      "pass": true
+    },
+    {
+      "utterance": "do not not open chrome",
+      "is_negated": true,
+      "stripped": "open chrome",
+      "pass": true
+    },
+    {
+      "utterance": "not",
+      "is_negated": true,
+      "stripped": "",
+      "pass": true
+    },
+    {
+      "utterance": "cancel the meeting",
+      "is_negated": false,
+      "stripped": "cancel the meeting",
+      "pass": true
+    }
+  ],
+  "context_memory_tests": {
+    "same_type_and_isolation": true,
+    "conflict_guard_and_typed": true,
+    "reset": true
+  },
+  "adaptive_tests": {
+    "freq1_blocked": true,
+    "freq2_applied": true,
+    "unseen_ignored": true,
+    "test_write_blocked": true
+  }
+}

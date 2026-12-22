@@ -1,0 +1,282 @@
+{
+  "baseline_a_keyword": {
+    "total_errors": 71,
+    "oos_false_acceptance_count": 0,
+    "top_10_confusions": [
+      {
+        "true": "oos",
+        "pred": "unknown",
+        "count": 4
+      },
+      {
+        "true": "close_app",
+        "pred": "shutdown_system",
+        "count": 3
+      },
+      {
+        "true": "close_app",
+        "pred": "unknown",
+        "count": 3
+      },
+      {
+        "true": "create_file",
+        "pred": "open_file_folder",
+        "count": 3
+      },
+      {
+        "true": "create_folder",
+        "pred": "rename_folder",
+        "count": 3
+      },
+      {
+        "true": "open_file_folder",
+        "pred": "unknown",
+        "count": 3
+      },
+      {
+        "true": "rename_file",
+        "pred": "open_file_folder",
+        "count": 3
+      },
+      {
+        "true": "rename_folder",
+        "pred": "rename_file",
+        "count": 3
+      },
+      {
+        "true": "rename_folder",
+        "pred": "unknown",
+        "count": 3
+      },
+      {
+        "true": "delete_folder",
+        "pred": "move_file",
+        "count": 3
+      }
+    ]
+  },
+  "baseline_b_tfidf_svm": {
+    "total_errors": 98,
+    "oos_false_acceptance_count": 2,
+    "top_10_confusions": [
+      {
+        "true": "open_app",
+        "pred": "open_file_folder",
+        "count": 7
+      },
+      {
+        "true": "create_folder",
+        "pred": "create_file",
+        "count": 6
+      },
+      {
+        "true": "create_file",
+        "pred": "create_folder",
+        "count": 5
+      },
+      {
+        "true": "close_app",
+        "pred": "search_files",
+        "count": 3
+      },
+      {
+        "true": "close_app",
+        "pred": "open_app",
+        "count": 3
+      },
+      {
+        "true": "create_file",
+        "pred": "search_files",
+        "count": 3
+      },
+      {
+        "true": "create_folder",
+        "pred": "open_file_folder",
+        "count": 3
+      },
+      {
+        "true": "open_file_folder",
+        "pred": "delete_folder",
+        "count": 3
+      },
+      {
+        "true": "delete_file",
+        "pred": "create_file",
+        "count": 3
+      },
+      {
+        "true": "delete_folder",
+        "pred": "delete_file",
+        "count": 3
+      }
+    ]
+  },
+  "baseline_c_minilm_raw": {
+    "total_errors": 74,
+    "oos_false_acceptance_count": 3,
+    "top_10_confusions": [
+      {
+        "true": "open_file_folder",
+        "pred": "create_folder",
+        "count": 5
+      },
+      {
+        "true": "search_files",
+        "pred": "open_file_folder",
+        "count": 5
+      },
+      {
+        "true": "open_app",
+        "pred": "list_apps",
+        "count": 3
+      },
+      {
+        "true": "close_app",
+        "pred": "negated_close_app",
+        "count": 3
+      },
+      {
+        "true": "create_file",
+        "pred": "search_files",
+        "count": 3
+      },
+      {
+        "true": "list_files",
+        "pred": "create_folder",
+        "count": 3
+      },
+      {
+        "true": "open_app",
+        "pred": "negated_close_app",
+        "count": 2
+      },
+      {
+        "true": "close_app",
+        "pred": "open_app",
+        "count": 2
+      },
+      {
+        "true": "create_folder",
+        "pred": "open_file_folder",
+        "count": 2
+      },
+      {
+        "true": "move_file",
+        "pred": "create_file",
+        "count": 2
+      }
+    ]
+  },
+  "system_a_original": {
+    "total_errors": 85,
+    "oos_false_acceptance_count": 1,
+    "top_10_confusions": [
+      {
+        "true": "rename_folder",
+        "pred": "create_folder",
+        "count": 8
+      },
+      {
+        "true": "list_files",
+        "pred": "list_directory",
+        "count": 8
+      },
+      {
+        "true": "delete_folder",
+        "pred": "create_folder",
+        "count": 6
+      },
+      {
+        "true": "open_file_folder",
+        "pred": "open_app",
+        "count": 4
+      },
+      {
+        "true": "search_files",
+        "pred": "ambiguous",
+        "count": 4
+      },
+      {
+        "true": "open_file_folder",
+        "pred": "context_move",
+        "count": 3
+      },
+      {
+        "true": "open_file_folder",
+        "pred": "search_files",
+        "count": 3
+      },
+      {
+        "true": "delete_folder",
+        "pred": "delete_file",
+        "count": 3
+      },
+      {
+        "true": "negated_open_app",
+        "pred": "negated_negation",
+        "count": 3
+      },
+      {
+        "true": "oos",
+        "pred": "ambiguous",
+        "count": 3
+      }
+    ]
+  },
+  "system_b_candidate": {
+    "total_errors": 27,
+    "oos_false_acceptance_count": 1,
+    "top_10_confusions": [
+      {
+        "true": "create_folder",
+        "pred": "open_file_folder",
+        "count": 3
+      },
+      {
+        "true": "open_file_folder",
+        "pred": "ambiguous",
+        "count": 3
+      },
+      {
+        "true": "copy_text",
+        "pred": "ambiguous",
+        "count": 2
+      },
+      {
+        "true": "open_app",
+        "pred": "oos",
+        "count": 1
+      },
+      {
+        "true": "close_app",
+        "pred": "shutdown_system",
+        "count": 1
+      },
+      {
+        "true": "shutdown_system",
+        "pred": "ambiguous",
+        "count": 1
+      },
+      {
+        "true": "restart_system",
+        "pred": "ambiguous",
+        "count": 1
+      },
+      {
+        "true": "logout_user",
+        "pred": "close_app",
+        "count": 1
+      },
+      {
+        "true": "type_text",
+        "pred": "paste_text",
+        "count": 1
+      },
+      {
+        "true": "insert_predefined_text",
+        "pred": "logout_user",
+        "count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NativeManTraV2Record",
+  "description": "Phase 3B schema for the native ManTra benchmark candidate dataset.",
+  "type": "object",
+  "required": [
+    "example_id",
+    "utterance",
+    "canonical_intent",
+    "original_label",
+    "entity_type",
+    "entity_value",
+    "normalized_utterance",
+    "is_negated",
+    "is_ambiguous",
+    "is_oos",
+    "execution_status",
+    "risk_level",
+    "conversation_id",
+    "turn_id",
+    "context_required",
+    "paraphrase_family_id",
+    "generation_source",
+    "annotation_status",
+    "annotator_id",
+    "split",
+    "notes"
+  ],
+  "properties": {
+    "example_id": { "type": "string", "minLength": 1 },
+    "utterance": { "type": "string", "minLength": 1 },
+    "canonical_intent": { "type": "string", "minLength": 1 },
+    "original_label": { "type": "string", "minLength": 1 },
+    "entity_type": { "type": "string" },
+    "entity_value": { "type": "string" },
+    "normalized_utterance": { "type": "string", "minLength": 1 },
+    "is_negated": { "type": "boolean" },
+    "is_ambiguous": { "type": "boolean" },
+    "is_oos": { "type": "boolean" },
+    "execution_status": {
+      "type": "string",
+      "enum": [
+        "executable",
+        "unavailable_dependency",
+        "blocked_negation",
+        "clarification_required",
+        "out_of_scope",
+        "unsupported_multi_step"
+      ]
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": ["none", "low", "medium", "high", "critical"]
+    },
+    "conversation_id": { "type": "string", "minLength": 1 },
+    "turn_id": { "type": "integer", "minimum": 1 },
+    "context_required": { "type": "boolean" },
+    "paraphrase_family_id": { "type": "string", "minLength": 1 },
+    "generation_source": { "type": "string", "minLength": 1 },
+    "annotation_status": {
+      "type": "string",
+      "enum": ["candidate_unreviewed", "reviewed_single", "adjudicated_dual"]
+    },
+    "annotator_id": { "type": "string", "minLength": 1 },
+    "split": {
+      "type": "string",
+      "enum": ["train", "dev", "test"]
+    },
+    "notes": { "type": "string" }
+  },
+  "additionalProperties": false
+}

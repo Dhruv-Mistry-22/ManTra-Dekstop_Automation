@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PublicNLUDatasetRecord",
+  "description": "Schema for Track A public NLU datasets (CLINC150, HWU64, BANKING77, SLURP) preserving original labels and splits.",
+  "type": "object",
+  "required": [
+    "dataset_name",
+    "sample_id",
+    "utterance",
+    "original_label",
+    "original_split",
+    "is_oos"
+  ],
+  "properties": {
+    "dataset_name": {
+      "type": "string",
+      "enum": ["clinc150", "hwu64", "banking77", "slurp"]
+    },
+    "sample_id": { "type": "string", "minLength": 1 },
+    "utterance": { "type": "string", "minLength": 1 },
+    "original_label": { "type": "string", "minLength": 1 },
+    "original_split": {
+      "type": "string",
+      "enum": ["train", "validation", "devel", "dev", "test"]
+    },
+    "is_oos": { "type": "boolean" },
+    "scenario": { "type": ["string", "null"] },
+    "action": { "type": ["string", "null"] },
+    "metadata": { "type": "object" }
+  },
+  "additionalProperties": false
+}

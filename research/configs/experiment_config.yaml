@@ -1,0 +1,44 @@
+# ManTra Research Experiment Configuration
+project_name: "ManTra — Offline Desktop Intelligence"
+framework_version: "0.2.0-phase2"
+offline_mode:
+  hf_hub_offline: "1"
+  local_files_only: true
+  embedding_model_name: "all-MiniLM-L6-v2"
+  spacy_model_name: "en_core_web_md"
+
+isolation:
+  forbidden_production_db: "data/mantra_v2.db"
+  experimental_db_dir: "research/results/raw/exp_dbs"
+  allow_production_db_write: false
+
+thresholds:
+  # Recorded from production source (do not tune on test set)
+  hybrid_predict_cosine_threshold: 0.38
+  intent_module_confidence_threshold: 0.40
+  adaptive_learning_fuzzy_threshold: 85
+  adaptive_learning_min_frequency: 2
+  context_memory_maxlen: 10
+
+tracks:
+  public_nlu:
+    datasets: ["clinc150", "hwu64", "banking77", "slurp"]
+    combine_with_native: false
+  native_nlu:
+    ontology_path: "research/reports/intent_ontology.json"
+    schema_path: "research/datasets/schemas/native_mantra_schema.json"
+  ablation:
+    components:
+      - "entity_normalization"
+      - "negation_before_stopword"
+      - "adaptive_learning"
+      - "contextual_memory"
+      - "confidence_threshold"
+  execution:
+    sandbox_root: "research/results/raw/execution_sandbox"
+    allow_destructive_system_power: false
+    expected_unavailable_capabilities:
+      - "pynput_macro_recording"
+      - "pytesseract_ocr"
+  robustness:
+    perturbations: ["typos", "casing", "paraphrase", "oos_rejection"]

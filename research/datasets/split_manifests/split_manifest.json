@@ -1,0 +1,20 @@
+{
+  "seed": 202601,
+  "total_examples": 299,
+  "split_counts": {
+    "train": 184,
+    "dev": 58,
+    "test": 57
+  },
+  "unique_families_per_split": {
+    "train": 156,
+    "dev": 48,
+    "test": 48
+  },
+  "checksums_sha256": {
+    "raw_candidates.jsonl": "52b539ca2defd9d11373e131d44873e7b6292b72535bf8e0cb0d704346483b83",
+    "train.jsonl": "a3c4b5370af1619c2aff164e6a29c63f34c9b556701476e86b7aa988d629492a",
+    "dev.jsonl": "a5ed7f017d2809785fe7e3dfa8f2515326f9db0e3a0049f8d3a2a9c8b57f3f0d",
+    "test.jsonl": "d2f85e13719e7cfb09e0b70f07db75f410cb274d427c9056bb293c7d5612b15b"
+  }
+}

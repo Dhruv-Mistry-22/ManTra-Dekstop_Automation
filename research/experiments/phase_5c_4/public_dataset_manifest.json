@@ -1,0 +1,88 @@
+{
+  "retrieved_utc": "2026-12-22T18:00:00.991884+00:00",
+  "datasets": {
+    "hwu64": {
+      "source_url": "https://github.com/alexa/dialoglue (upstream: https://github.com/xliuhw/NLU-Evaluation-Data)",
+      "citation": "Liu et al., Benchmarking Natural Language Understanding Services for Building Conversational Agents (IWSDS 2019)",
+      "license": "CC BY 4.0 (NLU-Evaluation-Data) / Apache-2.0 (dialoglue scripts)",
+      "redistribution": "Not redistributed; downloaded locally via prepare_public_datasets.py",
+      "total": 11036,
+      "splits": {
+        "train": 9960,
+        "test": 1076
+      },
+      "unique_original_labels": 64,
+      "sha256_normalized": "ed741624c70de580f23fb39b72db77fcdfb5302e3284c4d88c13dd0bfc594f21"
+    },
+    "clinc150": {
+      "source_url": "https://github.com/clinc/oos-eval",
+      "uci_url": "https://archive.ics.uci.edu/dataset/570/clinc150",
+      "citation": "Larson et al., An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction (EMNLP 2019)",
+      "license": "CC BY 3.0",
+      "redistribution": "Not redistributed; downloaded locally via prepare_public_datasets.py",
+      "total": 23700,
+      "splits": {
+        "train": 15100,
+        "dev": 3100,
+        "test": 5500
+      },
+      "unique_original_labels": 151,
+      "sha256_data_full": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+      "sha256_normalized": "c5ba7edada580298f8a0cd3d9376bae727ac6c135f0fe1d38bf0c7f99e0a3984"
+    },
+    "banking77": {
+      "source_url": "https://github.com/PolyAI-LDN/task-specific-datasets (HF: https://huggingface.co/datasets/PolyAI/banking77)",
+      "citation": "Casanueva et al., Efficient Intent Detection with Dual Sentence Encoders (NLP4ConvAI 2020)",
+      "license": "CC BY 4.0",
+      "redistribution": "Not redistributed; downloaded locally via prepare_public_datasets.py",
+      "total": 13083,
+      "splits": {
+        "train": 10003,
+        "test": 3080
+      },
+      "unique_original_labels": 77,
+      "sha256_train_csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+      "sha256_test_csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+      "sha256_normalized": "d9032cc67da6ac6ace25a761b8fa52094ae8003bcde89841d897272deab6d557"
+    }
+  },
+  "overlap_with_mantra": {
+    "hwu64": {
+      "total_checked": 11036,
+      "exact_overlap_with_mantra": 13,
+      "sample_ids": [
+        "hwu64_train_00484",
+        "hwu64_train_00486",
+        "hwu64_train_00522",
+        "hwu64_train_00590",
+        "hwu64_train_00613",
+        "hwu64_train_00619",
+        "hwu64_train_00689",
+        "hwu64_train_00705",
+        "hwu64_train_00722",
+        "hwu64_train_00771"
+      ]
+    },
+    "clinc150": {
+      "total_checked": 23700,
+      "exact_overlap_with_mantra": 11,
+      "sample_ids": [
+        "clinc150_train_08993",
+        "clinc150_train_10561",
+        "clinc150_train_11209",
+        "clinc150_train_11210",
+        "clinc150_train_11257",
+        "clinc150_train_11271",
+        "clinc150_train_11274",
+        "clinc150_train_13820",
+        "clinc150_test_02191",
+        "clinc150_test_02685"
+      ]
+    },
+    "banking77": {
+      "total_checked": 13083,
+      "exact_overlap_with_mantra": 0,
+      "sample_ids": []
+    }
+  }
+}
